@@ -1,0 +1,383 @@
+{
+  "calendar": [
+    {
+      "firstSeen": 1798497789217,
+      "original": "FOMC Minutes",
+      "scheduled": 1798657200000,
+      "source": "ФРС",
+      "title": "Протокол заседания FOMC",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+    },
+    {
+      "firstSeen": 1798497789217,
+      "original": "H.4.1 - Factors Affecting Reserve Balances",
+      "scheduled": 1798752600000,
+      "source": "ФРС",
+      "title": "Баланс ФРС H.4.1",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+    },
+    {
+      "firstSeen": 1798497789217,
+      "original": "H.15 - Selected Interest Rates",
+      "scheduled": 1798578900000,
+      "source": "ФРС",
+      "title": "Справочные ставки H.15",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+    },
+    {
+      "firstSeen": 1798497789217,
+      "original": "H.15 - Selected Interest Rates",
+      "scheduled": 1798665300000,
+      "source": "ФРС",
+      "title": "Справочные ставки H.15",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+    },
+    {
+      "firstSeen": 1798497789217,
+      "original": "H.15 - Selected Interest Rates",
+      "scheduled": 1798751700000,
+      "source": "ФРС",
+      "title": "Справочные ставки H.15",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+    },
+    {
+      "firstSeen": 1798497789408,
+      "original": "Average Contract Interest Rates on Loans and Discounts (Nov.)",
+      "scheduled": 1798501800000,
+      "source": "Банк Японии",
+      "title": "Средние ставки по кредитам и учёту векселей",
+      "url": "https://www.boj.or.jp/en/about/calendar/index.htm"
+    },
+    {
+      "firstSeen": 1798497789408,
+      "original": "Payment and Settlement Statistics (Nov.)",
+      "scheduled": 1798596000000,
+      "source": "Банк Японии",
+      "title": "Статистика платежей и расчётов",
+      "url": "https://www.boj.or.jp/en/about/calendar/index.htm"
+    }
+  ],
+  "checks": [
+    {
+      "at": 1798497790926,
+      "cryptoSnapshot": true,
+      "failed": [
+        "Календарь · BLS",
+        "BLS · CPI",
+        "BLS · PPI",
+        "BLS · занятость",
+        "BLS · вакансии"
+      ],
+      "sources": 22
+    }
+  ],
+  "end": 1798524000000,
+  "start": 1798498800000,
+  "stories": [
+    {
+      "firstSeen": 1798497790923,
+      "kind": "official",
+      "published": 1798462800000,
+      "source": "Банк России",
+      "title": "Завершено финансовое оздоровление АО «БМ-Банк» (28.12.2026)",
+      "topic": "Официально",
+      "url": "https://www.cbr.ru/press/PR/?file=639340666065356339BANK_SECTOR.htm"
+    },
+    {
+      "firstSeen": 1798497789505,
+      "kind": "media",
+      "published": 1798459200000,
+      "source": "Новости ООН",
+      "title": "Глава ООН Антониу Гутерриш осудил удары США по Кубе",
+      "topic": "Политика и конфликты",
+      "url": "https://news.un.org/feed/view/ru/story/2026/12/1469391"
+    },
+    {
+      "firstSeen": 1798497789505,
+      "kind": "media",
+      "published": 1798459200000,
+      "source": "Новости ООН",
+      "title": "Генсек ООН предупредил об угрозе расширения конфликта в Судане на веcь регион",
+      "topic": "Политика и конфликты",
+      "url": "https://news.un.org/feed/view/ru/story/2026/12/1469390"
+    },
+    {
+      "firstSeen": 1798497789505,
+      "kind": "media",
+      "published": 1798459200000,
+      "source": "Новости ООН",
+      "title": "Спецпредставитель ООН: в 2027 году лидеры должны сделать выбор в пользу детей и мира",
+      "topic": "Политика и конфликты",
+      "url": "https://news.un.org/feed/view/ru/story/2026/12/1469388"
+    },
+    {
+      "firstSeen": 1798497789737,
+      "kind": "media",
+      "published": 1798479878000,
+      "source": "BBC · русский",
+      "title": "«Потому что это была угроза для Америки». Трамп и Рубио объяснили причины удара по Кубе",
+      "topic": "Политика и конфликты",
+      "url": "https://www.bbc.com/russian/articles/cqpvvmg111r1o"
+    },
+    {
+      "firstSeen": 1798497789737,
+      "kind": "media",
+      "published": 1798485975000,
+      "source": "BBC · русский",
+      "title": "Путин позвонил Стуббу и извинился за российскую ракету в воздушном пространстве Финляндии",
+      "topic": "Политика и конфликты",
+      "url": "https://www.bbc.com/russian/articles/c9144n4v34mmo"
+    },
+    {
+      "firstSeen": 1798497789737,
+      "kind": "media",
+      "published": 1798470132000,
+      "source": "BBC · русский",
+      "title": "Зачем США нанесли удар по Кубе? Текстовая версия подкаста «Что это было»",
+      "topic": "Политика и конфликты",
+      "url": "https://www.bbc.com/russian/articles/cmkggn6dp99eo"
+    },
+    {
+      "firstSeen": 1798497789737,
+      "kind": "media",
+      "published": 1798464106000,
+      "source": "BBC · русский",
+      "title": "Что может военная группировка, которую США собрали возле Кубы",
+      "topic": "Политика и конфликты",
+      "url": "https://www.bbc.com/russian/articles/c6x22m7vmklxo"
+    },
+    {
+      "firstSeen": 1798497789795,
+      "kind": "media",
+      "published": 1798481508000,
+      "source": "CNBC · мир",
+      "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+      "topic": "Политика и конфликты",
+      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+    },
+    {
+      "firstSeen": 1798497789795,
+      "kind": "media",
+      "published": 1798493239000,
+      "source": "CNBC · мир",
+      "title": "Stocks fall to start holiday-shortened week as tech names face pressure",
+      "topic": "Рынки",
+      "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+    },
+    {
+      "firstSeen": 1798497789795,
+      "kind": "media",
+      "published": 1798495355000,
+      "source": "CNBC · мир",
+      "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+      "topic": "Рынки",
+      "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html"
+    },
+    {
+      "firstSeen": 1798497789795,
+      "kind": "media",
+      "published": 1798468405000,
+      "source": "CNBC · мир",
+      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "topic": "Ставки и экономика",
+      "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
+    },
+    {
+      "firstSeen": 1798497789795,
+      "kind": "media",
+      "published": 1798467673000,
+      "source": "CNBC · мир",
+      "title": "Trump says he will let export control bill become law without his signature",
+      "topic": "Торговля и санкции",
+      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+    },
+    {
+      "firstSeen": 1798497789859,
+      "kind": "media",
+      "published": 1798483738000,
+      "source": "Financial Times",
+      "title": "Trump gives Cuba a ‘short’ window to negotiate after US strikes",
+      "topic": "Политика и конфликты",
+      "url": "https://www.ft.com/content/3ad9198c-65d8-4c74-ae08-66cd4f5e2e10"
+    },
+    {
+      "firstSeen": 1798497789859,
+      "kind": "media",
+      "published": 1798480194000,
+      "source": "Financial Times",
+      "title": "Strikes on Cuba draw outrage from US lawmakers",
+      "topic": "Политика и конфликты",
+      "url": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17"
+    },
+    {
+      "firstSeen": 1798497789859,
+      "kind": "media",
+      "published": 1798479429000,
+      "source": "Financial Times",
+      "title": "Putin admits Russian missile strayed into Finnish airspace",
+      "topic": "Политика и конфликты",
+      "url": "https://www.ft.com/content/7b66a3f1-dd5a-4e67-9bec-3a2a1e0963ed"
+    },
+    {
+      "firstSeen": 1798497789859,
+      "kind": "media",
+      "published": 1798469238000,
+      "source": "Financial Times",
+      "title": "US attacks Havana naval base in escalation of pressure campaign",
+      "topic": "Политика и конфликты",
+      "url": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e"
+    },
+    {
+      "firstSeen": 1798497789735,
+      "kind": "media",
+      "published": 1798495172000,
+      "source": "Al Jazeera",
+      "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+      "topic": "Политика и конфликты",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza"
+    },
+    {
+      "firstSeen": 1798497789735,
+      "kind": "media",
+      "published": 1798495024000,
+      "source": "Al Jazeera",
+      "title": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
+      "topic": "Политика и конфликты",
+      "url": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba"
+    },
+    {
+      "firstSeen": 1798497789735,
+      "kind": "media",
+      "published": 1798494877000,
+      "source": "Al Jazeera",
+      "title": "World reacts to US strikes on Cuba",
+      "topic": "Политика и конфликты",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba"
+    },
+    {
+      "firstSeen": 1798497789735,
+      "kind": "media",
+      "published": 1798488131000,
+      "source": "Al Jazeera",
+      "title": "Experts say US strike on Cuba violates domestic and international law",
+      "topic": "Политика и конфликты",
+      "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law"
+    },
+    {
+      "firstSeen": 1798497789735,
+      "kind": "media",
+      "published": 1798482001000,
+      "source": "Al Jazeera",
+      "title": "Damage and destruction at Cuban site after US strikes",
+      "topic": "Политика и конфликты",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes"
+    },
+    {
+      "firstSeen": 1798497789735,
+      "kind": "media",
+      "published": 1798481748000,
+      "source": "Al Jazeera",
+      "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+      "topic": "Политика и конфликты",
+      "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland"
+    },
+    {
+      "firstSeen": 1798497789735,
+      "kind": "media",
+      "published": 1798476353000,
+      "source": "Al Jazeera",
+      "title": "Al Jazeera visits a cafe overlooking the battle for Hormuz",
+      "topic": "Энергия и поставки",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/al-jazeera-visits-a-cafe-overlooking-the-battle-for-hormuz"
+    },
+    {
+      "firstSeen": 1798497789735,
+      "kind": "media",
+      "published": 1798475977000,
+      "source": "Al Jazeera",
+      "title": "US Congress reacts to Trump’s military attack on Cuba",
+      "topic": "Политика и конфликты",
+      "url": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba"
+    },
+    {
+      "firstSeen": 1798497789735,
+      "kind": "media",
+      "published": 1798475706000,
+      "source": "Al Jazeera",
+      "title": "US markets dip amid geopolitical tensions and Cuba military strike",
+      "topic": "Политика и конфликты",
+      "url": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike"
+    },
+    {
+      "firstSeen": 1798497789735,
+      "kind": "media",
+      "published": 1798474016000,
+      "source": "Al Jazeera",
+      "title": "Did Cuba’s missiles, drones really pose a threat to the US?",
+      "topic": "Политика и конфликты",
+      "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us"
+    },
+    {
+      "coins": [
+        "ETH"
+      ],
+      "firstSeen": 1798497790926,
+      "kind": "crypto",
+      "published": 1798491372000,
+      "source": "Cointelegraph",
+      "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+      "topic": "Крипто",
+      "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum"
+    },
+    {
+      "coins": [
+        "ETH"
+      ],
+      "firstSeen": 1798497790926,
+      "kind": "crypto",
+      "published": 1798486806000,
+      "source": "Cointelegraph",
+      "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+      "topic": "Крипто",
+      "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base"
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "firstSeen": 1798497790926,
+      "kind": "crypto",
+      "published": 1798485430000,
+      "source": "Cointelegraph",
+      "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+      "topic": "Крипто",
+      "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses"
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "firstSeen": 1798497790926,
+      "kind": "crypto",
+      "published": 1798476209000,
+      "source": "Cointelegraph",
+      "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+      "topic": "Крипто",
+      "url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks"
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "firstSeen": 1798497790926,
+      "kind": "crypto",
+      "published": 1798467423000,
+      "source": "Cointelegraph",
+      "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
+      "topic": "Крипто",
+      "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase"
+    }
+  ],
+  "updatedAt": 1798497790926,
+  "version": 1
+}
