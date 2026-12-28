@@ -1,19 +1,695 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0b1120"><meta name="apple-mobile-web-app-capable" content="yes"><title>Bybit AI Bot — Сканер</title><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><style>
-:root{color-scheme:dark;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#0b1120;color:#f2f5fc}*{box-sizing:border-box}body{margin:0}main{max-width:800px;margin:auto;padding:calc(22px + env(safe-area-inset-top)) 15px calc(32px + env(safe-area-inset-bottom))}.top,.row{display:flex;justify-content:space-between;align-items:center;gap:10px}.brand{font-size:22px;font-weight:800}.muted{color:#9baecb}.small{font-size:12px}.pill{border:1px solid #394c69;border-radius:30px;padding:7px 10px;font-size:12px}.card{background:#151f32;border:1px solid #293b55;border-radius:17px;padding:16px;margin-top:14px}.section{font-size:18px;font-weight:750;margin:22px 0 9px}.controls{display:flex;flex-wrap:wrap;gap:8px;margin-top:13px}.controls>*{flex:1;min-width:120px}button,select{font:inherit;border-radius:11px;padding:11px 12px;color:white}button{background:#376fe9;border:0;font-weight:700;cursor:pointer}button:disabled{opacity:.5}select{background:#223452;border:1px solid #3c5174}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.grid .card{margin:0}.label{font-size:12px;color:#9aacc7}.value{font-size:22px;font-weight:800;margin-top:6px;overflow-wrap:anywhere}.green{color:#45dba7}.red{color:#ff7b8d}.amber{color:#ffcf78}.notice{font-size:13px;color:#adbed6;line-height:1.55}.error{color:#ffa3ae;white-space:pre-wrap}.tablewrap{overflow-x:auto}table{width:100%;border-collapse:collapse;min-width:480px}th,td{text-align:left;padding:12px 9px;border-bottom:1px solid #2b3b53;font-size:13px}th{font-size:11px;color:#9db1ce}tr[data-symbol]{cursor:pointer}tr[data-symbol]:hover{background:#21324d}.chip{display:inline-block;border-radius:8px;padding:4px 7px;background:#273751;font-weight:750}canvas{width:100%;height:200px;display:block;margin-top:10px}a{color:#a9c7ff}.footer{margin-top:22px;color:#94a7c2;font-size:12px;line-height:1.5}@media(min-width:640px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
-</style></head><body><main><div class="top"><div><div class="brand">◈ BYBIT AI BOT <span class="muted small">v1.1</span></div><div class="muted small">Автосканер USDT-фьючерсов · без торговли</div></div><div class="pill" id="status" role="status">● Ожидание</div></div>
-<section class="card"><div class="row"><div><b>Сканер рынка</b><div class="notice">Отбирает наиболее ликвидные бессрочные USDT-контракты Bybit и рассчитывает сигналы по закрытым свечам.</div></div></div><div class="controls"><select id="interval" aria-label="Таймфрейм"><option value="5">5 минут</option><option value="15" selected>15 минут</option><option value="60">1 час</option></select><select id="count" aria-label="Число пар"><option value="10">Топ-10 пар</option><option value="20" selected>Топ-20 пар</option><option value="30">Топ-30 пар</option></select><button id="refresh">Сканировать</button></div><div class="notice" id="progress" style="margin-top:12px">Сканирование ещё не запущено.</div><div class="error small" id="error" role="alert" style="margin-top:8px"></div></section>
-<div class="section">Обзор рынка</div><div class="grid"><section class="card"><div class="label">Проверено пар</div><div class="value" id="scanned">—</div></section><section class="card"><div class="label">LONG</div><div class="value green" id="longs">—</div></section><section class="card"><div class="label">SHORT</div><div class="value red" id="shorts">—</div></section><section class="card"><div class="label">WAIT</div><div class="value amber" id="waits">—</div></section></div>
-<div class="section">Результаты сканирования</div><section class="card"><div class="notice">Сначала пары с сигналами, затем WAIT; внутри групп — по обороту за 24 часа. Это не рейтинг ожидаемой прибыли. Нажми на монету, чтобы увидеть детали.</div><div class="tablewrap"><table><thead><tr><th>Пара</th><th>Цена, USDT</th><th>Оборот 24ч</th><th>RSI</th><th>Сигнал</th></tr></thead><tbody id="results"><tr><td colspan="5" class="muted">Ожидание данных…</td></tr></tbody></table></div></section>
-<div class="section">Подробности по монете</div><section class="card"><div class="row"><div><div class="label" id="selected">Выбери пару в таблице</div><div class="value" id="price">—</div></div><div id="signal" class="value amber">—</div></div><canvas id="chart" aria-label="График последних 60 закрытых свечей"></canvas><div class="grid"><div><div class="label">EMA 20</div><div class="value" id="ema20">—</div></div><div><div class="label">EMA 50</div><div class="value" id="ema50">—</div></div><div><div class="label">RSI 14</div><div class="value" id="rsi">—</div></div><div><div class="label">Тренд</div><div class="value" id="trend">—</div></div></div><div class="notice" id="explanation" style="margin-top:14px">График появится после сканирования.</div></section>
-<section class="card"><b>Безопасность и ограничения</b><div class="notice" style="margin-top:9px">Используются только публичные REST-данные Bybit. Приложение не подключено к аккаунту, не видит баланс и не выставляет ордера. Сканирование повторяется каждые 5 минут, пока вкладка активна. Браузерные ограничения CORS, географические ограничения и лимиты API могут помешать загрузке. При ошибке результаты помечаются как устаревшие. Правила EMA/RSI экспериментальные, не учитывают комиссии, проскальзывание и риск ликвидации. Для непрерывной работы в фоне нужен сервер.</div></section><div class="footer">Чтобы установить на iPhone, опубликуй папку на HTTPS-хостинге и открой адрес в Safari → Поделиться → На экран «Домой».</div></main>
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0b1120"><meta name="apple-mobile-web-app-capable" content="yes"><title>Криптосканер · CoinGlass и BingX</title><style>
+:root{color-scheme:dark;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#0b1120;color:#f2f5fc}*{box-sizing:border-box}body{margin:0}main{max-width:800px;margin:auto;padding:calc(22px + env(safe-area-inset-top)) 15px calc(32px + env(safe-area-inset-bottom))}.top,.row{display:flex;justify-content:space-between;align-items:center;gap:10px}.brand{font-size:22px;font-weight:800}.muted{color:#9baecb}.small{font-size:12px}.pill{border:1px solid #394c69;border-radius:30px;padding:7px 10px;font-size:12px}.card{background:#151f32;border:1px solid #293b55;border-radius:17px;padding:16px;margin-top:14px}.section{font-size:18px;font-weight:750;margin:22px 0 9px}.controls{display:flex;flex-wrap:wrap;gap:8px;margin-top:13px}.controls>*{flex:1;min-width:120px}button,select{font:inherit;border-radius:11px;padding:11px 12px;color:white}button{background:#376fe9;border:0;font-weight:700;cursor:pointer}button:disabled{opacity:.5}select{background:#223452;border:1px solid #3c5174}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.grid .card{margin:0}.label{font-size:12px;color:#9aacc7}.value{font-size:22px;font-weight:800;margin-top:6px;overflow-wrap:anywhere}#signal{font-size:19px;white-space:nowrap;flex-shrink:0}.row>div:first-child{min-width:0}.tablewrap{max-width:100%}.green{color:#45dba7}.red{color:#ff7b8d}.amber{color:#ffcf78}.notice{font-size:13px;color:#adbed6;line-height:1.55}.error{color:#ffa3ae;white-space:pre-wrap}.tablewrap{overflow-x:auto}table{width:100%;border-collapse:collapse;min-width:480px}th,td{text-align:left;padding:12px 9px;border-bottom:1px solid #2b3b53;font-size:13px}th{font-size:11px;color:#9db1ce}tr[data-symbol]{cursor:pointer}tr[data-symbol]:hover{background:#21324d}.chip{display:inline-block;border-radius:8px;padding:4px 7px;background:#273751;font-weight:750}canvas{width:100%;height:200px;display:block;margin-top:10px}a{color:#a9c7ff}.footer{margin-top:22px;color:#94a7c2;font-size:12px;line-height:1.5}@media(min-width:640px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+.bingx-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.bingx-heading h2{margin:0;font-size:18px}
+.bingx-heading button{font-size:13px;padding:8px 11px;background:#283952;border:1px solid #405470}
+.bingx-table{min-width:0;table-layout:fixed;font-variant-numeric:tabular-nums;margin:6px 0}
+.bingx-table th,.bingx-table td{padding:10px 3px;text-align:right}
+.bingx-table th:first-child{text-align:left;width:20%}
+.bingx-table th:last-child{width:37%}
+.bingx-table tbody th{font-size:14px}
+.bingx-table a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.bingx-table .reading-time{font-size:12px;line-height:1.35;color:#adbed6;overflow-wrap:anywhere}
+.bingx-table .old-reading{color:#ffcf78}
+.bingx-table time{display:block}
+#sync-quotes th:last-child{width:auto}
+#market-details{display:grid;grid-template-columns:1.1fr 1fr;gap:6px 12px;margin:0;font-size:12px;line-height:1.5}
+#market-details dt{color:#adbed6}#market-details dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
+.bingx-note{color:#adbed6;font-size:12px;line-height:1.5;margin:6px 0 0}
+.overview-card h3{margin:18px 0 6px;font-size:15px}
+.coin-tabs{display:grid;grid-template-columns:repeat(4,1fr);background:#0d1627;gap:4px;padding:4px;margin:15px 0 9px;border-radius:12px}
+.coin-tabs button{font-size:14px;background:transparent;color:#9daec9;padding:9px 3px;border-radius:9px}
+.coin-tabs [aria-pressed=true]{background:#325fae;color:white}
+.cg-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.cg-grid>div{border:1px solid #2f4161;border-radius:12px;background:#111b2d;padding:13px 10px;display:flex;flex-direction:column;justify-content:space-between;gap:7px;min-width:0}
+.cg-grid span,.cg-grid small,.liq-head,.liq-sides,.resource-links,.method{font-size:13px;color:#b5c5df;line-height:1.45}
+.cg-grid strong{font-size:clamp(16px,4.6vw,23px);font-variant-numeric:tabular-nums}
+.cg-grid small{font-size:12px}
+.liq-head,.liq-sides,.resource-links{display:flex;gap:6px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+.liq-head{margin:18px 0 8px;color:#f2f5fc;font-size:15px;font-weight:650}
+.liq-bar{height:7px;overflow:hidden;border-radius:7px;background:#f7889b;margin:10px 0 6px}
+#liq-long{background:#45dba7;height:100%}
+#cg-long{color:#61e0b7}#cg-short{color:#ff93a1}
+.resource-links{margin:12px 0 0}.resource-links a{text-underline-offset:3px}
+#position-volume th:first-child{width:34%}#position-volume th:last-child{width:33%}
+#position-volume tbody th{font-size:12px}
+#position-volume td{color:#e2ebff}
+.chosen{background:#1b304d}.chosen th{color:white}
+.method{margin:12px 0 0;padding-top:12px;border-top:1px solid #2b3b53}
+.method summary{cursor:pointer;color:#c3d9fb}
+#news-list{padding-left:0;list-style:none;font-size:12px}
+#news-list li{margin:10px 0}
+#news-list a{font-size:13px}
+#score{font-weight:700;font-size:16px}
+#score-detail{margin:4px 0 10px}
+#status{max-width:39%;overflow-wrap:anywhere}
+.controls>*{min-width:125px}
+@media(max-width:425px){.brand{font-size:18px}.card{padding:13px}.cg-grid span{font-size:12px}.cg-grid small{font-size:11px}.bingx-table td{font-size:12px}.bingx-table tbody th{font-size:12px}.resource-links,.liq-sides{font-size:12px}.bingx-heading h2{font-size:16px}}
+@media(max-width:360px){main{padding-left:9px;padding-right:9px}.card{padding:11px}.bingx-table td,.bingx-table th{font-size:11px}.cg-grid>div{padding:10px 7px}.cg-grid strong{font-size:15px}.cg-grid small{font-size:10px}.bingx-table .reading-time{font-size:11px}.bingx-heading{gap:6px}}
+</style></head><body><main><div class="top"><div><div class="brand">Криптосканер <span class="muted small">v1.3</span></div><div class="muted small">Бессрочные контракты · время МСК</div></div><div class="pill" id="status" role="status">● Ожидание</div></div>
+<section class="card overview-card" aria-labelledby="market-title">
+  <div class="bingx-heading">
+    <h2 id="market-title">Фьючерсы · CoinGlass</h2>
+    <button id="market-refresh" type="button">Обновить</button>
+  </div>
+  <div class="coin-tabs" role="group" aria-label="Выбрать монету">
+    <button type="button" aria-pressed="true">BTC</button>
+    <button type="button" aria-pressed="false">ETH</button>
+    <button type="button" aria-pressed="false">ZEC</button>
+    <button type="button" aria-pressed="false">SOL</button>
+  </div>
+  <p class="bingx-note" id="cg-status" role="status">Загружаем сводку…</p>
+  <div class="cg-grid">
+    <div><span>Открытый интерес</span><strong id="cg-oi">—</strong><small id="cg-change">—</small></div>
+    <div><span>Объём фьючерсов · 24 ч</span><strong id="cg-volume">—</strong><small id="cg-funding">—</small></div>
+  </div>
+  <h3>Открытые позиции</h3>
+  <table class="bingx-table" id="position-volume" aria-label="Номинал открытых позиций по сторонам">
+    <thead><tr><th scope="col">Источник</th><th scope="col">Лонги</th><th scope="col">Шорты</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Рынок, USD</th><td id="market-long">—</td><td id="market-short">—</td></tr>
+      <tr><th scope="row">BingX, USDT</th><td id="bx-long">—</td><td id="bx-short">—</td></tr>
+    </tbody>
+  </table>
+  <p class="bingx-note" id="bx-time"></p>
+  <p class="bingx-note">У каждого контракта две стороны. Номинал каждой равен открытому интересу. Складывать колонки нельзя. Размер залога трейдеров неизвестен.</p>
+  <div class="liq-head"><span>Ликвидации за 24 ч</span><strong id="cg-total">—</strong></div>
+  <div class="liq-bar" id="liq-bar" hidden><div id="liq-long"></div></div>
+  <div class="liq-sides"><span id="cg-long">Лонги —</span><span id="cg-short">Шорты —</span></div>
+  <div class="resource-links">
+    <a id="cg-link" target="_blank" rel="noopener noreferrer">Сводка CoinGlass</a>
+    <a id="cg-map" target="_blank" rel="noopener noreferrer">Карта ликвидаций ↗</a>
+  </div>
+  <h3>Закрытия на биржах · 15 мин</h3>
+  <p class="bingx-note" id="market-status" role="status">Загружаем закрытия…</p>
+  <table class="bingx-table" id="sync-quotes" aria-label="Закрытия одной 15-минутной свечи бессрочных контрактов в USDT">
+    <thead><tr><th scope="col">Монета</th><th scope="col">BingX</th><th scope="col">Binance</th><th scope="col">Bybit</th></tr></thead><tbody></tbody>
+  </table>
+  <h3 id="market-subtitle">BTC · структура цены</h3>
+  <dl id="market-details"></dl>
+  <details class="method">
+    <summary>Как читать показатели</summary>
+    <p>CoinGlass объединяет данные бирж в долларах США. Фандинг взвешен по открытому интересу. Полоса показывает доли фактических ликвидаций за 24 часа. Карта показывает расчётные зоны возможных ликвидаций.</p>
+    <p>В таблице приведены цены закрытия бессрочных контрактов USDT. Прочерк означает пропуск. Для свипа цена выходит за уровень и закрывается обратно. Локальный экстремум подтверждают две свечи с каждой стороны. Закрытие за ним отмечается как пробой. Ретест требует отдельной проверки на следующих свечах.</p>
+  </details>
+  <details class="method" id="market-news">
+    <summary>Новости и обновления</summary>
+    <ul id="news-list"></ul>
+    <div class="resource-links">
+      <a href="https://t.me/s/binance_announcements" target="_blank" rel="noopener noreferrer">Telegram · Binance</a>
+      <a id="social-link" target="_blank" rel="noopener noreferrer">Поиск в X ↗</a>
+      <a id="release-link" target="_blank" rel="noopener noreferrer">Релизы GitHub ↗</a>
+    </div>
+  </details>
+</section>
+<section class="card" aria-labelledby="bingx-title">
+  <div class="bingx-heading">
+    <h2 id="bingx-title">Лонги и шорты на BingX</h2>
+    <button id="bingx-refresh" type="button">Обновить</button>
+  </div>
+  <p class="bingx-note">Доли счетов топ-трейдеров. Учитывается только явно обозначенная выборка BingX.</p>
+  <table class="bingx-table" aria-labelledby="bingx-title">
+    <thead><tr><th scope="col">Монета</th><th scope="col">Лонг</th><th scope="col">Шорт</th><th scope="col">Замер, МСК</th></tr></thead>
+    <tbody>
+      <tr data-bingx-symbol="BTC-USDT"><th scope="row"><a href="https://bingx.com/perpetual/BTC-USDT">BTC</a></th><td class="green">—</td><td class="red">—</td><td class="reading-time">—</td></tr>
+      <tr data-bingx-symbol="ETH-USDT"><th scope="row"><a href="https://bingx.com/perpetual/ETH-USDT">ETH</a></th><td class="green">—</td><td class="red">—</td><td class="reading-time">—</td></tr>
+      <tr data-bingx-symbol="ZEC-USDT"><th scope="row"><a href="https://bingx.com/perpetual/ZEC-USDT">ZEC</a></th><td class="green">—</td><td class="red">—</td><td class="reading-time">—</td></tr>
+      <tr data-bingx-symbol="SOL-USDT"><th scope="row"><a href="https://bingx.com/perpetual/SOL-USDT">SOL</a></th><td class="green">—</td><td class="red">—</td><td class="reading-time">—</td></tr>
+    </tbody>
+  </table>
+  <p class="bingx-note" id="bingx-status" role="status">Загружаем данные BingX…</p>
+</section>
+<section class="card"><div class="row"><div><b>Сигналы EMA / RSI</b><div class="notice">Сканирование по закрытым свечам. В режиме «Авто» первым источником служит BingX, резервным — Binance.</div></div></div><div class="controls"><select id="venue" aria-label="Биржа сигналов"><option value="auto" selected>Авто</option><option>BingX</option><option>Binance</option><option>Bybit</option></select><select id="interval" aria-label="Таймфрейм"><option value="5">5 минут</option><option value="15" selected>15 минут</option><option value="60">1 час</option></select><select id="count" aria-label="Число пар"><option value="10">Топ-10 пар</option><option value="20" selected>Топ-20 пар</option><option value="30">Топ-30 пар</option><option value="50">Топ-50 пар</option><option value="100">Топ-100 пар</option></select><button id="refresh">Сканировать</button></div><div class="notice" id="progress" style="margin-top:12px">Сканирование ещё не запущено.</div><div class="error small" id="error" role="alert" style="margin-top:8px"></div></section>
+<div class="section">Результаты сканирования</div><div class="grid"><section class="card"><div class="label">Проверено пар</div><div class="value" id="scanned">—</div></section><section class="card"><div class="label">LONG</div><div class="value green" id="longs">—</div></section><section class="card"><div class="label">SHORT</div><div class="value red" id="shorts">—</div></section><section class="card"><div class="label">WAIT</div><div class="value amber" id="waits">—</div></section></div>
+<section class="card"><div class="notice">Сначала идут сигналы LONG и SHORT. Внутри групп контракты отсортированы по обороту за сутки. Выбери строку, чтобы увидеть график.</div><div class="tablewrap"><table><thead><tr><th>Контракт</th><th>Цена (котировка)</th><th>Оборот 24ч*</th><th>RSI</th><th>Сигнал</th></tr></thead><tbody id="results"><tr><td colspan="5" class="muted">Ожидание данных…</td></tr></tbody></table></div></section>
+<div class="section">Подробности по инструменту</div><section class="card"><div class="row"><div><div class="label" id="selected">Выбери пару в таблице</div><div class="value" id="price">—</div></div><div id="signal" class="value amber">—</div></div><canvas id="chart" aria-label="График последних 60 закрытых свечей"></canvas><div class="grid"><div><div class="label">EMA 20</div><div class="value" id="ema20">—</div></div><div><div class="label">EMA 50</div><div class="value" id="ema50">—</div></div><div><div class="label">RSI 14</div><div class="value" id="rsi">—</div></div><div><div class="label">Тренд</div><div class="value" id="trend">—</div></div></div><div class="notice" id="explanation" style="margin-top:14px">График появится после сканирования.</div></section><div class="section">Проверка направления через час</div><section class="card"><div class="notice"><div id="score"></div><div id="score-detail"></div><div id="storage-error" role="status"></div>
+Сравниваем закрытие сигнальной свечи с закрытием ровно через час на той же бирже. Учитываем изменения LONG и SHORT. Одинаковая цена считается промахом. WAIT и пропуски исключены. Журнал хранит до 300 изменений в этом браузере. Для проверки снова просканируй тот же контракт и интервал.</div><div class="tablewrap"><table><thead><tr><th>МСК</th><th>Контракт</th><th>Сигнал</th><th>Цена</th><th>Через 1 ч</th></tr></thead><tbody id="history"><tr><td colspan="5">История пуста</td></tr></tbody></table></div><button id="clearHistory" style="margin-top:12px;background:#33445e">Очистить историю</button></section>
+<div class="footer">CoinGlass и биржевые данные обновляются по расписанию с возможной задержкой. Сканирование в открытой вкладке повторяется каждые 5 минут. *Оборот контрактов разных типов может иметь разные единицы. Статистика показывает направление цены. Комиссии и результат сделок в неё не входят. Приложение не выставляет ордера.</div></main>
 <script>
-'use strict';const $=id=>document.getElementById(id);let busy=false,records=[],selected='',lastPrices=[],lastOk=0;const fmt=(n,d=2)=>Number(n).toLocaleString('ru-RU',{maximumFractionDigits:d,minimumFractionDigits:d});const compact=n=>n>=1e9?fmt(n/1e9,1)+' млрд':n>=1e6?fmt(n/1e6,1)+' млн':n>=1e3?fmt(n/1e3,0)+' тыс':fmt(n,0);const priceFmt=n=>fmt(n,n>=100?2:n>=1?4:n>=.01?6:8);
+'use strict';const $=id=>document.getElementById(id);let busy=false,records=[],selected='',lastPrices=[],lastOk=0;const HIST_KEY='bybit-bot-history-v12';let history=[];try{history=JSON.parse(localStorage.getItem(HIST_KEY)||'[]');if(!Array.isArray(history))history=[]}catch(e){history=[]}const fmt=(n,d=2)=>Number(n).toLocaleString('ru-RU',{maximumFractionDigits:d,minimumFractionDigits:d});const compact=n=>n>=1e9?fmt(n/1e9,1)+' млрд':n>=1e6?fmt(n/1e6,1)+' млн':n>=1e3?fmt(n/1e3,0)+' тыс':fmt(n,0);const priceFmt=n=>fmt(n,n>=100?2:n>=1?4:n>=.01?6:8);
 function ema(v,p){let x=v.slice(0,p).reduce((a,b)=>a+b,0)/p,k=2/(p+1);for(let i=p;i<v.length;i++)x=k*v[i]+(1-k)*x;return x}function rsi(v,p=14){let g=0,l=0;for(let i=1;i<=p;i++){let d=v[i]-v[i-1];g+=Math.max(0,d);l+=Math.max(0,-d)}g/=p;l/=p;for(let i=p+1;i<v.length;i++){let d=v[i]-v[i-1];g=(g*(p-1)+Math.max(0,d))/p;l=(l*(p-1)+Math.max(0,-d))/p}return l===0?(g>0?100:50):100-100/(1+g/l)}
-async function api(path,params){const url=new URL('https://api.bybit.com/v5/market/'+path);url.search=new URLSearchParams(params);const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),12000);try{const res=await fetch(url,{cache:'no-store',signal:controller.signal});if(!res.ok)throw Error('HTTP '+res.status);const d=await res.json();if(d.retCode!==0)throw Error(d.retMsg||'Ошибка API');return d.result}finally{clearTimeout(timer)}}
-async function scanPair(ticker,interval){const data=await api('kline',{category:'linear',symbol:ticker.symbol,interval:String(interval),limit:'200'});if(!Array.isArray(data.list))throw Error('Нет свечей');const now=Date.now();const closed=data.list.filter(x=>Number(x[0])+interval*60000<=now).sort((a,b)=>Number(a[0])-Number(b[0]));const prices=closed.map(x=>Number(x[4]));if(prices.length<60||prices.some(x=>!Number.isFinite(x)||x<=0))throw Error('Недостаточно закрытых свечей');const e20=ema(prices,20),e50=ema(prices,50),r=rsi(prices),signal=e20>e50&&r>50&&r<70?'LONG':e20<e50&&r>30&&r<50?'SHORT':'WAIT';return {symbol:ticker.symbol,turnover:Number(ticker.turnover24h),price:prices.at(-1),e20,e50,r,signal,prices,closedAt:Number(closed.at(-1)[0])}}
+const bybitHosts = ['https://api.bytick.com', 'https://api.bybit.com', 'https://api.bybit.nl'];
+let preferredHost = bybitHosts[0];
+async function api(path, params) {
+  const hosts = [preferredHost, ...bybitHosts.filter(host => host !== preferredHost)];
+  let error;
+  for (const host of hosts) {
+    const url = new URL(host + '/v5/market/' + path);
+    url.search = new URLSearchParams(params);
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 9000);
+    try {
+      const res = await fetch(url, {cache: 'no-store', signal: controller.signal});
+      if (!res.ok) throw Error('HTTP ' + res.status);
+      const data = await res.json();
+      if (data.retCode !== 0 || !Array.isArray(data.result?.list)) throw Error(data.retMsg || 'Ошибка API');
+      preferredHost = host;
+      return {list: data.result.list, serverTime: Number(data.time)};
+    } catch (e) {
+      error = e;
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+  throw error;
+}
+
+async function scanPair(ticker, interval) {
+  const data = await barsFor(ticker, interval);
+  const barMs = interval * 60000;
+  const now = data.serverTime;
+  if (!Number.isFinite(now) || Math.abs(Date.now() - now) > 120000) throw Error('Проверь время биржи и устройства');
+  const closed = data.list.filter(bar => Number(bar[0]) + barMs <= now)
+    .sort((a,b) => Number(a[0])-Number(b[0]));
+  const prices = closed.map(bar => Number(bar[4]));
+  const closedAt = Number(closed.at(-1)?.[0]) + barMs;
+  if (prices.length < 60 || prices.some(x => !Number.isFinite(x) || x <= 0))
+    throw Error('Недостаточно закрытых свечей');
+  if (now - closedAt >= barMs) throw Error('Нет последней закрытой свечи');
+  const e20 = ema(prices, 20), e50 = ema(prices, 50), r = rsi(prices);
+  let signal = 'WAIT';
+  if (e20 > e50 && r > 50 && r < 70) signal = 'LONG';
+  if (e20 < e50 && r > 30 && r < 50) signal = 'SHORT';
+  return {
+    symbol: ticker.symbol, category: ticker.category, turnover: Number(ticker.turnover24h),
+    price: prices.at(-1), e20, e50, r, signal, prices, closedAt, interval,
+    closes: new Map(closed.map(bar => [Number(bar[0]) + barMs, Number(bar[4])]))
+  };
+}
+const bingxBase = 'https://open-api.bingx.com/openApi/swap';
+const binanceBase = 'https://fapi.binance.com/fapi/v1';
+const barNames = {5:'5m', 15:'15m', 60:'1h'};
+async function getPublic(url, params) {
+  const request = new URL(url);
+  if (params) request.search = new URLSearchParams(params);
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 10000);
+  try {
+    const response = await fetch(request, {cache:'no-store', signal:controller.signal});
+    if (!response.ok) throw Error('HTTP ' + response.status);
+    const data = await response.json();
+    if (data.code != null && Number(data.code) !== 0) throw Error('Ошибка биржи ' + data.code);
+    return data;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+async function tickerList(venue) {
+  if (venue === 'Bybit') {
+    const categories = ['linear', 'inverse'];
+    const results = await Promise.allSettled(categories.map(category => api('tickers', {category})));
+    const tickers = [];
+    results.forEach((result, i) => {
+      if (result.status === 'fulfilled') {
+        for (const ticker of result.value.list) tickers.push({...ticker, category:categories[i]});
+      }
+    });
+    return tickers;
+  }
+  const bingx = venue === 'BingX';
+  const [quotes, clock] = await Promise.all([
+    getPublic(bingx ? bingxBase + '/v2/quote/ticker' : binanceBase + '/ticker/24hr'),
+    getPublic(bingx ? bingxBase + '/v2/server/time' : binanceBase + '/time')
+  ]);
+  const list = bingx ? quotes.data : quotes;
+  const serverTime = Number(bingx ? clock.data.serverTime : clock.serverTime);
+  return list.filter(item => item.symbol?.endsWith(bingx ? '-USDT' : 'USDT'))
+    .map(item => ({symbol:item.symbol, lastPrice:item.lastPrice, turnover24h:item.quoteVolume,
+      category:venue, serverTime}));
+}
+async function barsFor(ticker, interval) {
+  const {category, symbol} = ticker;
+  if (category === 'BingX') {
+    const data = await getPublic(bingxBase + '/v3/quote/klines', {symbol, interval:barNames[interval], limit:200});
+    return {serverTime:ticker.serverTime, list:data.data.map(bar => [bar.time, bar.open, bar.high, bar.low, bar.close])};
+  }
+  if (category === 'Binance') {
+    const list = await getPublic(binanceBase + '/klines', {symbol, interval:barNames[interval], limit:200});
+    return {serverTime:ticker.serverTime, list};
+  }
+  return api('kline', {category, symbol, interval, limit:200});
+}
+async function scanVenue(venue, interval, count) {
+  const list = await tickerList(venue);
+  const tickers = list.filter(t => t.symbol && Number(t.turnover24h)>0 && Number(t.lastPrice)>0)
+    .sort((a,b) => Number(b.turnover24h)-Number(a.turnover24h)).slice(0, count);
+  if (!tickers.length) throw Error('Нет подходящих контрактов');
+  const output = [], failed = [];
+  for (let i=0; i<tickers.length; i+=4) {
+    const batch = tickers.slice(i,i+4);
+    const results = await Promise.allSettled(batch.map(t => scanPair(t, interval)));
+    results.forEach((result, j) => {
+      if (result.status === 'fulfilled') output.push(result.value);
+      else failed.push(batch[j].symbol + ' · ' + result.reason.message);
+    });
+    $('progress').textContent = venue + ' · проверено ' + (output.length+failed.length) + ' из ' + tickers.length;
+  }
+  if (!output.length) throw Error(failed[0] || 'Нет свечей');
+  return {tickers, failed, output};
+}
+async function scan() {
+  if (busy) return;
+  busy = true;
+  const automatic = $('venue').value === 'auto';
+  let venue = automatic ? 'BingX' : $('venue').value;
+  const interval = Number($('interval').value);
+  const count = Number($('count').value);
+  const controls = ['refresh', 'venue', 'interval', 'count'].map($);
+  controls.forEach(control => control.disabled = true);
+  $('error').textContent = '';
+  $('status').textContent = '● Сканирование';
+  $('status').style.color = '#ffcf78';
+  $('progress').textContent = 'Загружаем контракты ' + venue + '…';
+  try {
+    let report;
+    try {
+      report = await scanVenue(venue, interval, count);
+    } catch (e) {
+      if (!automatic) throw e;
+      venue = 'Binance';
+      report = await scanVenue(venue, interval, count);
+    }
+    const {tickers, failed, output} = report;
+    records = output;
+    render();
+    lastOk = Date.now();
+    $('progress').textContent = venue + ' · ' + interval + ' мин · ' + historyDate.format(lastOk) +
+      ' МСК · проверено ' + output.length + ' из ' + tickers.length;
+    updateHistory(output);
+    if (failed.length) $('error').textContent = 'Пропущено ' + failed.length + ' · ' + failed.slice(0,2).join(', ');
+    $('status').textContent = failed.length ? '● Частичные данные' : '● Обновлено';
+    $('status').style.color = failed.length ? '#ffcf78' : '#45dba7';
+  } catch (error) {
+    $('status').textContent = '● Нет обновления';
+    $('status').style.color = '#ff9eaa';
+    $('progress').textContent = lastOk ? 'Сохранён прошлый результат · ' + historyDate.format(lastOk) + ' МСК' : 'Нет актуальных данных';
+    $('error').textContent = venue + ' · ' + error.message + '. Можно выбрать другую биржу.';
+  } finally {
+    busy = false;
+    controls.forEach(control => control.disabled = false);
+  }
+}
 function draw(prices){const c=$('chart'),ctx=c.getContext('2d');if(!ctx)return;const w=c.clientWidth,h=c.clientHeight,dpr=devicePixelRatio||1;c.width=Math.round(w*dpr);c.height=Math.round(h*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,w,h);if(prices.length<2)return;let lo=Math.min(...prices),hi=Math.max(...prices),pad=(hi-lo)*.12||hi*.01,min=lo-pad,max=hi+pad;ctx.strokeStyle='#33435d';for(let i=1;i<=3;i++){let y=h*i/4;ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(w,y);ctx.stroke()}ctx.strokeStyle='#62a8ff';ctx.lineWidth=2.4;ctx.beginPath();prices.forEach((p,i)=>{let x=4+i*(w-8)/(prices.length-1),y=8+(max-p)/(max-min)*(h-16);i?ctx.lineTo(x,y):ctx.moveTo(x,y)});ctx.stroke()}
-function detail(symbol){const r=records.find(x=>x.symbol===symbol);if(!r)return;selected=symbol;$('selected').textContent=r.symbol+' · последняя закрытая свеча: '+new Date(r.closedAt).toLocaleString('ru-RU');$('price').textContent=priceFmt(r.price)+' USDT';$('signal').textContent=r.signal;$('signal').className='value '+(r.signal==='LONG'?'green':r.signal==='SHORT'?'red':'amber');$('ema20').textContent=priceFmt(r.e20);$('ema50').textContent=priceFmt(r.e50);$('rsi').textContent=fmt(r.r,1);$('trend').textContent=r.e20>r.e50?'Вверх':r.e20<r.e50?'Вниз':'Ровно';$('explanation').textContent=r.signal==='LONG'?'EMA20 выше EMA50 и RSI между 50 и 70. Условный LONG.':r.signal==='SHORT'?'EMA20 ниже EMA50 и RSI между 30 и 50. Условный SHORT.':'Условия LONG и SHORT не выполнены: WAIT.';lastPrices=r.prices.slice(-60);draw(lastPrices)}
-function render(){const rank={LONG:0,SHORT:1,WAIT:2};records.sort((a,b)=>rank[a.signal]-rank[b.signal]||b.turnover-a.turnover);$('scanned').textContent=records.length;$('longs').textContent=records.filter(x=>x.signal==='LONG').length;$('shorts').textContent=records.filter(x=>x.signal==='SHORT').length;$('waits').textContent=records.filter(x=>x.signal==='WAIT').length;const tbody=$('results');tbody.replaceChildren();for(const r of records){const tr=document.createElement('tr');tr.dataset.symbol=r.symbol;const fields=[r.symbol,priceFmt(r.price),compact(r.turnover),fmt(r.r,1),r.signal];fields.forEach((value,i)=>{const td=document.createElement('td');td.textContent=value;if(i===4){td.className=r.signal==='LONG'?'green':r.signal==='SHORT'?'red':'amber'}tr.appendChild(td)});tr.addEventListener('click',()=>detail(r.symbol));tbody.appendChild(tr)}if(!records.length){const tr=document.createElement('tr'),td=document.createElement('td');td.colSpan=5;td.textContent='Нет результатов. Проверь подключение.';tr.appendChild(td);tbody.appendChild(tr)}detail(records.some(x=>x.symbol===selected)?selected:records[0]?.symbol)}
-async function scan(){if(busy)return;busy=true;$('refresh').disabled=true;$('error').textContent='';$('status').textContent='● Сканирование';$('status').style.color='#ffcf78';$('progress').textContent='Получаем список контрактов и обороты…';try{const interval=Number($('interval').value),count=Number($('count').value);const result=await api('tickers',{category:'linear'});if(!Array.isArray(result.list))throw Error('Список тикеров недоступен');const tickers=result.list.filter(t=>/^[A-Z0-9]+USDT$/.test(t.symbol)&&Number(t.turnover24h)>0).sort((a,b)=>Number(b.turnover24h)-Number(a.turnover24h)).slice(0,count);if(!tickers.length)throw Error('Подходящие USDT-пары не найдены');const output=[],failed=[];let done=0;for(let i=0;i<tickers.length;i+=3){const batch=tickers.slice(i,i+3);const res=await Promise.allSettled(batch.map(t=>scanPair(t,interval)));res.forEach((r,j)=>{if(r.status==='fulfilled')output.push(r.value);else failed.push(batch[j].symbol+': '+r.reason.message)});done+=batch.length;$('progress').textContent='Проверено '+done+' из '+tickers.length+' пар…'}if(!output.length)throw Error('Не удалось загрузить свечи ни по одной паре. '+failed.slice(0,2).join('; '));records=output;render();lastOk=Date.now();$('progress').textContent='Обновлено: '+new Date(lastOk).toLocaleString('ru-RU')+' · проверено '+output.length+' из '+tickers.length+' пар'+(failed.length?' · ошибок: '+failed.length:'');if(failed.length)$('error').textContent='Часть пар не проверена: '+failed.slice(0,4).join('; ');$('status').textContent='● Данные актуальны';$('status').style.color='#45dba7'}catch(e){$('status').textContent='● Ошибка / устарело';$('status').style.color='#ff9eaa';$('progress').textContent=lastOk?'Последние успешные данные: '+new Date(lastOk).toLocaleString('ru-RU'):'Нет актуальных данных';$('error').textContent='Ошибка загрузки: '+e.message+'. Возможны CORS, ограничения API или региона.'}finally{busy=false;$('refresh').disabled=false}}
-$('refresh').addEventListener('click',scan);$('interval').addEventListener('change',scan);$('count').addEventListener('change',scan);window.addEventListener('resize',()=>draw(lastPrices));document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-lastOk>300000)scan()});setInterval(()=>{if(!document.hidden)scan()},300000);scan();
+function detail(symbol){const r=records.find(x=>x.category+':'+x.symbol===symbol);if(!r)return;selected=symbol;$('selected').textContent=r.category.toUpperCase()+' · '+r.symbol+' · последняя закрытая свеча: '+historyDate.format(r.closedAt)+' МСК';$('price').textContent=priceFmt(r.price)+' (котировка контракта)';$('signal').textContent=r.signal;$('signal').className='value '+(r.signal==='LONG'?'green':r.signal==='SHORT'?'red':'amber');$('ema20').textContent=priceFmt(r.e20);$('ema50').textContent=priceFmt(r.e50);$('rsi').textContent=fmt(r.r,1);$('trend').textContent=r.e20>r.e50?'Вверх':r.e20<r.e50?'Вниз':'Ровно';$('explanation').textContent=r.signal==='LONG'?'EMA20 выше EMA50 и RSI между 50 и 70. Условный LONG.':r.signal==='SHORT'?'EMA20 ниже EMA50 и RSI между 30 и 50. Условный SHORT.':'Условия LONG и SHORT не выполнены: WAIT.';lastPrices=r.prices.slice(-60);draw(lastPrices)}
+function render(){const rank={LONG:0,SHORT:1,WAIT:2};records.sort((a,b)=>rank[a.signal]-rank[b.signal]||b.turnover-a.turnover);$('scanned').textContent=records.length;$('longs').textContent=records.filter(x=>x.signal==='LONG').length;$('shorts').textContent=records.filter(x=>x.signal==='SHORT').length;$('waits').textContent=records.filter(x=>x.signal==='WAIT').length;const tbody=$('results');tbody.replaceChildren();for(const r of records){const tr=document.createElement('tr');tr.dataset.symbol=r.category+':'+r.symbol;const fields=[r.symbol+' ('+r.category+')',priceFmt(r.price),compact(r.turnover),fmt(r.r,1),r.signal];fields.forEach((value,i)=>{const td=document.createElement('td');td.textContent=value;if(i===4){td.className=r.signal==='LONG'?'green':r.signal==='SHORT'?'red':'amber'}tr.appendChild(td)});tr.addEventListener('click',()=>detail(r.category+':'+r.symbol));tbody.appendChild(tr)}if(!records.length){const tr=document.createElement('tr'),td=document.createElement('td');td.colSpan=5;td.textContent='Нет результатов. Проверь подключение.';tr.appendChild(td);tbody.appendChild(tr)}detail(records.some(x=>x.category+':'+x.symbol===selected)?selected:(records[0]?records[0].category+':'+records[0].symbol:null))}
+const hourMs = 3600000;
+const historyDate = new Intl.DateTimeFormat('ru-RU', {
+  timeZone: 'Europe/Moscow', day:'2-digit', month:'2-digit', hour:'2-digit', minute:'2-digit'
+});
+function directional(item) {
+  return ['LONG', 'SHORT'].includes(item.signal) && Number.isFinite(item.closedAt)
+    && item.price > 0 && item.time < item.closedAt + hourMs;
+}
+function isHit(item) {
+  return item.signal === 'LONG' ? item.resultPrice > item.price : item.resultPrice < item.price;
+}
+function renderHistory() {
+  const body = $('history');
+  body.replaceChildren();
+  const signals = history.filter(directional);
+  const completed = signals.filter(h => h.resultPrice > 0);
+  const hits = completed.filter(isHit).length;
+  const waiting = signals.filter(h => !h.resultPrice && h.closedAt + hourMs > Date.now()).length;
+  const gaps = signals.length - completed.length - waiting;
+  $('score').textContent = completed.length
+    ? 'Верное направление · ' + hits + ' из ' + completed.length + ' (' + fmt(100*hits/completed.length, 1) + '%)'
+    : 'Завершённых проверок пока нет';
+  $('score-detail').textContent = 'В ожидании ' + waiting + ' · без итоговой свечи ' + gaps;
+  for (const h of history.slice(0, 80)) {
+    const tr = body.insertRow();
+    const label = h.interval ? h.symbol + ' · ' + h.interval + ' мин' : h.symbol;
+    let result = '—';
+    if (directional(h)) {
+      if (h.resultPrice > 0) result = (isHit(h) ? 'Верно · ' : 'Мимо · ') + priceFmt(h.resultPrice);
+      else result = h.closedAt + hourMs > Date.now() ? 'Ожидание' : 'Нет свечи';
+    }
+    const recorded = h.closedAt || h.time;
+    const when = Number.isFinite(recorded) ? historyDate.format(recorded) : '—';
+    for (const value of [when, label, h.signal, priceFmt(h.price), result]) {
+      tr.insertCell().textContent = value;
+    }
+  }
+  if (!history.length) {
+    const cell = body.insertRow().insertCell();
+    cell.colSpan = 5;
+    cell.textContent = 'История пуста';
+  }
+}
+function updateHistory(output) {
+  const time = Date.now();
+  for (const r of output) {
+    const key = r.category + ':' + r.symbol;
+    const matches = history.filter(h => h.symbol === key && h.interval === r.interval);
+    for (const h of matches) {
+      if (!directional(h) || h.resultPrice) continue;
+      const price = r.closes.get(h.closedAt + hourMs);
+      if (price > 0) h.resultPrice = price;
+    }
+    const previous = matches[0];
+    if (previous && (previous.signal === r.signal || previous.closedAt >= r.closedAt)) continue;
+    history.unshift({time, symbol:key, signal:r.signal, price:r.price, interval:r.interval, closedAt:r.closedAt});
+  }
+  history = history.slice(0, 300);
+  try {
+    localStorage.setItem(HIST_KEY, JSON.stringify(history));
+    $('storage-error').textContent = '';
+  } catch {
+    $('storage-error').textContent = 'Браузер заблокировал сохранение истории. Данные хранятся до перезагрузки.';
+  }
+  renderHistory();
+}
+$('clearHistory').addEventListener('click',()=>{if(confirm('Очистить локальную историю сигналов?')){history=[];try{localStorage.removeItem(HIST_KEY)}catch(e){}renderHistory()}});renderHistory();$('venue').addEventListener('change',scan);$('refresh').addEventListener('click',scan);$('interval').addEventListener('change',scan);$('count').addEventListener('change',scan);window.addEventListener('resize',()=>draw(lastPrices));document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-lastOk>300000)scan()});setInterval(()=>{if(!document.hidden)scan()},300000);scan();
+</script>
+<script>
+(() => {
+  'use strict';
+  const snapshotUrl = 'https://raw.githubusercontent.com/Arkadiyepta/bybit-ai-bot-/bingx-data/ratios.json';
+  const rows = [...document.querySelectorAll('tr[data-bingx-symbol]')];
+  const button = document.getElementById('bingx-refresh');
+  const status = document.getElementById('bingx-status');
+  const percent = new Intl.NumberFormat('ru-RU', {
+    style: 'percent', minimumFractionDigits: 2, maximumFractionDigits: 2
+  });
+  const date = new Intl.DateTimeFormat('ru-RU', {
+    timeZone: 'Europe/Moscow', day: '2-digit', month: '2-digit',
+    hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
+  });
+  const pollMs = 5 * 60_000;
+  let lastAttempt = 0;
+
+  function clearRow(row, message) {
+    row.cells[1].textContent = '—';
+    row.cells[2].textContent = '—';
+    row.cells[3].className = 'reading-time';
+    row.cells[3].textContent = message;
+  }
+
+  function showReading(row, item) {
+    const messages = {
+      no_venue_data: 'Биржа не выделена',
+      no_data: 'Нет замера',
+      access_denied: 'Нет доступа',
+      api_error: 'Ошибка API',
+      invalid_data: 'Ошибка данных'
+    };
+    if (!item || item.status !== 'ok' || item.scope !== 'bingx') {
+      clearRow(row, messages[item?.status] || 'Нет данных');
+      return;
+    }
+    const {ratio, time} = item;
+    if (!Number.isFinite(ratio) || ratio < 0 || !Number.isSafeInteger(time) ||
+        time < 1_000_000_000_000 || time > Date.now() + 60_000) {
+      clearRow(row, 'Ошибка данных');
+      return;
+    }
+    const longBps = Math.round(10000 * (ratio / (1 + ratio)));
+    row.cells[1].textContent = percent.format(longBps / 10000);
+    row.cells[2].textContent = percent.format((10000 - longBps) / 10000);
+    const when = document.createElement('time');
+    when.dateTime = new Date(time).toISOString();
+    when.textContent = date.format(time);
+    const timeCell = row.cells[3];
+    timeCell.className = 'reading-time';
+    timeCell.replaceChildren(when);
+    const step = /^(\d+)(m|h|d)$/.exec(item.pointInterval || '');
+    const stepMs = step ? Number(step[1]) * {m: 60_000, h: 3_600_000, d: 86_400_000}[step[2]] : 0;
+    if (Date.now() - time > Math.max(45 * 60_000, 2 * stepMs)) {
+      timeCell.append('Устарело');
+      timeCell.classList.add('old-reading');
+    }
+  }
+
+  async function refreshRatios() {
+    if (button.disabled) return;
+    button.disabled = true;
+    lastAttempt = Date.now();
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 12_000);
+    try {
+      const response = await fetch(snapshotUrl, {cache: 'no-store', signal: controller.signal});
+      if (response.status === 404) {
+        rows.forEach(row => clearRow(row, 'Ожидание'));
+        status.textContent = 'Ожидаем первую выгрузку BingX.';
+        return;
+      }
+      if (!response.ok) throw new Error('HTTP ' + response.status);
+      const data = await response.json();
+      if (data.version !== 1 || !data.symbols || typeof data.symbols !== 'object') {
+        throw new Error('Invalid snapshot');
+      }
+      if (data.status === 'needs_key') {
+        rows.forEach(row => clearRow(row, 'Нет данных'));
+        status.textContent = 'Для долей счетов нужен ключ BingX с правом чтения и отдельная выборка по бирже.';
+        return;
+      }
+      if (data.status !== 'ready') throw new Error('Unknown snapshot status');
+      rows.forEach(row => showReading(row, data.symbols[row.dataset.bingxSymbol]));
+      status.textContent = Object.values(data.symbols).some(item => item?.status === 'no_venue_data')
+        ? '«Биржа не выделена» означает, что BingX не указала отдельную выборку своих счетов.'
+        : 'Для каждого контракта показана последняя доступная точка за 12 часов.';
+    } catch {
+      rows.forEach(row => clearRow(row, 'Нет данных'));
+      status.textContent = 'Не удалось получить сводку. Можно повторить запрос.';
+    } finally {
+      clearTimeout(timeout);
+      button.disabled = false;
+    }
+  }
+
+  button.addEventListener('click', refreshRatios);
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden && Date.now() - lastAttempt >= pollMs) refreshRatios();
+  });
+  setInterval(() => { if (!document.hidden) refreshRatios(); }, pollMs);
+  refreshRatios();
+})();
+(() => {
+  'use strict';
+  const base = 'https://raw.githubusercontent.com/Arkadiyepta/bybit-ai-bot-/bingx-data/';
+  const coins = ['BTC', 'ETH', 'ZEC', 'SOL'];
+  const sources = ['bingx', 'binance', 'bybit'];
+  const table = document.querySelector('#sync-quotes tbody');
+  const details = document.getElementById('market-details');
+  const status = document.getElementById('market-status');
+  const button = document.getElementById('market-refresh');
+  const price = new Intl.NumberFormat('ru-RU', {maximumFractionDigits: 4});
+  const pct = new Intl.NumberFormat('ru-RU', {style: 'percent', maximumFractionDigits: 4});
+  const stamp = new Intl.DateTimeFormat('ru-RU', {
+    timeZone:'Europe/Moscow', day:'2-digit', month:'2-digit', year:'numeric',
+    hour:'2-digit', minute:'2-digit', hourCycle:'h23'
+  });
+  const barMs = 900_000;
+  let latest;
+  let lastAttempt = 0;
+  const valid = value => Number.isFinite(value);
+  const showPrice = value => valid(value) && value > 0 ? price.format(value) : '—';
+
+  const coinButtons = [...document.querySelectorAll('.coin-tabs button')];
+  let selectedCoin = 'BTC';
+  const releases = {BTC:'bitcoin/bitcoin', ETH:'ethereum/go-ethereum', ZEC:'zcash/zcash', SOL:'anza-xyz/agave'};
+  const usd = new Intl.NumberFormat('ru-RU', {maximumFractionDigits:2});
+  const shortPct = new Intl.NumberFormat('ru-RU', {style:'percent', maximumFractionDigits:2, signDisplay:'exceptZero'});
+  function money(n) {
+    if (!valid(n) || n < 0) return '—';
+    if (n >= 1e9) return '$' + usd.format(n/1e9) + ' млрд';
+    if (n >= 1e6) return '$' + usd.format(n/1e6) + ' млн';
+    if (n >= 1e3) return '$' + usd.format(n/1e3) + ' тыс.';
+    return '$' + usd.format(n);
+  }
+
+  function showSummary(point) {
+    const coin = selectedCoin;
+    $('cg-link').href = 'https://www.coinglass.com/currencies/' + coin;
+    $('cg-map').href = 'https://www.coinglass.com/LiquidationHeatMap/' + coin + '?mode=coin';
+    $('release-link').href = 'https://github.com/' + releases[coin] + '/releases';
+    $('social-link').href = 'https://x.com/search?q=%24' + coin + '&f=live';
+    $('market-subtitle').textContent = coin + ' · структура цены и позиции';
+    const good = Number.isSafeInteger(point?.time) && point.time <= Date.now() + 60000 && point.time > 1e12;
+    const cg = good ? point : {};
+    const stale = good && Date.now() - cg.time > 3*barMs;
+    $('cg-status').textContent = good
+      ? 'По рынку · ' + stamp.format(cg.time) + ' МСК' + (stale ? ' · устарело' : '')
+      : latest ? 'Свежая сводка CoinGlass недоступна' : 'Загружаем сводку…';
+    $('cg-oi').textContent = money(cg.openInterestUsd);
+    $('cg-change').textContent = valid(cg.change24h) ? shortPct.format(cg.change24h) + ' за 24 ч' : 'Изменение за 24 ч —';
+    $('cg-volume').textContent = money(cg.volume24hUsd);
+    $('cg-funding').textContent = 'Фандинг · ' + (valid(cg.weightedFunding) ? pct.format(cg.weightedFunding) : '—');
+    $('cg-total').textContent = money(cg.liquidated24hUsd);
+    const long = cg.liquidatedLongUsd, short = cg.liquidatedShortUsd;
+    const hasSplit = valid(long) && valid(short) && long >= 0 && short >= 0 && long+short > 0;
+    $('liq-bar').hidden = !hasSplit;
+    if (hasSplit) $('liq-long').style.width = 100 * long/(long+short) + '%';
+    $('cg-long').textContent = 'Лонги ' + money(long);
+    $('cg-short').textContent = 'Шорты ' + money(short);
+    const list = $('news-list');
+    list.replaceChildren();
+    for (const article of Array.isArray(latest?.news) ? latest.news : []) {
+      if (!article.coins?.includes(coin) || !Number.isSafeInteger(article.time) ||
+          Date.now()-article.time > 48*3600000 || article.time > Date.now()+60000) continue;
+      let url;
+      try { url = new URL(article.url); } catch { continue; }
+      if (url.protocol !== 'https:' || !['www.coindesk.com','coindesk.com','cointelegraph.com','t.me','github.com'].includes(url.hostname)) continue;
+      const item = document.createElement('li');
+      const link = document.createElement('a');
+      link.href = url.href;
+      link.rel = 'noopener noreferrer';
+      link.target = '_blank';
+      link.textContent = article.title;
+      item.append(link, document.createElement('br'), article.source + ' · ' + stamp.format(article.time) + ' МСК');
+      list.append(item);
+      if (list.children.length >= 4) break;
+    }
+    if (!list.children.length) list.textContent = 'За 48 часов подходящих заголовков в загруженных источниках нет.';
+  }
+
+  function pivotState(bar, upper) {
+    const level = upper ? bar.pivotHigh : bar.pivotLow;
+    if (!valid(level)) return '—';
+    const peak = upper ? bar.high : bar.low;
+    const beyond = value => upper ? value > level : value < level;
+    let label = '';
+    if (beyond(bar.close)) label = ' · пробой закрытием';
+    else if (beyond(peak) && bar.close !== level) label = ' · свип';
+    else if (peak === level || bar.close === level) label = ' · касание';
+    return showPrice(level) + label;
+  }
+
+  function field(label, value) {
+    const dt = document.createElement('dt'), dd = document.createElement('dd');
+    dt.textContent = label;
+    dd.textContent = value;
+    details.append(dt, dd);
+  }
+
+  const liveOi = new Map();
+  async function updateOpenInterest() {
+    const coin = selectedCoin;
+    const symbol = coin + '-USDT';
+    try {
+      const {data} = await getPublic(bingxBase + '/v2/quote/openInterest', {symbol});
+      const time = Number(data.time), usdt = Number(data.openInterest);
+      if (data.symbol !== symbol || data.openInterest == null || data.openInterest === '' ||
+          !Number.isSafeInteger(time) || Math.abs(Date.now()-time) > 300000 ||
+          !Number.isFinite(usdt) || usdt < 0 || time <= (liveOi.get(coin)?.time || 0)) return;
+      liveOi.set(coin, {time, usdt});
+      if (selectedCoin === coin) showInterest(latest?.symbols[coin] || {});
+    } catch {
+      // The scheduled reading keeps its exchange timestamp when a live request fails.
+      if (selectedCoin === coin) showInterest(latest?.symbols[coin] || {});
+    }
+  }
+
+  function showInterest(row) {
+    const marketOi = row.coinglass?.openInterestUsd;
+    const current = liveOi.get(selectedCoin);
+    const venueOi = current && current.time > (row.oiBingx?.time || 0) ? current : row.oiBingx;
+    const hasOI = valid(venueOi?.usdt) && Number.isSafeInteger(venueOi?.time)
+      && venueOi.time > 1e12 && venueOi.time <= Date.now() + 60000;
+    for (const side of ['long','short']) {
+      $('market-'+side).textContent = money(marketOi).replace('$','');
+      $('bx-'+side).textContent = hasOI ? money(venueOi.usdt).replace('$','') : '—';
+    }
+    $('bx-time').textContent = hasOI ? 'BingX · ' + stamp.format(venueOi.time) + ' МСК' +
+      (Date.now() - venueOi.time > 3*barMs ? ' · устарело' : '') : 'Нет замера открытых позиций BingX';
+  }
+
+  function detail() {
+    details.replaceChildren();
+    const row = latest?.symbols[selectedCoin] || {};
+    showSummary(row.coinglass);
+    showInterest(row);
+    if (!latest) $('cg-status').textContent = status.textContent;
+
+    const bar = row.bingx;
+    if (valid(bar?.priorLow) && valid(bar?.priorHigh)) {
+      let state = 'Закрытие внутри диапазона';
+      if (bar.close > bar.priorHigh) state = 'Закрытие выше диапазона';
+      else if (bar.close < bar.priorLow) state = 'Закрытие ниже диапазона';
+      else if (bar.high > bar.priorHigh && bar.low < bar.priorLow) state = 'Выход за обе границы и возврат';
+      else if (bar.high > bar.priorHigh) state = 'Выход выше и возврат к диапазону';
+      else if (bar.low < bar.priorLow) state = 'Выход ниже и возврат к диапазону';
+      else if (bar.high === bar.priorHigh || bar.low === bar.priorLow) state = 'Касание границы';
+      field('Диапазон предыдущих 4 ч · BingX', showPrice(bar.priorLow)+' – '+showPrice(bar.priorHigh));
+      field('Последняя свеча 15 мин', state);
+      field('Локальный максимум · BingX', pivotState(bar, true));
+      field('Локальный минимум · BingX', pivotState(bar, false));
+    } else {
+      field('Структура цены · BingX', 'Нет полного окна свечей');
+    }
+    const funding = row.fundingBingx;
+    field('Последний расчёт фандинга · BingX', valid(funding?.rate) && valid(funding?.time)
+      ? pct.format(funding.rate)+' · '+stamp.format(funding.time)+' МСК' : '—');
+    const oi = row.oiBinance;
+    field('Открытый интерес · Binance USDⓈ-M', valid(oi?.usd)
+      ? price.format(Math.round(oi.usd/10000)/100)+' млн USDT' : '—');
+    field('Изменение OI в монетах за 1 ч · Binance', valid(oi?.change1h)
+      ? (oi.change1h > 0 ? '+' : '') + pct.format(oi.change1h) : '—');
+    const top = row.positionsTopBinance;
+    field('Объём позиций топ-трейдеров Binance · лонг / шорт', valid(top?.long) && valid(top?.short)
+      ? pct.format(top.long)+' / '+pct.format(top.short) : '—');
+    const counts = row.accountsBinance;
+    field('Счета Binance · лонг / шорт', valid(counts?.long) && valid(counts?.short)
+      ? pct.format(counts.long)+' / '+pct.format(counts.short) : '—');
+  }
+
+  function render(error = '') {
+    table.replaceChildren();
+    for (const coin of coins) {
+      const row = table.insertRow();
+      const head = document.createElement('th');
+      head.scope = 'row';
+      head.textContent = coin;
+      row.appendChild(head);
+      for (const venue of sources) row.insertCell().textContent = showPrice(latest?.symbols[coin]?.[venue]?.close);
+    }
+    for (const row of table.rows) {
+      row.classList.toggle('chosen', row.cells[0].textContent === selectedCoin);
+    }
+    if (!latest) status.textContent = error || 'Загружаем закрытия…';
+    else {
+      const stale = Date.now() - latest.closeTime > 3*barMs;
+      status.textContent = 'Закрытие '+stamp.format(latest.closeTime)+' МСК'+(stale ? ' · устарело' : '')+
+        (error ? ' · '+error : '');
+    }
+    detail();
+  }
+
+  async function refresh() {
+    if (button.disabled) return;
+    button.disabled = true;
+    updateOpenInterest();
+    lastAttempt = Date.now();
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 12_000);
+    try {
+      const r = await fetch(base+'market.json', {cache:'no-store', signal:controller.signal});
+      if (!r.ok) throw Error();
+      const data = await r.json();
+      if (data.version !== 1 || typeof data.symbols !== 'object' || !data.symbols ||
+          !Number.isSafeInteger(data.closeTime) || data.closeTime % barMs !== 0 ||
+          data.closeTime < 1_000_000_000_000 || data.closeTime > Date.now()+60_000) throw Error();
+      if (!latest || data.closeTime >= latest.closeTime) latest = data;
+      render();
+    } catch { render('Сводка недоступна'); }
+    finally { clearTimeout(timer); button.disabled = false; }
+  }
+  for (const button of coinButtons) {
+    button.addEventListener('click', () => {
+      selectedCoin = button.textContent;
+      coinButtons.forEach(tab => tab.setAttribute('aria-pressed', String(tab === button)));
+      render();
+      updateOpenInterest();
+    });
+  }
+  button.addEventListener('click', refresh);
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden && Date.now()-lastAttempt >= 300_000) refresh();
+  });
+  setInterval(() => { if (!document.hidden) refresh(); }, 300_000);
+  setInterval(() => { if (!document.hidden) updateOpenInterest(); }, 60000);
+  render();
+  refresh();
+})();
+
 </script></body></html>

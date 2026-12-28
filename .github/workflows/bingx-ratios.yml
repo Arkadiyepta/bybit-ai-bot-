@@ -1,0 +1,65 @@
+name: BingX account ratios
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '8,23,38,53 * * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/bingx-ratios.yml'
+      - 'scripts/bingx_ratios.py'
+      - 'scripts/market_snapshot.py'
+      - 'scripts/coinglass_summary.py'
+      - 'scripts/market_news.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bingx-account-ratios
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Collect synchronized market data
+        id: market
+        continue-on-error: true
+        run: python3 -B scripts/market_snapshot.py "$RUNNER_TEMP/market.json"
+      - name: Fetch BingX account statistics
+        env:
+          BINGX_API_KEY: ${{ secrets.BINGX_API_KEY }}
+          BINGX_API_SECRET: ${{ secrets.BINGX_API_SECRET }}
+        run: python3 scripts/bingx_ratios.py "$RUNNER_TEMP/ratios.json"
+      - name: Publish market statistics to the data branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          ref=refs/heads/bingx-data
+          if git ls-remote --exit-code origin "$ref" > /dev/null; then
+            git fetch --no-tags --depth=1 origin "$ref"
+            git switch --detach FETCH_HEAD
+          else
+            status=$?
+            if [ "$status" -ne 2 ]; then exit "$status"; fi
+            git switch --orphan bingx-data
+          fi
+          cp "$RUNNER_TEMP/ratios.json" ratios.json
+          git add -- ratios.json
+          if [ -s "$RUNNER_TEMP/market.json" ]; then
+            cp "$RUNNER_TEMP/market.json" market.json
+            git add -- market.json
+          fi
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh CoinGlass and exchange statistics'
+          git push origin "HEAD:$ref"
+      - name: Report a market data outage
+        if: steps.market.outcome == 'failure'
+        run: exit 1
