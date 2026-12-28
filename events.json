@@ -85,6 +85,14 @@
         "Новости ООН"
       ],
       "sources": 22
+    },
+    {
+      "at": 1798498887708,
+      "cryptoSnapshot": true,
+      "failed": [
+        "Новости ООН"
+      ],
+      "sources": 22
     }
   ],
   "end": 1798524000000,
@@ -392,8 +400,26 @@
       "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
       "topic": "Крипто",
       "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase"
+    },
+    {
+      "firstSeen": 1798498887592,
+      "kind": "media",
+      "published": 1798498217000,
+      "source": "BBC · русский",
+      "title": "Трамп пошел по пути ограниченного удара по Кубе. Что будет дальше, пока неясно",
+      "topic": "Политика и конфликты",
+      "url": "https://www.bbc.com/russian/articles/cw2441p9r7z5o"
+    },
+    {
+      "firstSeen": 1798498887575,
+      "kind": "media",
+      "published": 1798498188000,
+      "source": "CNBC · мир",
+      "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+      "topic": "Политика и конфликты",
+      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
     }
   ],
-  "updatedAt": 1798497838865,
+  "updatedAt": 1798498887708,
   "version": 1
 }
