@@ -49,7 +49,7 @@
 @media(max-width:360px){main{padding-left:9px;padding-right:9px}.card{padding:11px}.bingx-table td,.bingx-table th{font-size:11px}.cg-grid>div{padding:10px 7px}.cg-grid strong{font-size:15px}.cg-grid small{font-size:10px}.bingx-table .reading-time{font-size:11px}.bingx-heading{gap:6px}}
 #share-table th:first-child{width:48%}#share-table th:last-child{width:26%}
 #share-table tbody th{font-weight:500;line-height:1.35;font-size:12px}
-</style><link rel="stylesheet" href="./hourly.css?v=16"><script src="./hourly.js?v=16" defer></script></head><body><main><div class="top"><div><div class="brand">Криптосканер <span class="muted small">v1.6</span></div><div class="muted small">Бессрочные контракты · время МСК</div></div><div class="pill" id="status" role="status">● Ожидание</div></div>
+</style><link rel="stylesheet" href="./hourly.css?v=17"><script src="./events.js?v=17" defer></script><script src="./hourly.js?v=17" defer></script></head><body><main><div class="top"><div><div class="brand">Криптосканер <span class="muted small">v1.7</span></div><div class="muted small">Бессрочные контракты · время МСК</div></div><div class="pill" id="status" role="status">● Ожидание</div></div>
 <section class="card hourly" id="hourly" aria-labelledby="hourly-heading">
   <div class="bingx-heading">
     <h2 id="hourly-heading">Прогноз на час</h2>
@@ -75,6 +75,22 @@
     <div id="h-stamp" class="bingx-note"></div>
     <p id="h-evidence" class="bingx-note"></p>
     </div>
+    <p id="events-alert" hidden></p>
+    <details class="method" id="events-panel">
+      <summary>Экономика и политика <span id="events-hint"></span></summary>
+      <p class="bingx-note" id="events-state" role="status">Загружаем сводку…</p>
+      <div id="events-tabs" role="group" aria-label="Новости и календарь">
+        <button type="button" data-news="hour" aria-pressed="true">К свече</button>
+        <button type="button" data-news="calendar">Календарь</button>
+        <button type="button" data-news="official">Регуляторы</button>
+        <button type="button" data-news="media">Мировые СМИ</button>
+        <button type="button" data-news="crypto">Крипто</button>
+      </div>
+      <p id="events-lead"></p>
+      <ul id="events-list"></ul>
+      <button type="button" id="events-more" hidden>Показать ещё</button>
+      <p>Публикации служат для сверки с движением цены. Один инфоповод может появиться в нескольких СМИ. Влияние на курс по совпадению времени установить нельзя.</p>
+    </details>
     <p id="h-quality-note" class="bingx-note" hidden></p>
     <details class="method" id="h-quality">
       <summary>Ликвидность и ошибки <span id="h-quality-n"></span></summary>

@@ -373,7 +373,7 @@
       if(v){
         const match=v.direction===call(c,t).direction;
         row.append(make('p','Binance USD-M за час до '+time.format(v.asOf)+' МСК. Покупатели инициировали сделки на '+compact.format(v.takerBuyUsdt)+' USDT ('+fmt(v.buyShare*100,1)+'%), продавцы — '+compact.format(v.takerSellUsdt)+' USDT ('+fmt((1-v.buyShare)*100,1)+'%). Доли открытых позиций по этим цифрам определить нельзя.'),
-          make('p','Модель с данными Binance '+(match?'совпала с базовой':'разошлась с базовой')+'. На 336 предыдущих часах у неё '+v.hits+' попаданий, у базовой — '+call(c,t).stats.correct+'.'+
+          make('p','Модель с данными Binance '+(match?'совпала с базовой':'разошлась с базовой')+'. За предыдущие 336 часов число попаданий у неё — '+v.hits+', у базовой — '+call(c,t).stats.correct+'.'+
           (result(c,t)?(result(c,t).actual===v.direction?' За этот час попала.':' За этот час ошиблась.'):''),
           match?'':'h-weak'));
       }else row.append(make('p','Нет синхронного сравнения с Binance для этого прогноза.'));
@@ -410,6 +410,7 @@
       cell(tr,'td',r?(r.hit?'Верно':'Мимо'):status,!r?'muted':r.hit?'green':'red');
     }
     const times=underTest(t).map(k=>call(k,t).issuedAt);
+    window.dispatchEvent(new CustomEvent('scanner-hour',{detail:{t,issued:times}}));
     by('stamp').textContent=times.length?'Данные свечей до '+time.format(t-h)+' · '+(new Set(times).size===1?'Запись в '+stamp.format(times[0]):'Время записи по монетам в журнале'):'Для выбранного часа нет записей.';
     const local=underTest(t).map(k=>call(k,t).stats);
     const sum=k=>local.reduce((a,s)=>a+s[k],0);
