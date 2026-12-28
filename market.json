@@ -1,0 +1,241 @@
+{
+  "version": 1,
+  "closeTime": 1798492500000,
+  "symbols": {
+    "BTC": {
+      "coinglass": {
+        "time": 1798492560000,
+        "openInterestUsd": 35080000000.0,
+        "change24h": -0.0466,
+        "volume24hUsd": 58500000000.0,
+        "weightedFunding": 4.4999999999999996e-05,
+        "liquidatedLongUsd": 105420000.0,
+        "liquidatedShortUsd": 27110000.0,
+        "liquidated24hUsd": 132530000.0
+      },
+      "bingx": {
+        "close": 48628.9,
+        "high": 48748.5,
+        "low": 48620.4,
+        "priorHigh": 48781.6,
+        "priorLow": 48373.4,
+        "pivotHigh": 48781.6,
+        "pivotLow": 48373.4
+      },
+      "oiBingx": {
+        "usdt": 565571346.4,
+        "time": 1798492942210
+      },
+      "fundingBingx": {
+        "rate": 4.5e-05,
+        "time": 1798473600000
+      }
+    },
+    "ETH": {
+      "coinglass": {
+        "time": 1798492440000,
+        "openInterestUsd": 19260000000.0,
+        "change24h": -0.042800000000000005,
+        "volume24hUsd": 26800000000.0,
+        "weightedFunding": 4.4000000000000006e-05,
+        "liquidatedLongUsd": 43060000.0,
+        "liquidatedShortUsd": 12950000.0,
+        "liquidated24hUsd": 56000000.0
+      },
+      "bingx": {
+        "close": 1556.71,
+        "high": 1560.64,
+        "low": 1554.34,
+        "priorHigh": 1558.28,
+        "priorLow": 1538.71,
+        "pivotHigh": 1558.28,
+        "pivotLow": 1538.71
+      },
+      "oiBingx": {
+        "usdt": 171579285.26,
+        "time": 1798492942471
+      },
+      "fundingBingx": {
+        "rate": 2.5e-05,
+        "time": 1798473600000
+      }
+    },
+    "ZEC": {
+      "coinglass": {
+        "time": 1798492740000,
+        "openInterestUsd": 1720000000.0,
+        "change24h": -0.037599999999999995,
+        "volume24hUsd": 4900000000.0,
+        "weightedFunding": 7.7e-05,
+        "liquidatedLongUsd": 7210000.0,
+        "liquidatedShortUsd": 3790000.0,
+        "liquidated24hUsd": 11000000.0
+      },
+      "bingx": {
+        "close": 809.58,
+        "high": 814.58,
+        "low": 808.75,
+        "priorHigh": 819.43,
+        "priorLow": 788.25,
+        "pivotHigh": 819.43,
+        "pivotLow": 791.88
+      },
+      "oiBingx": {
+        "usdt": 52297524.21,
+        "time": 1798492942732
+      },
+      "fundingBingx": {
+        "rate": 0.0001,
+        "time": 1798473600000
+      }
+    },
+    "SOL": {
+      "coinglass": {
+        "time": 1798492860000,
+        "openInterestUsd": 3560000000.0,
+        "change24h": -0.0147,
+        "volume24hUsd": 4760000000.0,
+        "weightedFunding": 6e-05,
+        "liquidatedLongUsd": 7280000.0,
+        "liquidatedShortUsd": 1190000.0,
+        "liquidated24hUsd": 8460000.0
+      },
+      "bingx": {
+        "close": 59.341,
+        "high": 59.443,
+        "low": 59.231,
+        "priorHigh": 59.62,
+        "priorLow": 58.918,
+        "pivotHigh": 59.62,
+        "pivotLow": 58.918
+      },
+      "oiBingx": {
+        "usdt": 79074803.824,
+        "time": 1798492942916
+      },
+      "fundingBingx": {
+        "rate": 5.1e-05,
+        "time": 1798473600000
+      }
+    }
+  },
+  "news": [
+    {
+      "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+      "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": 1798491372000,
+      "source": "Cointelegraph",
+      "coins": [
+        "ETH"
+      ]
+    },
+    {
+      "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+      "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": 1798486806000,
+      "source": "Cointelegraph",
+      "coins": [
+        "ETH"
+      ]
+    },
+    {
+      "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+      "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": 1798485430000,
+      "source": "Cointelegraph",
+      "coins": [
+        "BTC"
+      ]
+    },
+    {
+      "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+      "url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": 1798476209000,
+      "source": "Cointelegraph",
+      "coins": [
+        "BTC"
+      ]
+    },
+    {
+      "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
+      "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": 1798467423000,
+      "source": "Cointelegraph",
+      "coins": [
+        "BTC"
+      ]
+    },
+    {
+      "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
+      "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": 1798454195000,
+      "source": "Cointelegraph",
+      "coins": [
+        "BTC"
+      ]
+    },
+    {
+      "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
+      "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
+      "time": 1798446930000,
+      "source": "CoinDesk",
+      "coins": [
+        "BTC"
+      ]
+    },
+    {
+      "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
+      "url": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
+      "time": 1798444470000,
+      "source": "CoinDesk",
+      "coins": [
+        "BTC"
+      ]
+    },
+    {
+      "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
+      "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
+      "time": 1798434530000,
+      "source": "CoinDesk",
+      "coins": [
+        "BTC"
+      ]
+    },
+    {
+      "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
+      "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
+      "time": 1798430665000,
+      "source": "CoinDesk",
+      "coins": [
+        "BTC"
+      ]
+    },
+    {
+      "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+      "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": 1798428504000,
+      "source": "Cointelegraph",
+      "coins": [
+        "BTC"
+      ]
+    },
+    {
+      "title": "Coinbase\u2019s Christmas exploit, Bitcoin\u2019s Santa rally: Hodler\u2019s Digest",
+      "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": 1798422083000,
+      "source": "Cointelegraph",
+      "coins": [
+        "BTC"
+      ]
+    },
+    {
+      "title": "Bitcoin\u2019s government adoption came with a hefty price tag in 2026",
+      "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": 1798372800000,
+      "source": "Cointelegraph",
+      "coins": [
+        "BTC"
+      ]
+    }
+  ]
+}
