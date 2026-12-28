@@ -8,6 +8,7 @@ from datetime import datetime
 from pathlib import Path
 
 from paper import MINUTE, sync_paper
+import liquidity
 from hourly_model import HOUR, VERSION, TEST, TRAIN, WINDOW, direction, forecast
 from market_snapshot import BINGX, SYMBOLS, clock, fetch, number
 
@@ -221,6 +222,7 @@ def main():
         out = advance(state,market,now,lambda:clock('bingx'))
         at = max(now, out.get('updatedAt',0))
         sync_paper(out,at,candles)
+        at = liquidity.update(out, at, lambda: clock('bingx'), candles)
         if out != state:
             out['updatedAt'] = at
     if args.input == '-' and not out['calls']:

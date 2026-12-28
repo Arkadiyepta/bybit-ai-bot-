@@ -99,7 +99,7 @@ def solve(gram, cross):
     return [row[-1] for row in a]
 
 
-def forecast(bars):
+def forecast(bars, extras=None):
     """Rolling out-of-sample test. No retuning on the scored window."""
     # The first TEST target uses a complete 200-bar input and TRAIN resolved
     # targets. The final live forecast is two indices beyond the last bar.
@@ -111,7 +111,19 @@ def forecast(bars):
         raise ValueError("Non-contiguous hourly data")
     samples = [indicators(bars[i-WINDOW+1:i+1]) for i in range(WINDOW-1, len(bars))]
     outputs = [sign(r["close"] - r["open"]) for r in bars[WINDOW+1:]]
-    d = len(NAMES)
+    names = NAMES
+    if extras is not None:
+        # Keep each historical input aligned with the last observable H1 candle.
+        extra_names = tuple(extras[bars[-1]['time']])
+        if not extra_names or set(extra_names).intersection(names):
+            raise ValueError("Invalid feature names")
+        names += extra_names
+        for j, (x, old, technical) in enumerate(samples):
+            extra = extras[bars[j+WINDOW-1]['time']]
+            if tuple(extra) != extra_names or not all(-1 <= v <= 1 for v in extra.values()):
+                raise ValueError("Invalid external measurement")
+            samples[j] = (x + tuple(extra.values()), old, technical)
+    d = len(names)
     gram = [[0.]*d for _ in range(d)]
     cross = [0.]*d
 
@@ -153,5 +165,5 @@ def forecast(bars):
             test["pairedHits"] += int(pred == y)
     return {"direction": direction(pred), "previousRule": old, "stats": test,
             "features": technical, "score": round(score, 7),
-            "contribution": {name:round(v, 7) for name,v in zip(NAMES, terms)},
+            "contribution": {name:round(v, 7) for name,v in zip(names, terms)},
             "asOf": bars[-1]["time"]+HOUR}

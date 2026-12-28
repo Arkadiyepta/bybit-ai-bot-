@@ -1,0 +1,143 @@
+{
+  "contracts": {
+    "BTC": {
+      "baseline": {
+        "ambiguous": 0,
+        "closed": 93,
+        "hits": 96,
+        "meanNetPct": -0.0837104,
+        "noEntry": 99,
+        "wins": 29
+      },
+      "hours": 192,
+      "withBinance": {
+        "ambiguous": 0,
+        "closed": 93,
+        "hits": 94,
+        "meanNetPct": -0.0668793,
+        "noEntry": 99,
+        "wins": 29
+      }
+    },
+    "ETH": {
+      "baseline": {
+        "ambiguous": 0,
+        "closed": 91,
+        "hits": 108,
+        "meanNetPct": -0.0784964,
+        "noEntry": 101,
+        "wins": 33
+      },
+      "hours": 192,
+      "withBinance": {
+        "ambiguous": 0,
+        "closed": 92,
+        "hits": 109,
+        "meanNetPct": -0.0786981,
+        "noEntry": 100,
+        "wins": 33
+      }
+    },
+    "SOL": {
+      "baseline": {
+        "ambiguous": 0,
+        "closed": 98,
+        "hits": 90,
+        "meanNetPct": -0.1473441,
+        "noEntry": 94,
+        "wins": 27
+      },
+      "hours": 192,
+      "withBinance": {
+        "ambiguous": 0,
+        "closed": 98,
+        "hits": 88,
+        "meanNetPct": -0.1224812,
+        "noEntry": 94,
+        "wins": 28
+      }
+    },
+    "ZEC": {
+      "baseline": {
+        "ambiguous": 0,
+        "closed": 97,
+        "hits": 85,
+        "meanNetPct": -0.2305739,
+        "noEntry": 95,
+        "wins": 27
+      },
+      "hours": 192,
+      "withBinance": {
+        "ambiguous": 0,
+        "closed": 97,
+        "hits": 80,
+        "meanNetPct": -0.2457372,
+        "noEntry": 95,
+        "wins": 25
+      }
+    }
+  },
+  "endExclusiveMs": 1798495200000,
+  "extraFeatures": "Binance USD-M H1 flow, activity, basis",
+  "first7d": {
+    "baseline": {
+      "ambiguous": 0,
+      "closed": 326,
+      "hits": 344,
+      "meanNetPct": -0.1221626,
+      "noEntry": 346,
+      "wins": 103
+    },
+    "hours": 672,
+    "withBinance": {
+      "ambiguous": 0,
+      "closed": 327,
+      "hits": 336,
+      "meanNetPct": -0.1119556,
+      "noEntry": 345,
+      "wins": 103
+    }
+  },
+  "full": {
+    "baseline": {
+      "ambiguous": 0,
+      "closed": 379,
+      "hits": 379,
+      "meanNetPct": -0.1365003,
+      "noEntry": 389,
+      "wins": 116
+    },
+    "hours": 768,
+    "withBinance": {
+      "ambiguous": 0,
+      "closed": 380,
+      "hits": 371,
+      "meanNetPct": -0.129736,
+      "noEntry": 388,
+      "wins": 115
+    }
+  },
+  "historicBooks": false,
+  "last24h": {
+    "baseline": {
+      "ambiguous": 0,
+      "closed": 53,
+      "hits": 35,
+      "meanNetPct": -0.2246908,
+      "noEntry": 43,
+      "wins": 13
+    },
+    "hours": 96,
+    "withBinance": {
+      "ambiguous": 0,
+      "closed": 53,
+      "hits": 35,
+      "meanNetPct": -0.2394374,
+      "noEntry": 43,
+      "wins": 12
+    }
+  },
+  "reference": "BingX USDT perpetual",
+  "simulation": true,
+  "startMs": 1797804000000
+}
