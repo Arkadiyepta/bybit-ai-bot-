@@ -55,6 +55,14 @@
       "source": "Банк Японии",
       "title": "Статистика платежей и расчётов",
       "url": "https://www.boj.or.jp/en/about/calendar/index.htm"
+    },
+    {
+      "firstSeen": 1798497832376,
+      "original": "Metropolitan Area Employment and Unemployment (Monthly)",
+      "scheduled": 1798642800000,
+      "source": "BLS",
+      "title": "Занятость и безработица в городских агломерациях США",
+      "url": "https://www.bls.gov/schedule/"
     }
   ],
   "checks": [
@@ -67,6 +75,14 @@
         "BLS · PPI",
         "BLS · занятость",
         "BLS · вакансии"
+      ],
+      "sources": 22
+    },
+    {
+      "at": 1798497838865,
+      "cryptoSnapshot": true,
+      "failed": [
+        "Новости ООН"
       ],
       "sources": 22
     }
@@ -378,6 +394,6 @@
       "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase"
     }
   ],
-  "updatedAt": 1798497790926,
+  "updatedAt": 1798497838865,
   "version": 1
 }
