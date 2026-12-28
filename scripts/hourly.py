@@ -7,6 +7,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from pathlib import Path
 
+from paper import MINUTE, sync_paper
 from hourly_model import HOUR, VERSION, TEST, TRAIN, WINDOW, direction, forecast
 from market_snapshot import BINGX, SYMBOLS, clock, fetch, number
 
@@ -68,7 +69,7 @@ def parse(rows, delta, end):
 
 
 def candles(coin, delta, start, end):
-    interval = {HOUR:'1h', QUARTER:'15m'}[delta]
+    interval = {HOUR:'1h', QUARTER:'15m', MINUTE:'1m'}[delta]
     limit = (end-start)//delta
     if not (1 <= limit <= 1000):
         raise ValueError('Bad request length')
@@ -212,11 +213,16 @@ def main():
     if args.market and args.market.exists():
         market = json.loads(args.market.read_text())
     # No network requests after all outstanding labels have been checked.
-    if state.get('summary',{}).get('phase') in ('complete','incomplete') and not state['summary']['pending']:
+    if (state.get('summary',{}).get('phase') in ('complete','incomplete')
+            and not state['summary']['pending'] and 'paper' in state and not state['paper']['pending']):
         out = state
     else:
         now = clock('bingx')
         out = advance(state,market,now,lambda:clock('bingx'))
+        at = max(now, out.get('updatedAt',0))
+        sync_paper(out,at,candles)
+        if out != state:
+            out['updatedAt'] = at
     if args.input == '-' and not out['calls']:
         raise RuntimeError("No forward forecasts issued; retry on the next run")
     Path(args.output).write_text(json.dumps(out,indent=2,allow_nan=False,sort_keys=True)+'\n')
