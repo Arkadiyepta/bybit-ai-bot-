@@ -12,6 +12,9 @@ on:
       - 'scripts/market_snapshot.py'
       - 'scripts/coinglass_summary.py'
       - 'scripts/market_news.py'
+      - 'scripts/hourly.py'
+      - 'scripts/hourly_model.py'
+      - 'tests/test_hourly.py'
 
 permissions:
   contents: write
@@ -31,6 +34,29 @@ jobs:
         id: market
         continue-on-error: true
         run: python3 -B scripts/market_snapshot.py "$RUNNER_TEMP/market.json"
+      - name: Record and verify public BingX hourly forecasts
+        id: hourly
+        continue-on-error: true
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ "$GITHUB_EVENT_NAME" != schedule ]; then
+            python3 -B -m unittest discover -s tests -p test_hourly.py
+          fi
+          ref=refs/heads/bingx-data
+          previous=-
+          if git ls-remote --exit-code origin "$ref" > /dev/null; then
+            git fetch --no-tags --depth=1 origin "$ref"
+            if git cat-file -e FETCH_HEAD:hourly.json 2>/dev/null; then
+              previous="$RUNNER_TEMP/previous.json"
+              git show FETCH_HEAD:hourly.json > "$previous"
+            fi
+          else
+            status=$?
+            if [ "$status" -ne 2 ]; then exit "$status"; fi
+          fi
+          python3 -B scripts/hourly.py "$previous" "$RUNNER_TEMP/hourly.tmp" --market "$RUNNER_TEMP/market.json"
+          mv "$RUNNER_TEMP/hourly.tmp" "$RUNNER_TEMP/hourly.json"
       - name: Fetch BingX account statistics
         env:
           BINGX_API_KEY: ${{ secrets.BINGX_API_KEY }}
@@ -55,11 +81,22 @@ jobs:
             cp "$RUNNER_TEMP/market.json" market.json
             git add -- market.json
           fi
+          if [ -s "$RUNNER_TEMP/hourly.json" ]; then
+            # A second writer may have published while we were collecting.
+            # Never roll back its journal or erase forecasts on a partial run.
+            if { [ ! -e hourly.json ] && [ ! -e "$RUNNER_TEMP/previous.json" ]; } ||
+                cmp -s hourly.json "$RUNNER_TEMP/previous.json"; then
+              cp "$RUNNER_TEMP/hourly.json" hourly.json
+              git add -- hourly.json
+            else
+              echo "::notice::Forecast journal advanced concurrently. Recheck next run."
+            fi
+          fi
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Refresh CoinGlass and exchange statistics'
+          git commit -m 'Refresh CoinGlass, exchange statistics and hourly forecasts'
           git push origin "HEAD:$ref"
-      - name: Report a market data outage
-        if: steps.market.outcome == 'failure'
+      - name: Report unavailable data or forecast failure
+        if: steps.market.outcome == 'failure' || steps.hourly.outcome == 'failure'
         run: exit 1
