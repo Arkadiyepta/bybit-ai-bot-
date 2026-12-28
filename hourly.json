@@ -252,6 +252,73 @@
   "end": 1798524000000,
   "instrument": "USDT perpetual",
   "model": "h1-ridge-1",
+  "paper": {
+    "ambiguous": 0,
+    "checked": 0,
+    "closed": 0,
+    "losses": 0,
+    "meanAfterFee": null,
+    "missing": [],
+    "noEntry": 0,
+    "pending": [],
+    "planned": 4,
+    "wins": 0
+  },
+  "plans": {
+    "BTC-1798498800000": {
+      "coin": "BTC",
+      "deadline": 1798502400000,
+      "direction": "LONG",
+      "entry": 48616.7,
+      "expires": 1798499700000,
+      "fee": 0.0005,
+      "model": "limit15-atr14-v1",
+      "plannedAt": 1798496113915,
+      "start": 1798498800000,
+      "stop": 48450.6,
+      "target": 48948.9
+    },
+    "ETH-1798498800000": {
+      "coin": "ETH",
+      "deadline": 1798502400000,
+      "direction": "LONG",
+      "entry": 1554.44,
+      "expires": 1798499700000,
+      "fee": 0.0005,
+      "model": "limit15-atr14-v1",
+      "plannedAt": 1798496113915,
+      "start": 1798498800000,
+      "stop": 1548.99,
+      "target": 1565.34
+    },
+    "SOL-1798498800000": {
+      "coin": "SOL",
+      "deadline": 1798502400000,
+      "direction": "SHORT",
+      "entry": 59.191,
+      "expires": 1798499700000,
+      "fee": 0.0005,
+      "model": "limit15-atr14-v1",
+      "plannedAt": 1798496113915,
+      "start": 1798498800000,
+      "stop": 59.408,
+      "target": 58.757
+    },
+    "ZEC-1798498800000": {
+      "coin": "ZEC",
+      "deadline": 1798502400000,
+      "direction": "SHORT",
+      "entry": 802.48,
+      "expires": 1798499700000,
+      "fee": 0.0005,
+      "model": "limit15-atr14-v1",
+      "plannedAt": 1798496113915,
+      "start": 1798498800000,
+      "stop": 807.89,
+      "target": 791.66
+    }
+  },
+  "positions": {},
   "results": {},
   "start": 1798498800000,
   "step": 3600000,
@@ -345,7 +412,7 @@
     "ZEC",
     "SOL"
   ],
-  "updatedAt": 1798495622933,
+  "updatedAt": 1798496113915,
   "venue": "BingX",
   "version": 1
 }
