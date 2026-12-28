@@ -47,6 +47,8 @@
 .controls>*{min-width:125px}
 @media(max-width:425px){.brand{font-size:18px}.card{padding:13px}.cg-grid span{font-size:12px}.cg-grid small{font-size:11px}.bingx-table td{font-size:12px}.bingx-table tbody th{font-size:12px}.resource-links,.liq-sides{font-size:12px}.bingx-heading h2{font-size:16px}}
 @media(max-width:360px){main{padding-left:9px;padding-right:9px}.card{padding:11px}.bingx-table td,.bingx-table th{font-size:11px}.cg-grid>div{padding:10px 7px}.cg-grid strong{font-size:15px}.cg-grid small{font-size:10px}.bingx-table .reading-time{font-size:11px}.bingx-heading{gap:6px}}
+#share-table th:first-child{width:48%}#share-table th:last-child{width:26%}
+#share-table tbody th{font-weight:500;line-height:1.35;font-size:12px}
 </style></head><body><main><div class="top"><div><div class="brand">Криптосканер <span class="muted small">v1.3</span></div><div class="muted small">Бессрочные контракты · время МСК</div></div><div class="pill" id="status" role="status">● Ожидание</div></div>
 <section class="card overview-card" aria-labelledby="market-title">
   <div class="bingx-heading">
@@ -74,6 +76,17 @@
   </table>
   <p class="bingx-note" id="bx-time"></p>
   <p class="bingx-note">У каждого контракта две стороны. Номинал каждой равен открытому интересу. Складывать колонки нельзя. Размер залога трейдеров неизвестен.</p>
+  <div id="position-shares">
+    <h3>Распределение · Binance</h3>
+    <p class="bingx-note" id="shares-time"></p>
+    <table class="bingx-table" id="share-table" aria-label="Доли позиций и счетов на Binance">
+      <thead><tr><th scope="col">Выборка</th><th scope="col">Лонг</th><th scope="col">Шорт</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Объём позиций топ-трейдеров</th><td id="top-long" class="green">—</td><td id="top-short" class="red">—</td></tr>
+        <tr><th scope="row">Все счета с позицией</th><td id="accounts-long" class="green">—</td><td id="accounts-short" class="red">—</td></tr>
+      </tbody>
+    </table>
+  </div>
   <div class="liq-head"><span>Ликвидации за 24 ч</span><strong id="cg-total">—</strong></div>
   <div class="liq-bar" id="liq-bar" hidden><div id="liq-long"></div></div>
   <div class="liq-sides"><span id="cg-long">Лонги —</span><span id="cg-short">Шорты —</span></div>
@@ -91,6 +104,7 @@
   <details class="method">
     <summary>Как читать показатели</summary>
     <p>CoinGlass объединяет данные бирж в долларах США. Фандинг взвешен по открытому интересу. Полоса показывает доли фактических ликвидаций за 24 часа. Карта показывает расчётные зоны возможных ликвидаций.</p>
+    <p>Для Binance первая строка показывает доли чистых позиций по объёму у 20% трейдеров с наибольшим балансом маржи. Во второй строке у каждого счёта с позицией одинаковый вес. Данные не позволяют пересчитать эти проценты в суммы залога.</p>
     <p>В таблице приведены цены закрытия бессрочных контрактов USDT. Прочерк означает пропуск. Для свипа цена выходит за уровень и закрывается обратно. Локальный экстремум подтверждают две свечи с каждой стороны. Закрытие за ним отмечается как пробой. Ретест требует отдельной проверки на следующих свечах.</p>
   </details>
   <details class="method" id="market-news">
@@ -184,7 +198,7 @@ async function getPublic(url, params) {
   const request = new URL(url);
   if (params) request.search = new URLSearchParams(params);
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 10000);
+  const timer = setTimeout(() => controller.abort(), 22000);
   try {
     const response = await fetch(request, {cache:'no-store', signal:controller.signal});
     if (!response.ok) throw Error('HTTP ' + response.status);
@@ -626,11 +640,18 @@ $('clearHistory').addEventListener('click',()=>{if(confirm('Очистить л�
     field('Изменение OI в монетах за 1 ч · Binance', valid(oi?.change1h)
       ? (oi.change1h > 0 ? '+' : '') + pct.format(oi.change1h) : '—');
     const top = row.positionsTopBinance;
-    field('Объём позиций топ-трейдеров Binance · лонг / шорт', valid(top?.long) && valid(top?.short)
-      ? pct.format(top.long)+' / '+pct.format(top.short) : '—');
-    const counts = row.accountsBinance;
-    field('Счета Binance · лонг / шорт', valid(counts?.long) && valid(counts?.short)
-      ? pct.format(counts.long)+' / '+pct.format(counts.short) : '—');
+    const accounts = row.accountsBinance;
+    for (const [prefix, observation] of [['top',top], ['accounts',accounts]]) {
+      for (const side of ['long','short']) {
+        const value = observation?.[side];
+        $(prefix+'-'+side).textContent = valid(value) && observation.time === latest?.closeTime
+          ? pct.format(value) : '—';
+      }
+    }
+    $('shares-time').textContent = latest && (top || accounts)
+      ? stamp.format(latest.closeTime)+' МСК'+(Date.now()-latest.closeTime > 3*barMs ? ' · устарело' : '')
+      : 'Нет синхронного замера';
+
   }
 
   function render(error = '') {
@@ -655,6 +676,87 @@ $('clearHistory').addEventListener('click',()=>{if(confirm('Очистить л�
     detail();
   }
 
+  // Match the exact public snapshot boundary, even when the browser is ahead.
+  async function fillClose(row, venue, coin, end) {
+    const start = end - barMs;
+    const symbol = coin + 'USDT';
+    let candle;
+    if (venue === 'binance') {
+      const bars = await getPublic(binanceBase + '/klines', {
+        symbol, interval:'15m', startTime:start, endTime:end-1, limit:1
+      });
+      candle = bars.find(item => Number(item[0]) === start && Number(item[6]) === end-1);
+    } else {
+      const bars = await api('kline', {category:'linear', symbol, interval:15, start, end:end-1, limit:1});
+      if (!(bars.serverTime >= end)) return;
+      candle = bars.list.find(item => Number(item[0]) === start);
+    }
+    const close = Number(candle?.[4]);
+    if (valid(close) && close > 0) row[venue] = {close};
+  }
+
+  async function fillStats(row, field, series, coin, end) {
+    const symbol = coin + 'USDT';
+    const rows = await getPublic('https://fapi.binance.com/futures/data/' + series, {
+      symbol, period:'15m', startTime:end-5*barMs, endTime:end, limit:8
+    });
+    const at = time => rows.find(item => item.symbol === symbol && Number(item.timestamp) === time);
+    const last = at(end);
+    if (!last) return;
+    if (field === 'oiBinance') {
+      const previous = Number(at(end-4*barMs)?.sumOpenInterest);
+      const volume = Number(last.sumOpenInterest);
+      const usd = Number(last.sumOpenInterestValue);
+      if (!valid(usd) || usd <= 0) return;
+      row[field] = {usd, time:end};
+      if (valid(previous) && previous > 0 && valid(volume) && volume > 0)
+        row[field].change1h = volume/previous - 1;
+    } else {
+      if (last.longAccount == null || last.shortAccount == null) return;
+      const long = Number(last.longAccount), short = Number(last.shortAccount);
+      if (long >= 0 && short >= 0 && long <= 1 && short <= 1 && Math.abs(long+short-1) < 0.001)
+        row[field] = {long, short, time:end};
+    }
+  }
+
+  const pendingRequests = new WeakMap();
+  async function fillMissing(snapshot) {
+    const end = snapshot.closeTime;
+    if (Date.now() - end > 3*barMs) return;
+    if (!pendingRequests.has(snapshot)) pendingRequests.set(snapshot, new Set());
+    const pending = pendingRequests.get(snapshot);
+    async function apply(coin, field, request) {
+      const row = snapshot.symbols[coin];
+      const key = coin + field;
+      if (!row || row[field] || pending.has(key) || snapshot !== latest) return;
+      pending.add(key);
+      try {
+        await request(row);
+        if (row[field] && snapshot === latest) render();
+      } catch {
+        // Missing values are shown as dashes until a matching observation arrives.
+      } finally {
+        pending.delete(key);
+      }
+    }
+    const selected = selectedCoin;
+    const queue = [selected, ...coins.filter(coin => coin !== selected)];
+    async function quotes(venue) {
+      for (const coin of queue) {
+        await apply(coin, venue, row => fillClose(row, venue, coin, end));
+      }
+    }
+    async function positions() {
+      for (const [field, series] of [
+        ['positionsTopBinance','topLongShortPositionRatio'],
+        ['accountsBinance','globalLongShortAccountRatio'], ['oiBinance','openInterestHist']
+      ]) {
+        if (selected !== selectedCoin) break;
+        await apply(selected, field, row => fillStats(row, field, series, selected, end));
+      }
+    }
+    await Promise.all([quotes('binance'), quotes('bybit'), positions()]);
+  }
   async function refresh() {
     if (button.disabled) return;
     button.disabled = true;
@@ -669,8 +771,14 @@ $('clearHistory').addEventListener('click',()=>{if(confirm('Очистить л�
       if (data.version !== 1 || typeof data.symbols !== 'object' || !data.symbols ||
           !Number.isSafeInteger(data.closeTime) || data.closeTime % barMs !== 0 ||
           data.closeTime < 1_000_000_000_000 || data.closeTime > Date.now()+60_000) throw Error();
+      if (latest?.closeTime === data.closeTime) {
+        for (const coin of coins) {
+          data.symbols[coin] = {...latest.symbols[coin], ...data.symbols[coin]};
+        }
+      }
       if (!latest || data.closeTime >= latest.closeTime) latest = data;
       render();
+      fillMissing(latest);
     } catch { render('Сводка недоступна'); }
     finally { clearTimeout(timer); button.disabled = false; }
   }
@@ -679,6 +787,7 @@ $('clearHistory').addEventListener('click',()=>{if(confirm('Очистить л�
       selectedCoin = button.textContent;
       coinButtons.forEach(tab => tab.setAttribute('aria-pressed', String(tab === button)));
       render();
+      if (latest) fillMissing(latest);
       updateOpenInterest();
     });
   }
