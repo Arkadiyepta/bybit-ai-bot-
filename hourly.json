@@ -1,0 +1,351 @@
+{
+  "calls": {
+    "BTC-1798498800000": {
+      "asOf": 1798495200000,
+      "coin": "BTC",
+      "context": {
+        "coinglass": {
+          "change24h": -0.0424,
+          "liquidatedLongUsd": 101200000.0,
+          "liquidatedShortUsd": 29010000.0,
+          "openInterestUsd": 34970000000.0,
+          "time": 1798495260000,
+          "volume24hUsd": 57500000000.0,
+          "weightedFunding": 4.4999999999999996e-05
+        },
+        "fundingBingx": {
+          "rate": 4.5e-05,
+          "time": 1798473600000
+        },
+        "oiBingx": {
+          "time": 1798495619603,
+          "usdt": 549612575.4
+        }
+      },
+      "contribution": {
+        "balance": 0.0399439,
+        "body": 0.0055524,
+        "momentum": -0.0031963,
+        "rsi": -0.0062283,
+        "structure": -0.0,
+        "trend": -0.0023015,
+        "volume": -0.0014649
+      },
+      "direction": "LONG",
+      "features": {
+        "atr": 332.142857,
+        "change6h": 0.0017246,
+        "close": 48616.7,
+        "ema20": 48625.05024,
+        "ema50": 48892.767952,
+        "pattern": "range",
+        "priorHigh": 48931.3,
+        "priorLow": 47657.7,
+        "relativeVolume": 0.537,
+        "rsi": 47.21
+      },
+      "issuedAt": 1798495622933,
+      "previousRule": "SHORT",
+      "score": 0.0323053,
+      "start": 1798498800000,
+      "stats": {
+        "correct": 172,
+        "down": 159,
+        "end": 1798495200000,
+        "flat": 0,
+        "n": 336,
+        "originalHits": 111,
+        "originalN": 218,
+        "pairedHits": 115,
+        "previous": 155,
+        "start": 1797285600000,
+        "up": 177
+      }
+    },
+    "ETH-1798498800000": {
+      "asOf": 1798495200000,
+      "coin": "ETH",
+      "context": {
+        "coinglass": {
+          "change24h": -0.0436,
+          "liquidatedLongUsd": 41340000.0,
+          "liquidatedShortUsd": 17410000.0,
+          "openInterestUsd": 19200000000.0,
+          "time": 1798495260000,
+          "volume24hUsd": 26640000000.0,
+          "weightedFunding": 3.8e-05
+        },
+        "fundingBingx": {
+          "rate": 2.5e-05,
+          "time": 1798473600000
+        },
+        "oiBingx": {
+          "time": 1798495619810,
+          "usdt": 179001155.64
+        }
+      },
+      "contribution": {
+        "balance": 0.0692781,
+        "body": -0.000589,
+        "momentum": -0.0066454,
+        "rsi": -0.0012835,
+        "structure": 0.1079879,
+        "trend": 0.0267574,
+        "volume": 0.000338
+      },
+      "direction": "LONG",
+      "features": {
+        "atr": 10.908571,
+        "change6h": 0.0089966,
+        "close": 1554.44,
+        "ema20": 1550.504989,
+        "ema50": 1561.274242,
+        "pattern": "sweepHigh",
+        "priorHigh": 1558.36,
+        "priorLow": 1522.0,
+        "relativeVolume": 2.028,
+        "rsi": 50.33
+      },
+      "issuedAt": 1798495622933,
+      "previousRule": "WAIT",
+      "score": 0.1958436,
+      "start": 1798498800000,
+      "stats": {
+        "correct": 181,
+        "down": 158,
+        "end": 1798495200000,
+        "flat": 0,
+        "n": 336,
+        "originalHits": 101,
+        "originalN": 208,
+        "pairedHits": 114,
+        "previous": 165,
+        "start": 1797285600000,
+        "up": 178
+      }
+    },
+    "SOL-1798498800000": {
+      "asOf": 1798495200000,
+      "coin": "SOL",
+      "context": {
+        "coinglass": {
+          "change24h": -0.023399999999999997,
+          "liquidatedLongUsd": 6900000.0,
+          "liquidatedShortUsd": 1230000.0,
+          "openInterestUsd": 3530000000.0,
+          "time": 1798495320000,
+          "volume24hUsd": 4690000000.0,
+          "weightedFunding": 6e-05
+        },
+        "fundingBingx": {
+          "rate": 5.1e-05,
+          "time": 1798473600000
+        },
+        "oiBingx": {
+          "time": 1798495620244,
+          "usdt": 80981896.422
+        }
+      },
+      "contribution": {
+        "balance": 0.0071237,
+        "body": -0.0026902,
+        "momentum": -0.020425,
+        "rsi": -0.0029877,
+        "structure": -0.0651084,
+        "trend": 0.015857,
+        "volume": 0.0012457
+      },
+      "direction": "SHORT",
+      "features": {
+        "atr": 0.434071,
+        "change6h": 0.0056919,
+        "close": 59.191,
+        "ema20": 59.165295,
+        "ema50": 59.557551,
+        "pattern": "sweepHigh",
+        "priorHigh": 59.62,
+        "priorLow": 58.04,
+        "relativeVolume": 0.458,
+        "rsi": 48.12
+      },
+      "issuedAt": 1798495622933,
+      "previousRule": "SHORT",
+      "score": -0.0669848,
+      "start": 1798498800000,
+      "stats": {
+        "correct": 165,
+        "down": 165,
+        "end": 1798495200000,
+        "flat": 0,
+        "n": 336,
+        "originalHits": 109,
+        "originalN": 226,
+        "pairedHits": 113,
+        "previous": 164,
+        "start": 1797285600000,
+        "up": 171
+      }
+    },
+    "ZEC-1798498800000": {
+      "asOf": 1798495200000,
+      "coin": "ZEC",
+      "context": {
+        "coinglass": {
+          "change24h": -0.0564,
+          "liquidatedLongUsd": 7110000.0,
+          "liquidatedShortUsd": 3790000.0,
+          "openInterestUsd": 1690000000.0,
+          "time": 1798495620000,
+          "volume24hUsd": 4820000000.0,
+          "weightedFunding": 7.5e-05
+        },
+        "fundingBingx": {
+          "rate": 0.0001,
+          "time": 1798473600000
+        },
+        "oiBingx": {
+          "time": 1798495620032,
+          "usdt": 50628774.47
+        }
+      },
+      "contribution": {
+        "balance": -0.016665,
+        "body": -0.0149189,
+        "momentum": -0.0075755,
+        "rsi": -0.0015758,
+        "structure": 0.0,
+        "trend": -0.0023744,
+        "volume": 0.0022787
+      },
+      "direction": "SHORT",
+      "features": {
+        "atr": 10.813571,
+        "change6h": 0.0180785,
+        "close": 802.48,
+        "ema20": 793.549632,
+        "ema50": 795.37406,
+        "pattern": "range",
+        "priorHigh": 819.43,
+        "priorLow": 766.56,
+        "relativeVolume": 0.867,
+        "rsi": 55.99
+      },
+      "issuedAt": 1798495622933,
+      "previousRule": "WAIT",
+      "score": -0.0408309,
+      "start": 1798498800000,
+      "stats": {
+        "correct": 158,
+        "down": 172,
+        "end": 1798495200000,
+        "flat": 0,
+        "n": 336,
+        "originalHits": 106,
+        "originalN": 206,
+        "pairedHits": 98,
+        "previous": 160,
+        "start": 1797285600000,
+        "up": 164
+      }
+    }
+  },
+  "end": 1798524000000,
+  "instrument": "USDT perpetual",
+  "model": "h1-ridge-1",
+  "results": {},
+  "start": 1798498800000,
+  "step": 3600000,
+  "summary": {
+    "groups": {
+      "BTC": {
+        "down": 0,
+        "flat": 0,
+        "hits": 0,
+        "issued": 1,
+        "originalHits": 0,
+        "originalN": 0,
+        "pairedHits": 0,
+        "scored": 0,
+        "up": 0
+      },
+      "ETH": {
+        "down": 0,
+        "flat": 0,
+        "hits": 0,
+        "issued": 1,
+        "originalHits": 0,
+        "originalN": 0,
+        "pairedHits": 0,
+        "scored": 0,
+        "up": 0
+      },
+      "LONG": {
+        "down": 0,
+        "flat": 0,
+        "hits": 0,
+        "issued": 2,
+        "originalHits": 0,
+        "originalN": 0,
+        "pairedHits": 0,
+        "scored": 0,
+        "up": 0
+      },
+      "SHORT": {
+        "down": 0,
+        "flat": 0,
+        "hits": 0,
+        "issued": 2,
+        "originalHits": 0,
+        "originalN": 0,
+        "pairedHits": 0,
+        "scored": 0,
+        "up": 0
+      },
+      "SOL": {
+        "down": 0,
+        "flat": 0,
+        "hits": 0,
+        "issued": 1,
+        "originalHits": 0,
+        "originalN": 0,
+        "pairedHits": 0,
+        "scored": 0,
+        "up": 0
+      },
+      "ZEC": {
+        "down": 0,
+        "flat": 0,
+        "hits": 0,
+        "issued": 1,
+        "originalHits": 0,
+        "originalN": 0,
+        "pairedHits": 0,
+        "scored": 0,
+        "up": 0
+      },
+      "all": {
+        "down": 0,
+        "flat": 0,
+        "hits": 0,
+        "issued": 4,
+        "originalHits": 0,
+        "originalN": 0,
+        "pairedHits": 0,
+        "scored": 0,
+        "up": 0
+      }
+    },
+    "missing": [],
+    "pending": [],
+    "phase": "collecting"
+  },
+  "symbols": [
+    "BTC",
+    "ETH",
+    "ZEC",
+    "SOL"
+  ],
+  "updatedAt": 1798495622933,
+  "venue": "BingX",
+  "version": 1
+}
