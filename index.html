@@ -49,7 +49,7 @@
 @media(max-width:360px){main{padding-left:9px;padding-right:9px}.card{padding:11px}.bingx-table td,.bingx-table th{font-size:11px}.cg-grid>div{padding:10px 7px}.cg-grid strong{font-size:15px}.cg-grid small{font-size:10px}.bingx-table .reading-time{font-size:11px}.bingx-heading{gap:6px}}
 #share-table th:first-child{width:48%}#share-table th:last-child{width:26%}
 #share-table tbody th{font-weight:500;line-height:1.35;font-size:12px}
-</style><link rel="stylesheet" href="./hourly.css?v=15"><script src="./hourly.js?v=15" defer></script></head><body><main><div class="top"><div><div class="brand">Криптосканер <span class="muted small">v1.5</span></div><div class="muted small">Бессрочные контракты · время МСК</div></div><div class="pill" id="status" role="status">● Ожидание</div></div>
+</style><link rel="stylesheet" href="./hourly.css?v=16"><script src="./hourly.js?v=16" defer></script></head><body><main><div class="top"><div><div class="brand">Криптосканер <span class="muted small">v1.6</span></div><div class="muted small">Бессрочные контракты · время МСК</div></div><div class="pill" id="status" role="status">● Ожидание</div></div>
 <section class="card hourly" id="hourly" aria-labelledby="hourly-heading">
   <div class="bingx-heading">
     <h2 id="hourly-heading">Прогноз на час</h2>
@@ -75,6 +75,19 @@
     <div id="h-stamp" class="bingx-note"></div>
     <p id="h-evidence" class="bingx-note"></p>
     </div>
+    <p id="h-quality-note" class="bingx-note" hidden></p>
+    <details class="method" id="h-quality">
+      <summary>Ликвидность и ошибки <span id="h-quality-n"></span></summary>
+      <div id="h-quality-body"></div>
+      <details class="h-logline">
+        <summary>Как работает фильтр</summary>
+        <p>Если направление ошибочно или расчётная позиция убыточна после комиссий, усиливаем отбор по этой монете для следующего свободного часа. Например, результат 02:00–03:00 впервые влияет на 04:00–05:00.</p>
+        <p>При строгом отборе план пропускаем, если спред превышает десятую часть расстояния до стопа, одна сторона стакана меньше пятой части другой или часовой объём ниже половины среднего за сутки.</p>
+        <p>Стакан зафиксирован в момент проверки до начала часа. Заявки могут исчезнуть. Это пробные пороги, их польза пока не доказана.</p>
+        <p>В отдельном тесте на 768 прошлых свечах у базовой модели 379 попаданий, с данными Binance — 371. Исторический стакан в этот тест не входит.</p>
+        <p><a href="https://github.com/Arkadiyepta/bybit-ai-bot-/blob/main/tests/flow-history.json" target="_blank" rel="noopener noreferrer">Сравнение по монетам ↗</a></p>
+      </details>
+    </details>
     <div class="h-caution">Только симуляция. За 8 дней на истории результат лимитного входа после комиссий составил в среднем −0,137% на позицию.</div>
     <div class="h-section-label">Точность направления за ночь</div>
     <div class="h-counts">

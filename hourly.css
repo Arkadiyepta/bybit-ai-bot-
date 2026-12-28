@@ -41,3 +41,10 @@
 .hourly .h-variants td,.hourly .h-variants tbody th{font-size:12px}
 @media(max-width:425px){.hourly .h-paper-table tbody td{font-size:12px}#h-fill .h-paper-table td:last-child{font-size:11px}.h-modes button{font-size:12px}}
 @media(max-width:360px){.hourly .h-paper-table tbody td{font-size:11px}.h-paper-table td small{font-size:10px}#h-fill .h-paper-table td:last-child{font-size:10px}.hourly .h-variants td,.hourly .h-variants tbody th{font-size:11px}}
+#h-quality-n{display:inline-block;margin-left:4px;padding:2px 6px;border-radius:6px;color:#c5dafa;background:#2a405d;font-size:12px}
+#h-quality-note{color:#ffd698;line-height:1.55}
+#h-quality .h-logline{margin-top:7px;line-height:1.45}
+#h-quality-body .h-logline+ .h-logline{margin-top:0}
+.hourly .h-quality-grid tbody td,.hourly .h-quality-grid tbody th{font-size:12px;padding:8px 1px}
+.hourly .h-quality-grid th:first-child{width:20%}.hourly .h-quality-grid th:nth-child(2){width:32%}.hourly .h-quality-grid th:last-child{width:21%}
+@media(max-width:360px){.hourly .h-quality-grid tbody td,.hourly .h-quality-grid tbody th{font-size:11px}}

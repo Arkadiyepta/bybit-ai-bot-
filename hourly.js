@@ -80,6 +80,28 @@
         if(Math.abs(perf-v.afterFee)>1e-8)throw Error('Bad fee calculation');
       }
     }
+    if(j.quality) {
+      const q=j.quality;
+      if(q.version!=='depth-1'||!q.summary||!q.checks||!q.reviews||!q.alternatives)throw Error('Missing checks');
+      for(const [k,d] of Object.entries(q.checks)) {
+        const p=j.plans?.[k], b=d.book;
+        if(!p||!(p.plannedAt<=d.at&&d.at<p.start-90000&&b.time<=d.at&&d.at-b.time<=60000&&b.bid>0&&b.ask>b.bid)||
+           !Array.isArray(d.flags)||!Array.isArray(d.triggers)||!['base','strict'].includes(d.mode)||
+           d.decision!==(d.mode==='strict'&&d.flags.length?'skip':'keep'))throw Error('Invalid liquidity check');
+      }
+      for(const [k,v] of Object.entries(q.alternatives)) {
+        const p=j.plans?.[k];
+        if(!p||!(p.plannedAt<=v.at&&v.at<p.start-90000&&v.asOf===p.start-h&&v.buyShare>=0&&v.buyShare<=1)||
+          !['LONG','SHORT'].includes(v.direction))throw Error('Invalid comparison');
+      }
+      for(const [k,v] of Object.entries(q.reviews)) {
+        const r=j.results[k],p=j.positions?.[k];
+        if(!r||(j.plans?.[k]&&!p?.final)||v.miss!==!r.hit||
+          v.loss!==(p?.status==='closed'&&p.afterFee<0))throw Error('Invalid review');
+      }
+    }
+    if(journal?.quality&&['checks','reviews','alternatives'].some(group=>Object.entries(journal.quality[group])
+      .some(([k,v])=>JSON.stringify(j.quality?.[group]?.[k])!==JSON.stringify(v))))throw Error('Stale checks');
     const a=j.summary.groups.all;
     if(a.issued!==Object.keys(j.calls).length||a.scored!==Object.keys(j.results).length||
        a.hits!==Object.values(j.results).filter(r=>r.hit).length) throw Error('Invalid totals');
@@ -302,6 +324,66 @@
   for(const button of by('modes').querySelectorAll('button'))button.addEventListener('click',()=>{
     selectedMode=button.dataset.mode;paperView(chosen??defaultHour(Date.now()),Date.now());
   });
+  const flagNames={volume:'объём ниже половины среднего',spread:'широкий спред',depth:'перекос стакана'};
+  const compact=new Intl.NumberFormat('ru-RU',{notation:'compact',maximumFractionDigits:2});
+  function qualityView(t) {
+    const box=by('quality-body'), q=journal.quality;
+    const expanded=new Set([...box.querySelectorAll('details[open]')].map(n=>n.dataset.coin));
+    const checks=q?.checks||{}, models=q?.alternatives||{}, reviews=q?.reviews||{};
+    const data=coins.filter(c=>journal.plans?.[key(c,t)]);
+    const n=data.filter(c=>checks[key(c,t)]).length;
+    by('quality-n').textContent=data.length?n+'/'+data.length:'';
+    const note=by('quality-note');
+    const skipped=data.filter(c=>checks[key(c,t)]?.decision==='skip');
+    const strict=data.filter(c=>checks[key(c,t)]?.mode==='strict');
+    note.hidden=!strict.length;
+    note.textContent='Строгая проверка после ошибки или убытка у '+strict.join(', ')+'. '+
+      (skipped.length?'В тесте с фильтром пропускаем '+skipped.join(', ')+'.':'Все эти планы прошли фильтр.')+' Исходные планы остаются в журнале.';
+    box.replaceChildren();
+    if(!data.length) {box.append(make('p','За этот час план ещё не опубликован.'));return;}
+    if(!q){box.append(make('p','Нет подтверждённых данных о ликвидности.'));return;}
+    box.append(make('p',timeLabel(t)+' МСК. В отдельной симуляции проверяем, помогает ли более строгий отбор после ошибки. Исходные прогнозы остаются в общей статистике.'));
+    const grid=table(['Монета','Режим','Отбор','Свеча'],data.map(c=>{
+      const k=key(c,t), d=checks[k], r=reviews[k];
+      return [c,!d?'—':d.mode==='strict'?'Строгий':'Обычный',!d?'—':d.decision==='skip'?'Пропуск':'В плане',
+        !r?'—':r.miss?'Мимо':'Верно'];
+    }));
+    grid.classList.add('h-quality-grid');
+    box.append(grid);
+    for(const c of data) {
+      const k=key(c,t), d=checks[k], r=reviews[k], v=models[k], p=journal.positions?.[k];
+      const row=make('details',null,'h-logline');
+      row.dataset.coin=c;row.open=expanded.has(c);
+      const flag=!d?'Нет замера':d.flags.length?d.flags.map(a=>flagNames[a]).join(', '):'в пределах порогов';
+      row.append(make('summary',c+' · '+flag));
+      if(r){
+        const outcome=p?.status==='closed'?rea[r.outcome]+' · '+signed(p.afterFee)+' после комиссий':
+          p?.status==='noEntry'?'Нет входа':p?.status==='ambiguous'?'Порядок цен неясен':'Нет плана';
+        row.append(make('p',(r.miss?'Ошибка направления. ':'Направление верное. ')+outcome+'.'+
+          (r.feeOnly?' До учёта комиссий убытка не было.':''),r.loss||r.miss?'h-weak':''));
+        if(r.miss||r.loss)row.append(make('p',t+2*h<end?'Следующая строгая проверка для '+timeLabel(t+2*h)+' МСК.':'Для следующей настройки нет новых часов в этом окне.'));
+      }
+      if(d){
+        if(d.mode==='strict')row.append(make('p','Усилен отбор по результату '+timeLabel(d.previous)+' МСК. Причина — '+
+          d.triggers.map(x=>x==='miss'?'ошибка направления':'убыток после комиссий').join(' и ')+'.','h-weak'));
+        const b=d.book;
+        row.append(make('p','BingX в '+stamp.format(b.time)+' МСК. Спред '+fmt(b.spreadBps,4)+' б.п. В пределах ±0,1% от середины спреда заявки на покупку составили '+compact.format(b.bidUsdt)+' USDT, на продажу — '+compact.format(b.askUsdt)+' USDT.'),
+          make('p','Часовой объём BingX к среднему за предыдущие сутки — '+fmt(call(c,t).features.relativeVolume,3)+'×.'));
+      }else row.append(make('p','Нет решения по фильтру. Нужны свежий стакан и сверенный предыдущий результат, если такой час уже был.'));
+      if(v){
+        const match=v.direction===call(c,t).direction;
+        row.append(make('p','Binance USD-M за час до '+time.format(v.asOf)+' МСК. Покупатели инициировали сделки на '+compact.format(v.takerBuyUsdt)+' USDT ('+fmt(v.buyShare*100,1)+'%), продавцы — '+compact.format(v.takerSellUsdt)+' USDT ('+fmt((1-v.buyShare)*100,1)+'%). Доли открытых позиций по этим цифрам определить нельзя.'),
+          make('p','Модель с данными Binance '+(match?'совпала с базовой':'разошлась с базовой')+'. На 336 предыдущих часах у неё '+v.hits+' попаданий, у базовой — '+call(c,t).stats.correct+'.'+
+          (result(c,t)?(result(c,t).actual===v.direction?' За этот час попала.':' За этот час ошиблась.'):''),
+          match?'':'h-weak'));
+      }else row.append(make('p','Нет синхронного сравнения с Binance для этого прогноза.'));
+      box.append(row);
+    }
+    const s=q.summary;
+    box.append(make('p','За ночь строгих проверок — '+s.strict+', пропусков по фильтру — '+s.skipped+', без решения — '+s.missing+'.'));
+    if(s.comparable)box.append(make('p','Из пропущенных позиций убыточных — '+s.avoidedLosses+', прибыльных — '+s.missedWins+'. На '+s.comparable+' сопоставимых планах среднее после комиссии без фильтра — '+signed(s.baselinePerPlan)+', с фильтром — '+signed(s.filteredPerPlan)+'. Пропуск и отсутствие входа дают ноль. Неясная последовательность цен исключена.'));
+    if(s.paired)box.append(make('p','На одинаковых ночных свечах верно у базового прогноза — '+s.baselineHits+' из '+s.paired+', с данными Binance — '+s.alternativeHits+' из '+s.paired+'.'));
+  }
   function render() {
     if(!journal) return;
     const now=Date.now(), t=chosen??defaultHour(now), total=journal.summary.groups.all;
@@ -347,7 +429,7 @@
     if(due)notice.push('Ещё не сверено — '+due+'.');
     if(now>=end+5000&&journal.summary.phase==='complete')notice.push('Проверка завершена. Все 28 прогнозов сверены.');
     by('gaps').textContent=notice.join(' ');by('gaps').hidden=!notice.length;
-    explanation(t);track();retrospective();paperView(t,now);
+    explanation(t);track();retrospective();paperView(t,now);qualityView(t);
   }
   function select(holder, text, listener) {
     const button=make('button',text);button.type='button';
