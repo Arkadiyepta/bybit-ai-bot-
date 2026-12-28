@@ -59,11 +59,32 @@
          ![r.open,r.high,r.low,r.close].every(n=>Number.isFinite(n)&&n>0)||
          r.verified15m!==4||r.actual!==side||r.hit!==(side===p.direction)) throw Error('Invalid result');
     }
+    for (const [k,p] of Object.entries(j.plans||{})) {
+      const c=j.calls[k],d=p.direction==='LONG'?1:-1;
+      if(!c||p.model!=='limit15-atr14-v1'||c.coin!==p.coin||c.direction!==p.direction||c.start!==p.start||
+        !(c.issuedAt<=p.plannedAt&&p.plannedAt<p.start-90000)||p.expires!==p.start+900000||p.deadline!==p.start+h||
+        ![p.stop,p.target,p.entry].every(n=>Number.isFinite(n)&&n>0)||p.entry!==c.features.close||
+        !((p.target-p.entry)*d>0&&(p.entry-p.stop)*d>0)||p.fee!==0.0005)throw Error('Invalid plan');
+    }
+    for (const [k,v] of Object.entries(j.positions||{})) {
+      const p=j.plans?.[k];
+      if(!p||!['waiting','open','closed','ambiguous','noEntry'].includes(v.status)||
+         !(v.through===p.start+60000*v.minutes&&v.minutes>=1&&v.minutes<=60)||
+         (v.final&&(!j.results[k]||v.minutes!==60||v.status==='waiting'||v.status==='open')))
+        throw Error('Invalid simulation');
+      if(v.status==='closed'){
+        if(!(v.entryTime>=p.start&&v.entryTime<p.expires&&v.exitTime>=v.entryTime&&v.exitTime<=v.through&&
+           v.entryPrice>0&&v.exitPrice>0&&Number.isFinite(v.afterFee)))throw Error('Invalid execution');
+        const d=p.direction==='LONG'?1:-1;
+        const perf=(d*(v.exitPrice-v.entryPrice)-p.fee*(v.exitPrice+v.entryPrice))/v.entryPrice;
+        if(Math.abs(perf-v.afterFee)>1e-8)throw Error('Bad fee calculation');
+      }
+    }
     const a=j.summary.groups.all;
     if(a.issued!==Object.keys(j.calls).length||a.scored!==Object.keys(j.results).length||
        a.hits!==Object.values(j.results).filter(r=>r.hit).length) throw Error('Invalid totals');
     if(journal && (j.updatedAt<journal.updatedAt ||
-       ['calls','results'].some(group=>Object.keys(journal[group]).some(k=>
+       ['calls','results','plans'].some(group=>Object.keys(journal[group]||{}).some(k=>
        JSON.stringify(j[group][k])!==JSON.stringify(journal[group][k]))))) throw Error('Older journal');
     return j;
   }
@@ -176,6 +197,111 @@
       make('p','На '+paired+' свечах с сигналом EMA / RSI модель угадала '+total('pairedHits')+', прежнее правило — '+total('originalHits')+'. Случаи WAIT исключены только из этого сравнения.'),
       make('p',correct<=Math.max(total('up'),total('down'))?'На этой выборке модель уступает простому выбору одного направления. Преимущество не подтверждено.':'Результат на истории не гарантирует точность следующих прогнозов.','h-weak'));
   }
+  let selectedMode=null;
+  const px=(coin,n)=>Number.isFinite(n)?n.toFixed({BTC:1,ETH:2,ZEC:2,SOL:3}[coin]).replace('.',','):'—';
+  const rea={stop:'Стоп',target:'Цель',time:'По времени',outside:'Старт вне границ',expired:'Срок истёк',
+    both:'Стоп и цель за минуту',entryTarget:'Вход и цель за минуту',gap:'Разрыв у стопа',stopGap:'Гэп у стопа',targetGap:'Гэп у цели'};
+  function tradeState(pos,p,now) {
+    if(!p) return 'Нет плана';
+    if(!pos) return now<p.start?'До старта':'Ждём данные';
+    if(pos.status==='waiting')return 'Ждём цену';
+    if(pos.status==='open')return 'Открыта';
+    if(pos.status==='noEntry')return 'Нет входа';
+    if(pos.status==='ambiguous')return 'Неясно';
+    return rea[pos.reason]||'—';
+  }
+  function paperTable(label,headers) {
+    const t=table(headers,[]);
+    t.classList.add('h-paper-table');
+    t.setAttribute('aria-label',label);
+    return t;
+  }
+  function startRow(el,coin,p) {
+    const tr=el.tBodies[0].insertRow();
+    const label=cell(tr,'th',coin);
+    label.scope='row';
+    if(p)label.append(make('small',p.direction,p.direction==='LONG'?'green':'red'));
+    return tr;
+  }
+  function minuteLink(p) {
+    const a=make('a','1 мин ↗');
+    a.href='https://open-api.bingx.com/openApi/swap/v3/quote/klines?'+new URLSearchParams({
+     symbol:p.coin+'-USDT',interval:'1m',startTime:p.start,endTime:p.deadline-1,limit:60});
+    a.rel='noopener noreferrer';a.target='_blank';return a;
+  }
+  function paperView(t,now) {
+    const plans=journal.plans||{}, logs=journal.positions||{};
+    const mode=selectedMode??(now>=t&&coins.some(c=>logs[key(c,t)])?'fill':'plan');
+    for(const btn of by('modes').querySelectorAll('button')){
+      const active=btn.dataset.mode===mode;
+      btn.setAttribute('aria-pressed',String(active));by(btn.dataset.mode).hidden=!active;
+    }
+    const planTable=paperTable('Предварительные уровни, USDT',['Контракт','Лимит','Стоп','Цель']);
+    const fills=paperTable('Вход и выход в симуляции, USDT',['Контракт','Вход','Выход','Итог']);
+    const items=[],notes=[];
+    for(const coin of coins){
+      const k=key(coin,t),p=plans[k],pos=logs[k];
+      const tr=startRow(planTable,coin,p);
+      cell(tr,'td',px(coin,p?.entry));cell(tr,'td',px(coin,p?.stop));cell(tr,'td',px(coin,p?.target));
+      const row=startRow(fills,coin,p);
+      for(const field of ['entry','exit']) {
+        const value=pos?.[field+'Price'], when=pos?.[field+'Time'];
+        const fieldCell=cell(row,'td',px(coin,value));
+        if(when)fieldCell.append(make('small',time.format(when)));
+      }
+      const label=tradeState(pos,p,now);
+      const closed=pos?.status==='closed', pnl=closed?pos.afterFee:0;
+      const right=cell(row,'td',closed?signed(pnl):label,closed?(pnl>0?'green':pnl<0?'red':'muted'):'muted');
+      if(closed) right.append(make('small',label));
+      if(pos&&!pos.final) right.append(make('small','до '+time.format(pos.through)));
+      if(p)items.push(p);
+      if(pos?.status==='ambiguous'||pos?.status==='noEntry'){
+        const detail=pos.touchOnly?'Только касание лимита':rea[pos.reason];
+        notes.push(coin+' · '+detail+(pos.uncertainAt?' в '+time.format(pos.uncertainAt):''));
+      }
+    }
+    const plan=by('plan'),fill=by('fill');
+    plan.replaceChildren(planTable);fill.replaceChildren(fills);
+    if(!items.length) {
+      plan.append(make('p','За этот час план ещё не опубликован.','bingx-note'));
+    } else {
+      const stamps=[...new Set(items.map(p=>stamp.format(p.plannedAt)))];
+      plan.append(make('p','Уровни в USDT · запись '+stamps.join(' / ')+' МСК.','bingx-note'),
+        make('p','Вход с '+time.format(t)+' до '+time.format(items[0].expires)+'. Одного касания лимита недостаточно. Выход по стопу или цели, смотря что достигнуто раньше. Иначе выход на закрытии в '+time.format(t+h)+'.','bingx-note'));
+    }
+    fill.append(make('p','Время МСК с точностью до минуты. Итог после двух расчётных комиссий. До сверки 60 минут данные предварительные.','bingx-note'));
+    notes.forEach(n=>fill.append(make('p',n+'.','bingx-note')));
+    const ledger=by('ledger'),s=journal.paper;
+    if(!s){ledger.replaceChildren(make('p','Ожидаем планы.'));return;}
+    const expanded=new Set([...ledger.querySelectorAll('details[open]')].map(e=>e.dataset.start));
+    ledger.replaceChildren(make('p','Проверено '+s.checked+' из '+s.planned+' планов. Закрыто позиций — '+s.closed+', из них в плюс — '+s.wins+', в минус — '+s.losses+'. Без входа — '+s.noEntry+', неясный порядок — '+s.ambiguous+'.'));
+    if(s.closed)ledger.append(make('p','Среднее на закрытую позицию после комиссий — '+signed(s.meanAfterFee)+'.'));
+    if(s.pending.length||s.missing.length)ledger.append(make('p','Ожидают сверки — '+s.pending.length+'. Без плана — '+s.missing.length+'.','h-weak'));
+    ledger.append(make('p','Вход требует прохода сквозь лимит. При лучшей цене открытия минуты берём её. Если час начался за стопом или целью, вход отменяется. Неясная очередность не включена в расчёт результата.'),
+      make('p','Стоп от лимита на половину ATR за 14 часов, цель на один ATR. Комиссия 0,05% на вход и столько же на выход. Без плеча, фандинга и проскальзывания. Реальное исполнение по свечам установить нельзя.'));
+    for (const u of hours) {
+      if(!coins.some(c=>plans[key(c,u)]))continue;
+      const block=make('details',null,'h-logline');block.dataset.start=String(u);block.open=expanded.has(String(u));
+      block.append(make('summary',timeLabel(u)+' · планы и исполнение'));
+      for(const c of coins) {
+        const p=plans[key(c,u)], pos=logs[key(c,u)];
+        if(!p)continue;
+        const row=make('p');
+        row.append(make('b',c+' '+p.direction+' · '+tradeState(pos,p,now)),
+          make('br'),'Запись '+stamp.format(p.plannedAt)+' · лимит '+px(c,p.entry)+' · стоп '+px(c,p.stop)+' · цель '+px(c,p.target));
+        if(pos?.entryTime)row.append(make('br'),'Вход '+px(c,pos.entryPrice)+' в '+time.format(pos.entryTime));
+        if(pos?.exitTime)row.append(' → выход '+px(c,pos.exitPrice)+' в '+time.format(pos.exitTime),
+          make('br'),'До комиссий '+signed(pos.gross)+' · после '+signed(pos.afterFee));
+        if(pos?.status==='ambiguous'||pos?.status==='noEntry')row.append(make('br'),pos.touchOnly?'Только касание':rea[pos.reason],pos.uncertainAt?' в '+time.format(pos.uncertainAt):'');
+        if(pos)row.append(make('br'),pos.final?'Сверено 60 минут · ':'Предварительно до '+time.format(pos.through)+' · ',minuteLink(p));
+        block.append(row);
+      }
+      ledger.append(block);
+    }
+  }
+  for(const button of by('modes').querySelectorAll('button'))button.addEventListener('click',()=>{
+    selectedMode=button.dataset.mode;paperView(chosen??defaultHour(Date.now()),Date.now());
+  });
   function render() {
     if(!journal) return;
     const now=Date.now(), t=chosen??defaultHour(now), total=journal.summary.groups.all;
@@ -221,7 +347,7 @@
     if(due)notice.push('Ещё не сверено — '+due+'.');
     if(now>=end+5000&&journal.summary.phase==='complete')notice.push('Проверка завершена. Все 28 прогнозов сверены.');
     by('gaps').textContent=notice.join(' ');by('gaps').hidden=!notice.length;
-    explanation(t);track();retrospective();
+    explanation(t);track();retrospective();paperView(t,now);
   }
   function select(holder, text, listener) {
     const button=make('button',text);button.type='button';
@@ -244,7 +370,7 @@
     } finally {clearTimeout(timer);by('refresh').disabled=false;}
   }
   by('refresh').addEventListener('click',load);
-  const poll=()=>{if(!document.hidden && Date.now()-last>=55000 && journal?.summary?.phase!=='complete')load();};
+  const poll=()=>{if(!document.hidden && Date.now()-last>=55000 && (journal?.summary?.phase!=='complete'||journal?.paper?.pending?.length))load();};
   document.addEventListener('visibilitychange',poll);
   setInterval(poll,60000);
   load();

@@ -49,7 +49,7 @@
 @media(max-width:360px){main{padding-left:9px;padding-right:9px}.card{padding:11px}.bingx-table td,.bingx-table th{font-size:11px}.cg-grid>div{padding:10px 7px}.cg-grid strong{font-size:15px}.cg-grid small{font-size:10px}.bingx-table .reading-time{font-size:11px}.bingx-heading{gap:6px}}
 #share-table th:first-child{width:48%}#share-table th:last-child{width:26%}
 #share-table tbody th{font-weight:500;line-height:1.35;font-size:12px}
-</style><link rel="stylesheet" href="./hourly.css?v=14"><script src="./hourly.js?v=14" defer></script></head><body><main><div class="top"><div><div class="brand">Криптосканер <span class="muted small">v1.4</span></div><div class="muted small">Бессрочные контракты · время МСК</div></div><div class="pill" id="status" role="status">● Ожидание</div></div>
+</style><link rel="stylesheet" href="./hourly.css?v=15"><script src="./hourly.js?v=15" defer></script></head><body><main><div class="top"><div><div class="brand">Криптосканер <span class="muted small">v1.5</span></div><div class="muted small">Бессрочные контракты · время МСК</div></div><div class="pill" id="status" role="status">● Ожидание</div></div>
 <section class="card hourly" id="hourly" aria-labelledby="hourly-heading">
   <div class="bingx-heading">
     <h2 id="hourly-heading">Прогноз на час</h2>
@@ -60,12 +60,23 @@
   <div id="h-content" hidden>
     <div class="h-strip" id="h-hours" role="group" aria-label="Час начала свечи по Москве"></div>
     <div class="h-row"><strong id="h-window"></strong><span id="h-stage"></span></div>
+    <div class="h-modes" id="h-modes" role="group" aria-label="Режим часового журнала">
+      <button type="button" data-mode="plan">План</button>
+      <button type="button" data-mode="fill">Вход и выход</button>
+      <button type="button" data-mode="side">Свеча</button>
+    </div>
+    <div id="h-plan"></div>
+    <div id="h-fill" hidden></div>
+    <div id="h-side" hidden>
     <table class="h-table" aria-label="Прогнозы по направлению и фактическое изменение свечи">
       <thead><tr><th>Монета</th><th>Прогноз</th><th id="h-column">Свеча</th><th>Итог</th></tr></thead>
       <tbody id="h-body"></tbody>
     </table>
     <div id="h-stamp" class="bingx-note"></div>
     <p id="h-evidence" class="bingx-note"></p>
+    </div>
+    <div class="h-caution">Только симуляция. За 8 дней на истории результат лимитного входа после комиссий составил в среднем −0,137% на позицию.</div>
+    <div class="h-section-label">Точность направления за ночь</div>
     <div class="h-counts">
       <div><span>Прогнозы</span><strong id="h-issued"></strong></div>
       <div><span>Проверено</span><strong id="h-scored"></strong></div>
@@ -73,7 +84,26 @@
       <div><span>Точность</span><strong id="h-rate"></strong></div>
     </div>
     <p id="h-gaps" class="bingx-note amber" hidden></p>
-    <p class="bingx-note">Проверяем направление от открытия до закрытия. Одинаковая цена — промах. Прогноз экспериментальный. Доходность здесь не рассчитывается.</p>
+    <p class="bingx-note">Проверяем направление от открытия до закрытия. Одинаковая цена — промах. Результаты позиций считаются отдельно.</p>
+    <details class="method" id="h-paper-track">
+      <summary>Входы, выходы и комиссии за ночь</summary>
+      <div id="h-ledger"></div>
+    </details>
+    <details class="method" id="h-paper-test">
+      <summary>Три способа входа на истории</summary>
+      <p>21–29 декабря, с 01:00 до 01:00 МСК. Проверили 768 часовых свечей. У каждой сверили все 60 минут. Использовали те же правила выбора направления.</p>
+      <table class="h-table h-variants" aria-label="Сравнение правил входа за восемь дней">
+        <thead><tr><th>Вариант</th><th>Сделок</th><th>В плюс</th><th>Среднее</th></tr></thead>
+        <tbody>
+          <tr><th>На открытии</th><td>768</td><td>313</td><td>−0,062%</td></tr>
+          <tr><th>Лимит</th><td>379</td><td>116</td><td>−0,137%</td></tr>
+          <tr><th>После 5 мин</th><td>141</td><td>50</td><td>−0,207%</td></tr>
+        </tbody>
+      </table>
+      <p>Среднее рассчитано только по закрытым позициям. На открытии входили на весь час. Два других варианта учитывали стоп и цель. В третьем ждали закрытия пятиминутной свечи за уровнем входа по направлению прогноза.</p>
+      <p>Для лимитного входа 389 сценариев прошли без позиции. За последние сутки из 53 закрытых позиций в плюс вышли 13, средний результат −0,225%. Ни один вариант не показал положительного среднего. Условия симуляции могут отличаться от исполнения на бирже.</p>
+      <p><a href="https://github.com/Arkadiyepta/bybit-ai-bot-/blob/main/tests/paper-history.json" target="_blank" rel="noopener noreferrer">Данные проверки по монетам ↗</a></p>
+    </details>
     <details class="method" id="h-why">
       <summary>На чём основан прогноз</summary>
       <div id="h-coins" role="group" aria-label="Данные прогноза по монете"></div>

@@ -27,3 +27,17 @@
 .hourly #h-gaps,#h-state{color:#ffdc94}.hourly .h-weak{color:#ffdc94!important}
 @media(max-width:425px){.h-strip{gap:4px}.h-strip button{font-size:12px}.h-counts span{font-size:11px}.h-counts strong{font-size:16px}.h-table td,.h-table tbody th{font-size:12px}.h-table td:last-child{font-size:11px}.h-table .h-side{font-size:11px;padding:3px 5px}}
 @media(max-width:360px){.h-counts span{font-size:10px}.h-table td{font-size:11px}.h-table thead th{font-size:10px}.h-table td:last-child{font-size:10px}.h-row strong{font-size:18px}.hourly .h-row>span{font-size:12px}.h-strip button{font-size:11px}}
+.h-modes{display:grid;grid-template-columns:1fr 1.65fr 1fr;border:1px solid #293d5d;background:#0e192c;padding:3px;margin:12px 0 2px;border-radius:11px}
+.h-modes button{min-width:0;background:transparent;color:#adbed6;border-radius:8px;font-size:13px;padding:9px 2px;white-space:nowrap}
+.h-modes button[aria-pressed=true]{background:#293f61;color:#f6f9ff}
+.hourly .h-paper-table td,.hourly .h-paper-table th{width:26%;text-align:right;padding:8px 1px}
+.hourly .h-paper-table th:first-child{width:22%;text-align:left}
+.hourly .h-paper-table tbody td{font-size:14px;font-weight:600;overflow-wrap:anywhere}
+.h-paper-table small{font-size:10px;display:block;margin-top:3px;font-weight:600;letter-spacing:.25px}
+.h-paper-table td small{color:#acbed9;font-size:11px;font-weight:400;letter-spacing:0}
+.hourly .h-caution{font-size:12px;line-height:1.55;color:#ffd9a1;padding:9px 11px;background:#302a28;border-left:3px solid #e8ab57;margin:12px 0;border-radius:3px 9px 9px 3px}
+.h-section-label{margin:14px 0 0;font-size:14px;font-weight:650}.hourly .h-counts{margin-top:8px}
+.hourly .h-variants th:first-child{width:37%}.hourly .h-variants th:last-child{width:25%}
+.hourly .h-variants td,.hourly .h-variants tbody th{font-size:12px}
+@media(max-width:425px){.hourly .h-paper-table tbody td{font-size:12px}#h-fill .h-paper-table td:last-child{font-size:11px}.h-modes button{font-size:12px}}
+@media(max-width:360px){.hourly .h-paper-table tbody td{font-size:11px}.h-paper-table td small{font-size:10px}#h-fill .h-paper-table td:last-child{font-size:10px}.hourly .h-variants td,.hourly .h-variants tbody th{font-size:11px}}

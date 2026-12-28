@@ -1,0 +1,328 @@
+{
+  "contracts": {
+    "BTC": {
+      "confirmation": {
+        "ambiguous": 0,
+        "closed": 37,
+        "meanAfterFeePct": -0.1199374,
+        "meanGrossPct": -0.0199481,
+        "noEntry": 155,
+        "outcomes": {
+          "breach": 71,
+          "noSignal": 80,
+          "risk": 4,
+          "stop": 9,
+          "target": 4,
+          "time": 24
+        },
+        "profitable": 12
+      },
+      "control": {
+        "ambiguous": 0,
+        "closed": 192,
+        "meanAfterFeePct": -0.0798293,
+        "meanGrossPct": 0.0201839,
+        "noEntry": 0,
+        "outcomes": {
+          "time": 192
+        },
+        "profitable": 80
+      },
+      "hours": 192,
+      "limit": {
+        "ambiguous": 0,
+        "closed": 93,
+        "meanAfterFeePct": -0.0837104,
+        "meanGrossPct": 0.0162835,
+        "noEntry": 99,
+        "outcomes": {
+          "expired": 56,
+          "outside": 43,
+          "stop": 39,
+          "target": 6,
+          "time": 48
+        },
+        "profitable": 29
+      }
+    },
+    "ETH": {
+      "confirmation": {
+        "ambiguous": 0,
+        "closed": 37,
+        "meanAfterFeePct": -0.1954627,
+        "meanGrossPct": -0.0955133,
+        "noEntry": 155,
+        "outcomes": {
+          "breach": 77,
+          "noSignal": 75,
+          "risk": 3,
+          "stop": 10,
+          "target": 1,
+          "time": 26
+        },
+        "profitable": 12
+      },
+      "control": {
+        "ambiguous": 0,
+        "closed": 192,
+        "meanAfterFeePct": -0.040916,
+        "meanGrossPct": 0.059088,
+        "noEntry": 0,
+        "outcomes": {
+          "time": 192
+        },
+        "profitable": 90
+      },
+      "hours": 192,
+      "limit": {
+        "ambiguous": 0,
+        "closed": 91,
+        "meanAfterFeePct": -0.0784964,
+        "meanGrossPct": 0.0215325,
+        "noEntry": 101,
+        "outcomes": {
+          "expired": 61,
+          "outside": 40,
+          "stop": 38,
+          "target": 7,
+          "time": 46
+        },
+        "profitable": 33
+      }
+    },
+    "SOL": {
+      "confirmation": {
+        "ambiguous": 0,
+        "closed": 26,
+        "meanAfterFeePct": -0.0967573,
+        "meanGrossPct": 0.0032067,
+        "noEntry": 166,
+        "outcomes": {
+          "breach": 85,
+          "noSignal": 79,
+          "risk": 2,
+          "stop": 8,
+          "target": 2,
+          "time": 16
+        },
+        "profitable": 11
+      },
+      "control": {
+        "ambiguous": 0,
+        "closed": 192,
+        "meanAfterFeePct": -0.0766035,
+        "meanGrossPct": 0.0233962,
+        "noEntry": 0,
+        "outcomes": {
+          "time": 192
+        },
+        "profitable": 73
+      },
+      "hours": 192,
+      "limit": {
+        "ambiguous": 0,
+        "closed": 98,
+        "meanAfterFeePct": -0.1473441,
+        "meanGrossPct": -0.0473486,
+        "noEntry": 94,
+        "outcomes": {
+          "expired": 47,
+          "outside": 47,
+          "stop": 58,
+          "target": 2,
+          "time": 38
+        },
+        "profitable": 27
+      }
+    },
+    "ZEC": {
+      "confirmation": {
+        "ambiguous": 0,
+        "closed": 41,
+        "meanAfterFeePct": -0.3647839,
+        "meanGrossPct": -0.2648576,
+        "noEntry": 151,
+        "outcomes": {
+          "breach": 77,
+          "noSignal": 74,
+          "stop": 17,
+          "target": 1,
+          "time": 23
+        },
+        "profitable": 15
+      },
+      "control": {
+        "ambiguous": 0,
+        "closed": 192,
+        "meanAfterFeePct": -0.0500621,
+        "meanGrossPct": 0.0499936,
+        "noEntry": 0,
+        "outcomes": {
+          "time": 192
+        },
+        "profitable": 70
+      },
+      "hours": 192,
+      "limit": {
+        "ambiguous": 0,
+        "closed": 97,
+        "meanAfterFeePct": -0.2305739,
+        "meanGrossPct": -0.1305768,
+        "noEntry": 95,
+        "outcomes": {
+          "expired": 47,
+          "outside": 48,
+          "stop": 55,
+          "target": 1,
+          "time": 41
+        },
+        "profitable": 27
+      }
+    }
+  },
+  "directionModel": "h1-ridge-1",
+  "endExclusiveMs": 1798495200000,
+  "feeRatePerSide": 0.0005,
+  "first7d": {
+    "confirmation": {
+      "ambiguous": 0,
+      "closed": 120,
+      "meanAfterFeePct": -0.1909656,
+      "meanGrossPct": -0.090983,
+      "noEntry": 552,
+      "outcomes": {
+        "breach": 276,
+        "noSignal": 270,
+        "risk": 6,
+        "stop": 33,
+        "target": 6,
+        "time": 81
+      },
+      "profitable": 43
+    },
+    "control": {
+      "ambiguous": 0,
+      "closed": 672,
+      "meanAfterFeePct": -0.0387776,
+      "meanGrossPct": 0.0612473,
+      "noEntry": 0,
+      "outcomes": {
+        "time": 672
+      },
+      "profitable": 280
+    },
+    "hours": 672,
+    "limit": {
+      "ambiguous": 0,
+      "closed": 326,
+      "meanAfterFeePct": -0.1221626,
+      "meanGrossPct": -0.0221504,
+      "noEntry": 346,
+      "outcomes": {
+        "expired": 188,
+        "outside": 158,
+        "stop": 153,
+        "target": 14,
+        "time": 159
+      },
+      "profitable": 103
+    }
+  },
+  "full": {
+    "confirmation": {
+      "ambiguous": 0,
+      "closed": 141,
+      "meanAfterFeePct": -0.2066782,
+      "meanGrossPct": -0.1067224,
+      "noEntry": 627,
+      "outcomes": {
+        "breach": 310,
+        "noSignal": 308,
+        "risk": 9,
+        "stop": 44,
+        "target": 8,
+        "time": 89
+      },
+      "profitable": 50
+    },
+    "control": {
+      "ambiguous": 0,
+      "closed": 768,
+      "meanAfterFeePct": -0.0618527,
+      "meanGrossPct": 0.0381654,
+      "noEntry": 0,
+      "outcomes": {
+        "time": 768
+      },
+      "profitable": 313
+    },
+    "hours": 768,
+    "limit": {
+      "ambiguous": 0,
+      "closed": 379,
+      "meanAfterFeePct": -0.1365003,
+      "meanGrossPct": -0.0364968,
+      "noEntry": 389,
+      "outcomes": {
+        "expired": 211,
+        "outside": 178,
+        "stop": 190,
+        "target": 16,
+        "time": 173
+      },
+      "profitable": 116
+    }
+  },
+  "last24h": {
+    "confirmation": {
+      "ambiguous": 0,
+      "closed": 21,
+      "meanAfterFeePct": -0.2964645,
+      "meanGrossPct": -0.1966616,
+      "noEntry": 75,
+      "outcomes": {
+        "breach": 34,
+        "noSignal": 38,
+        "risk": 3,
+        "stop": 11,
+        "target": 2,
+        "time": 8
+      },
+      "profitable": 7
+    },
+    "control": {
+      "ambiguous": 0,
+      "closed": 96,
+      "meanAfterFeePct": -0.2233784,
+      "meanGrossPct": -0.1234076,
+      "noEntry": 0,
+      "outcomes": {
+        "time": 96
+      },
+      "profitable": 33
+    },
+    "hours": 96,
+    "limit": {
+      "ambiguous": 0,
+      "closed": 53,
+      "meanAfterFeePct": -0.2246908,
+      "meanGrossPct": -0.1247407,
+      "noEntry": 43,
+      "outcomes": {
+        "expired": 23,
+        "outside": 20,
+        "stop": 37,
+        "target": 2,
+        "time": 14
+      },
+      "profitable": 13
+    }
+  },
+  "last24hStartMs": 1798408800000,
+  "limitModel": "limit15-atr14-v1",
+  "price": "last trade",
+  "simulation": true,
+  "startMs": 1797804000000,
+  "venue": "BingX USDT perpetual",
+  "verifiedMinutes": 46080
+}
