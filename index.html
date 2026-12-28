@@ -49,7 +49,48 @@
 @media(max-width:360px){main{padding-left:9px;padding-right:9px}.card{padding:11px}.bingx-table td,.bingx-table th{font-size:11px}.cg-grid>div{padding:10px 7px}.cg-grid strong{font-size:15px}.cg-grid small{font-size:10px}.bingx-table .reading-time{font-size:11px}.bingx-heading{gap:6px}}
 #share-table th:first-child{width:48%}#share-table th:last-child{width:26%}
 #share-table tbody th{font-weight:500;line-height:1.35;font-size:12px}
-</style></head><body><main><div class="top"><div><div class="brand">Криптосканер <span class="muted small">v1.3</span></div><div class="muted small">Бессрочные контракты · время МСК</div></div><div class="pill" id="status" role="status">● Ожидание</div></div>
+</style><link rel="stylesheet" href="./hourly.css?v=14"><script src="./hourly.js?v=14" defer></script></head><body><main><div class="top"><div><div class="brand">Криптосканер <span class="muted small">v1.4</span></div><div class="muted small">Бессрочные контракты · время МСК</div></div><div class="pill" id="status" role="status">● Ожидание</div></div>
+<section class="card hourly" id="hourly" aria-labelledby="hourly-heading">
+  <div class="bingx-heading">
+    <h2 id="hourly-heading">Прогноз на час</h2>
+    <button id="h-refresh" type="button">Обновить</button>
+  </div>
+  <div class="h-caption">BingX · USDT · 29 декабря 2026 · МСК</div>
+  <p id="h-state" class="bingx-note" role="status">Загружаем прогнозы…</p>
+  <div id="h-content" hidden>
+    <div class="h-strip" id="h-hours" role="group" aria-label="Час начала свечи по Москве"></div>
+    <div class="h-row"><strong id="h-window"></strong><span id="h-stage"></span></div>
+    <table class="h-table" aria-label="Прогнозы по направлению и фактическое изменение свечи">
+      <thead><tr><th>Монета</th><th>Прогноз</th><th id="h-column">Свеча</th><th>Итог</th></tr></thead>
+      <tbody id="h-body"></tbody>
+    </table>
+    <div id="h-stamp" class="bingx-note"></div>
+    <p id="h-evidence" class="bingx-note"></p>
+    <div class="h-counts">
+      <div><span>Прогнозы</span><strong id="h-issued"></strong></div>
+      <div><span>Проверено</span><strong id="h-scored"></strong></div>
+      <div><span>Верно</span><strong id="h-hits"></strong></div>
+      <div><span>Точность</span><strong id="h-rate"></strong></div>
+    </div>
+    <p id="h-gaps" class="bingx-note amber" hidden></p>
+    <p class="bingx-note">Проверяем направление от открытия до закрытия. Одинаковая цена — промах. Прогноз экспериментальный. Доходность здесь не рассчитывается.</p>
+    <details class="method" id="h-why">
+      <summary>На чём основан прогноз</summary>
+      <div id="h-coins" role="group" aria-label="Данные прогноза по монете"></div>
+      <div id="h-explain"></div>
+    </details>
+    <details class="method" id="h-track">
+      <summary>Ночной журнал и ошибки</summary>
+      <div id="h-summary"></div>
+      <div id="h-log"></div>
+    </details>
+    <details class="method" id="h-test">
+      <summary>Проверка на истории за 14 дней</summary>
+      <div id="h-validation"></div>
+    </details>
+    <div class="h-footer"><a href="https://github.com/Arkadiyepta/bybit-ai-bot-/commits/bingx-data/hourly.json" target="_blank" rel="noopener noreferrer">История записей ↗</a><a href="https://github.com/Arkadiyepta/bybit-ai-bot-#hourly-method" target="_blank" rel="noopener noreferrer">Методика ↗</a></div>
+  </div>
+</section>
 <section class="card overview-card" aria-labelledby="market-title">
   <div class="bingx-heading">
     <h2 id="market-title">Фьючерсы · CoinGlass</h2>
@@ -137,7 +178,7 @@
 <section class="card"><div class="row"><div><b>Сигналы EMA / RSI</b><div class="notice">Сканирование по закрытым свечам. В режиме «Авто» первым источником служит BingX, резервным — Binance.</div></div></div><div class="controls"><select id="venue" aria-label="Биржа сигналов"><option value="auto" selected>Авто</option><option>BingX</option><option>Binance</option><option>Bybit</option></select><select id="interval" aria-label="Таймфрейм"><option value="5">5 минут</option><option value="15" selected>15 минут</option><option value="60">1 час</option></select><select id="count" aria-label="Число пар"><option value="10">Топ-10 пар</option><option value="20" selected>Топ-20 пар</option><option value="30">Топ-30 пар</option><option value="50">Топ-50 пар</option><option value="100">Топ-100 пар</option></select><button id="refresh">Сканировать</button></div><div class="notice" id="progress" style="margin-top:12px">Сканирование ещё не запущено.</div><div class="error small" id="error" role="alert" style="margin-top:8px"></div></section>
 <div class="section">Результаты сканирования</div><div class="grid"><section class="card"><div class="label">Проверено пар</div><div class="value" id="scanned">—</div></section><section class="card"><div class="label">LONG</div><div class="value green" id="longs">—</div></section><section class="card"><div class="label">SHORT</div><div class="value red" id="shorts">—</div></section><section class="card"><div class="label">WAIT</div><div class="value amber" id="waits">—</div></section></div>
 <section class="card"><div class="notice">Сначала идут сигналы LONG и SHORT. Внутри групп контракты отсортированы по обороту за сутки. Выбери строку, чтобы увидеть график.</div><div class="tablewrap"><table><thead><tr><th>Контракт</th><th>Цена (котировка)</th><th>Оборот 24ч*</th><th>RSI</th><th>Сигнал</th></tr></thead><tbody id="results"><tr><td colspan="5" class="muted">Ожидание данных…</td></tr></tbody></table></div></section>
-<div class="section">Подробности по инструменту</div><section class="card"><div class="row"><div><div class="label" id="selected">Выбери пару в таблице</div><div class="value" id="price">—</div></div><div id="signal" class="value amber">—</div></div><canvas id="chart" aria-label="График последних 60 закрытых свечей"></canvas><div class="grid"><div><div class="label">EMA 20</div><div class="value" id="ema20">—</div></div><div><div class="label">EMA 50</div><div class="value" id="ema50">—</div></div><div><div class="label">RSI 14</div><div class="value" id="rsi">—</div></div><div><div class="label">Тренд</div><div class="value" id="trend">—</div></div></div><div class="notice" id="explanation" style="margin-top:14px">График появится после сканирования.</div></section><div class="section">Проверка направления через час</div><section class="card"><div class="notice"><div id="score"></div><div id="score-detail"></div><div id="storage-error" role="status"></div>
+<div class="section">Подробности по инструменту</div><section class="card"><div class="row"><div><div class="label" id="selected">Выбери пару в таблице</div><div class="value" id="price">—</div></div><div id="signal" class="value amber">—</div></div><canvas id="chart" aria-label="График последних 60 закрытых свечей"></canvas><div class="grid"><div><div class="label">EMA 20</div><div class="value" id="ema20">—</div></div><div><div class="label">EMA 50</div><div class="value" id="ema50">—</div></div><div><div class="label">RSI 14</div><div class="value" id="rsi">—</div></div><div><div class="label">Тренд</div><div class="value" id="trend">—</div></div></div><div class="notice" id="explanation" style="margin-top:14px">График появится после сканирования.</div></section><div class="section">Локальная история сигналов EMA / RSI</div><section class="card"><div class="notice"><div id="score"></div><div id="score-detail"></div><div id="storage-error" role="status"></div>
 Сравниваем закрытие сигнальной свечи с закрытием ровно через час на той же бирже. Учитываем изменения LONG и SHORT. Одинаковая цена считается промахом. WAIT и пропуски исключены. Журнал хранит до 300 изменений в этом браузере. Для проверки снова просканируй тот же контракт и интервал.</div><div class="tablewrap"><table><thead><tr><th>МСК</th><th>Контракт</th><th>Сигнал</th><th>Цена</th><th>Через 1 ч</th></tr></thead><tbody id="history"><tr><td colspan="5">История пуста</td></tr></tbody></table></div><button id="clearHistory" style="margin-top:12px;background:#33445e">Очистить историю</button></section>
 <div class="footer">CoinGlass и биржевые данные обновляются по расписанию с возможной задержкой. Сканирование в открытой вкладке повторяется каждые 5 минут. *Оборот контрактов разных типов может иметь разные единицы. Статистика показывает направление цены. Комиссии и результат сделок в неё не входят. Приложение не выставляет ордера.</div></main>
 <script>
