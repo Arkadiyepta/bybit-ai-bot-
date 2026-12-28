@@ -320,7 +320,56 @@
   },
   "positions": {},
   "quality": {
-    "alternatives": {},
+    "alternatives": {
+      "BTC-1798498800000": {
+        "asOf": 1798495200000,
+        "at": 1798497132141,
+        "buyShare": 0.5612623,
+        "close": 48619.8,
+        "direction": "SHORT",
+        "hits": 168,
+        "n": 336,
+        "quoteUsdt": 290221060.3295,
+        "takerBuyUsdt": 162890139.5818,
+        "takerSellUsdt": 127330920.7477
+      },
+      "ETH-1798498800000": {
+        "asOf": 1798495200000,
+        "at": 1798497132141,
+        "buyShare": 0.5432252,
+        "close": 1554.56,
+        "direction": "LONG",
+        "hits": 179,
+        "n": 336,
+        "quoteUsdt": 249657664.8745,
+        "takerBuyUsdt": 135620329.92728,
+        "takerSellUsdt": 114037334.94722
+      },
+      "SOL-1798498800000": {
+        "asOf": 1798495200000,
+        "at": 1798497132141,
+        "buyShare": 0.5518018,
+        "close": 59.19,
+        "direction": "SHORT",
+        "hits": 162,
+        "n": 336,
+        "quoteUsdt": 37020138.2699,
+        "takerBuyUsdt": 20427779.4496,
+        "takerSellUsdt": 16592358.8203
+      },
+      "ZEC-1798498800000": {
+        "asOf": 1798495200000,
+        "at": 1798497132141,
+        "buyShare": 0.4537552,
+        "close": 802.59,
+        "direction": "SHORT",
+        "hits": 151,
+        "n": 336,
+        "quoteUsdt": 36193459.38285,
+        "takerBuyUsdt": 16422972.13608,
+        "takerSellUsdt": 19770487.24677
+      }
+    },
     "checks": {
       "BTC-1798498800000": {
         "at": 1798497056804,
@@ -502,7 +551,7 @@
     "ZEC",
     "SOL"
   ],
-  "updatedAt": 1798497056804,
+  "updatedAt": 1798497132141,
   "venue": "BingX",
   "version": 1
 }
