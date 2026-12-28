@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "closeTime": 1798496100000,
+  "closeTime": 1798497000000,
   "symbols": {
     "BTC": {
       "coinglass": {
-        "time": 1798495980000,
-        "openInterestUsd": 35000000000.0,
-        "change24h": -0.0434,
-        "volume24hUsd": 57410000000.0,
+        "time": 1798496700000,
+        "openInterestUsd": 34940000000.0,
+        "change24h": -0.04650000000000001,
+        "volume24hUsd": 57230000000.0,
         "weightedFunding": 4.6e-05,
-        "liquidatedLongUsd": 101200000.0,
-        "liquidatedShortUsd": 28750000.0,
-        "liquidated24hUsd": 129949999.99999999
+        "liquidatedLongUsd": 100830000.0,
+        "liquidatedShortUsd": 28650000.0,
+        "liquidated24hUsd": 129479999.99999999
       },
       "bingx": {
-        "close": 48669.3,
-        "high": 48729.5,
-        "low": 48607.7,
+        "close": 48573.9,
+        "high": 48674.7,
+        "low": 48546.0,
         "priorHigh": 48893.5,
         "priorLow": 48373.4,
         "pivotHigh": 48893.5,
         "pivotLow": 48517.5
       },
       "oiBingx": {
-        "usdt": 556640862.7,
-        "time": 1798496111635
+        "usdt": 552220485.1,
+        "time": 1798497053406
       },
       "fundingBingx": {
         "rate": 4.5e-05,
@@ -33,27 +33,27 @@
     },
     "ETH": {
       "coinglass": {
-        "time": 1798495920000,
-        "openInterestUsd": 19260000000.0,
-        "change24h": -0.0438,
-        "volume24hUsd": 26580000000.0,
-        "weightedFunding": 4e-05,
-        "liquidatedLongUsd": 41340000.0,
-        "liquidatedShortUsd": 17290000.0,
-        "liquidated24hUsd": 58630000.0
+        "time": 1798496880000,
+        "openInterestUsd": 19230000000.0,
+        "change24h": -0.042800000000000005,
+        "volume24hUsd": 26410000000.0,
+        "weightedFunding": 3.6e-05,
+        "liquidatedLongUsd": 40770000.0,
+        "liquidatedShortUsd": 17190000.0,
+        "liquidated24hUsd": 57960000.0
       },
       "bingx": {
-        "close": 1558.33,
-        "high": 1559.83,
-        "low": 1554.44,
+        "close": 1554.87,
+        "high": 1558.63,
+        "low": 1553.96,
         "priorHigh": 1566.7,
         "priorLow": 1538.71,
         "pivotHigh": 1566.7,
         "pivotLow": 1549.23
       },
       "oiBingx": {
-        "usdt": 180169759.45,
-        "time": 1798496111839
+        "usdt": 179095292.98,
+        "time": 1798497053662
       },
       "fundingBingx": {
         "rate": 2.5e-05,
@@ -62,26 +62,26 @@
     },
     "ZEC": {
       "coinglass": {
-        "time": 1798496100000,
+        "time": 1798497000000,
         "openInterestUsd": 1690000000.0,
-        "change24h": -0.0541,
-        "volume24hUsd": 4820000000.0,
+        "change24h": -0.050199999999999995,
+        "volume24hUsd": 4800000000.0,
         "weightedFunding": 7.400000000000001e-05,
-        "liquidatedLongUsd": 7110000.0,
-        "liquidatedShortUsd": 3710000.0,
-        "liquidated24hUsd": 10820000.0
+        "liquidatedLongUsd": 7090000.0,
+        "liquidatedShortUsd": 3690000.0,
+        "liquidated24hUsd": 10780000.0
       },
       "bingx": {
-        "close": 803.75,
-        "high": 805.55,
-        "low": 801.64,
+        "close": 802.2,
+        "high": 804.73,
+        "low": 800.79,
         "priorHigh": 819.43,
         "priorLow": 788.25,
         "pivotHigh": 815.31
       },
       "oiBingx": {
-        "usdt": 51260803.94,
-        "time": 1798496112056
+        "usdt": 52188390.42,
+        "time": 1798497053870
       },
       "fundingBingx": {
         "rate": 0.0001,
@@ -90,27 +90,27 @@
     },
     "SOL": {
       "coinglass": {
-        "time": 1798496100000,
+        "time": 1798496580000,
         "openInterestUsd": 3540000000.0,
-        "change24h": -0.0232,
-        "volume24hUsd": 4680000000.0,
+        "change24h": -0.0275,
+        "volume24hUsd": 4670000000.0,
         "weightedFunding": 6.1000000000000005e-05,
-        "liquidatedLongUsd": 6900000.0,
-        "liquidatedShortUsd": 1230000.0,
-        "liquidated24hUsd": 8119999.999999999
+        "liquidatedLongUsd": 6890000.0,
+        "liquidatedShortUsd": 1220000.0,
+        "liquidated24hUsd": 8109999.999999999
       },
       "bingx": {
-        "close": 59.299,
-        "high": 59.352,
-        "low": 59.174,
+        "close": 59.293,
+        "high": 59.343,
+        "low": 59.229,
         "priorHigh": 59.678,
         "priorLow": 58.918,
         "pivotHigh": 59.678,
         "pivotLow": 59.041
       },
       "oiBingx": {
-        "usdt": 80712351.44,
-        "time": 1798496112273
+        "usdt": 78760472.628,
+        "time": 1798497054110
       },
       "fundingBingx": {
         "rate": 5.1e-05,

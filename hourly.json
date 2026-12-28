@@ -319,6 +319,96 @@
     }
   },
   "positions": {},
+  "quality": {
+    "alternatives": {},
+    "checks": {
+      "BTC-1798498800000": {
+        "at": 1798497056804,
+        "book": {
+          "ask": 48532.6,
+          "askUsdt": 43729649.18,
+          "bid": 48532.5,
+          "bidUsdt": 58684210.8,
+          "spreadBps": 0.020605,
+          "time": 1798497056000
+        },
+        "decision": "keep",
+        "flags": [],
+        "mode": "base",
+        "previous": null,
+        "triggers": []
+      },
+      "ETH-1798498800000": {
+        "at": 1798497056804,
+        "book": {
+          "ask": 1553.93,
+          "askUsdt": 20853082.35,
+          "bid": 1553.92,
+          "bidUsdt": 30963057.34,
+          "spreadBps": 0.064353,
+          "time": 1798497056016
+        },
+        "decision": "keep",
+        "flags": [],
+        "mode": "base",
+        "previous": null,
+        "triggers": []
+      },
+      "SOL-1798498800000": {
+        "at": 1798497056804,
+        "book": {
+          "ask": 59.276,
+          "askUsdt": 3146637.49,
+          "bid": 59.275,
+          "bidUsdt": 1527681.84,
+          "spreadBps": 0.168704,
+          "time": 1798497055998
+        },
+        "decision": "keep",
+        "flags": [
+          "volume"
+        ],
+        "mode": "base",
+        "previous": null,
+        "triggers": []
+      },
+      "ZEC-1798498800000": {
+        "at": 1798497056804,
+        "book": {
+          "ask": 801.84,
+          "askUsdt": 991282.76,
+          "bid": 801.83,
+          "bidUsdt": 11676375.41,
+          "spreadBps": 0.124714,
+          "time": 1798497055998
+        },
+        "decision": "keep",
+        "flags": [
+          "depth"
+        ],
+        "mode": "base",
+        "previous": null,
+        "triggers": []
+      }
+    },
+    "reviews": {},
+    "summary": {
+      "alternativeHits": 0,
+      "avoidedLosses": 0,
+      "baselineHits": 0,
+      "baselinePerPlan": null,
+      "baselineTrades": 0,
+      "comparable": 0,
+      "filteredPerPlan": null,
+      "keptTrades": 0,
+      "missedWins": 0,
+      "missing": 0,
+      "paired": 0,
+      "skipped": 0,
+      "strict": 0
+    },
+    "version": "depth-1"
+  },
   "results": {},
   "start": 1798498800000,
   "step": 3600000,
@@ -412,7 +502,7 @@
     "ZEC",
     "SOL"
   ],
-  "updatedAt": 1798496113915,
+  "updatedAt": 1798497056804,
   "venue": "BingX",
   "version": 1
 }
