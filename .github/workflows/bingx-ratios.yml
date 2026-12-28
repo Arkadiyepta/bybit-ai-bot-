@@ -12,6 +12,8 @@ on:
       - 'scripts/market_snapshot.py'
       - 'scripts/coinglass_summary.py'
       - 'scripts/market_news.py'
+      - 'scripts/events.py'
+      - 'tests/test_events.py'
       - 'scripts/hourly.py'
       - 'scripts/hourly_model.py'
       - 'scripts/paper.py'
@@ -61,6 +63,21 @@ jobs:
           fi
           python3 -B scripts/hourly.py "$previous" "$RUNNER_TEMP/hourly.tmp" --market "$RUNNER_TEMP/market.json"
           mv "$RUNNER_TEMP/hourly.tmp" "$RUNNER_TEMP/hourly.json"
+      - name: Save independent macro calendar and news timestamps
+        id: events
+        continue-on-error: true
+        shell: bash
+        run: |
+          set -euo pipefail
+          previous=-
+          if git cat-file -e FETCH_HEAD:events.json 2>/dev/null; then
+            previous="$RUNNER_TEMP/previous-events.json"
+            git show FETCH_HEAD:events.json > "$previous"
+          fi
+          python3 -B scripts/events.py "$previous" "$RUNNER_TEMP/events.tmp" --market "$RUNNER_TEMP/market.json"
+          if [ -s "$RUNNER_TEMP/events.tmp" ]; then
+            mv "$RUNNER_TEMP/events.tmp" "$RUNNER_TEMP/events.json"
+          fi
       - name: Fetch BingX account statistics
         env:
           BINGX_API_KEY: ${{ secrets.BINGX_API_KEY }}
@@ -96,11 +113,20 @@ jobs:
               echo "::notice::Forecast journal advanced concurrently. Recheck next run."
             fi
           fi
+          if [ -s "$RUNNER_TEMP/events.json" ]; then
+            if { [ ! -e events.json ] && [ ! -e "$RUNNER_TEMP/previous-events.json" ]; } ||
+                cmp -s events.json "$RUNNER_TEMP/previous-events.json"; then
+              cp "$RUNNER_TEMP/events.json" events.json
+              git add -- events.json
+            else
+              echo "::notice::News already updated by another check. Preserve it."
+            fi
+          fi
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'Refresh CoinGlass, exchange statistics and hourly forecasts'
           git push origin "HEAD:$ref"
       - name: Report unavailable data or forecast failure
-        if: steps.market.outcome == 'failure' || steps.hourly.outcome == 'failure'
+        if: steps.market.outcome == 'failure' || steps.hourly.outcome == 'failure' || steps.events.outcome == 'failure'
         run: exit 1
