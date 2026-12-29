@@ -3921,23 +3921,23 @@
   },
   "end": 1798556400000,
   "progress": {
-    "BTC-1798549200000": {
-      "observedThrough": 1798549200000,
+    "BTC-1798552800000": {
+      "observedThrough": 1798552800000,
       "reason": "filters",
       "status": "skip"
     },
-    "ETH-1798549200000": {
-      "observedThrough": 1798549200000,
+    "ETH-1798552800000": {
+      "observedThrough": 1798552800000,
       "reason": "filters",
       "status": "skip"
     },
-    "SOL-1798549200000": {
-      "observedThrough": 1798549200000,
+    "SOL-1798552800000": {
+      "observedThrough": 1798552800000,
       "reason": "filters",
       "status": "skip"
     },
-    "ZEC-1798549200000": {
-      "observedThrough": 1798549200000,
+    "ZEC-1798552800000": {
+      "observedThrough": 1798552800000,
       "reason": "filters",
       "status": "skip"
     }
@@ -4035,6 +4035,29 @@
       "verifiedAt": 1798551376757,
       "verifiedMinutes": 60
     },
+    "BTC-1798549200000": {
+      "actual": "SHORT",
+      "close": 48240.6,
+      "eligibleHit": null,
+      "high": 48367.0,
+      "hit": false,
+      "low": 48101.4,
+      "open": 48346.6,
+      "position": {
+        "net": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "shadowPosition": {
+        "net": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "verified15m": 4,
+      "verified5m": 12,
+      "verifiedAt": 1798555068589,
+      "verifiedMinutes": 60
+    },
     "ETH-1798534800000": {
       "actual": "SHORT",
       "close": 1557.71,
@@ -4124,6 +4147,28 @@
       "verified15m": 4,
       "verified5m": 12,
       "verifiedAt": 1798551376760,
+      "verifiedMinutes": 60
+    },
+    "ETH-1798549200000": {
+      "actual": "SHORT",
+      "close": 1546.39,
+      "eligibleHit": null,
+      "high": 1551.4,
+      "hit": false,
+      "low": 1541.64,
+      "open": 1549.3,
+      "position": {
+        "net": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "shadowPosition": {
+        "reason": "noConfirmation",
+        "status": "noEntry"
+      },
+      "verified15m": 4,
+      "verified5m": 12,
+      "verifiedAt": 1798555068559,
       "verifiedMinutes": 60
     },
     "SOL-1798534800000": {
@@ -4217,6 +4262,29 @@
       "verifiedAt": 1798551376795,
       "verifiedMinutes": 60
     },
+    "SOL-1798549200000": {
+      "actual": "SHORT",
+      "close": 59.458,
+      "eligibleHit": null,
+      "high": 59.615,
+      "hit": false,
+      "low": 59.345,
+      "open": 59.574,
+      "position": {
+        "net": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "shadowPosition": {
+        "net": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "verified15m": 4,
+      "verified5m": 12,
+      "verifiedAt": 1798555068535,
+      "verifiedMinutes": 60
+    },
     "ZEC-1798534800000": {
       "actual": "SHORT",
       "close": 817.97,
@@ -4308,17 +4376,40 @@
       "verified5m": 12,
       "verifiedAt": 1798551376802,
       "verifiedMinutes": 60
+    },
+    "ZEC-1798549200000": {
+      "actual": "SHORT",
+      "close": 820.81,
+      "eligibleHit": null,
+      "high": 824.68,
+      "hit": false,
+      "low": 817.1,
+      "open": 821.16,
+      "position": {
+        "net": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "shadowPosition": {
+        "net": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "verified15m": 4,
+      "verified5m": 12,
+      "verifiedAt": 1798555068559,
+      "verifiedMinutes": 60
     }
   },
   "start": 1798534800000,
   "summary": {
     "BTC": {
       "alwaysLong": 1,
-      "alwaysShort": 3,
+      "alwaysShort": 4,
       "ambiguous": 0,
       "closed": 0,
-      "comparisonN": 4,
-      "directional": 4,
+      "comparisonN": 5,
+      "directional": 5,
       "eligible": 0,
       "eligibleHits": 0,
       "hits": 1,
@@ -4329,17 +4420,17 @@
       "pending": 0,
       "shadowClosed": 0,
       "shadowMeanPerPlanPct": 0.0,
-      "verified": 4,
+      "verified": 5,
       "wait": 6,
       "wins": 0
     },
     "ETH": {
       "alwaysLong": 1,
-      "alwaysShort": 3,
+      "alwaysShort": 4,
       "ambiguous": 0,
       "closed": 0,
-      "comparisonN": 4,
-      "directional": 4,
+      "comparisonN": 5,
+      "directional": 5,
       "eligible": 0,
       "eligibleHits": 0,
       "hits": 1,
@@ -4350,17 +4441,17 @@
       "pending": 0,
       "shadowClosed": 0,
       "shadowMeanPerPlanPct": 0.0,
-      "verified": 4,
+      "verified": 5,
       "wait": 6,
       "wins": 0
     },
     "SOL": {
       "alwaysLong": 2,
-      "alwaysShort": 2,
+      "alwaysShort": 3,
       "ambiguous": 0,
       "closed": 0,
-      "comparisonN": 4,
-      "directional": 4,
+      "comparisonN": 5,
+      "directional": 5,
       "eligible": 0,
       "eligibleHits": 0,
       "hits": 2,
@@ -4371,17 +4462,17 @@
       "pending": 0,
       "shadowClosed": 0,
       "shadowMeanPerPlanPct": 0.0,
-      "verified": 4,
+      "verified": 5,
       "wait": 6,
       "wins": 0
     },
     "ZEC": {
       "alwaysLong": 1,
-      "alwaysShort": 3,
+      "alwaysShort": 4,
       "ambiguous": 0,
       "closed": 0,
-      "comparisonN": 4,
-      "directional": 4,
+      "comparisonN": 5,
+      "directional": 5,
       "eligible": 0,
       "eligibleHits": 0,
       "hits": 2,
@@ -4392,17 +4483,17 @@
       "pending": 0,
       "shadowClosed": 0,
       "shadowMeanPerPlanPct": 0.0,
-      "verified": 4,
+      "verified": 5,
       "wait": 6,
       "wins": 0
     },
     "all": {
       "alwaysLong": 5,
-      "alwaysShort": 11,
+      "alwaysShort": 15,
       "ambiguous": 0,
       "closed": 0,
-      "comparisonN": 16,
-      "directional": 16,
+      "comparisonN": 20,
+      "directional": 20,
       "eligible": 0,
       "eligibleHits": 0,
       "hits": 6,
@@ -4413,11 +4504,11 @@
       "pending": 0,
       "shadowClosed": 0,
       "shadowMeanPerPlanPct": 0.0,
-      "verified": 16,
+      "verified": 20,
       "wait": 24,
       "wins": 0
     }
   },
-  "updatedAt": 1798551388784,
+  "updatedAt": 1798555070531,
   "version": "h1-retest-v3.1"
 }
