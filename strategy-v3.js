@@ -6,7 +6,7 @@
   const date=new Intl.DateTimeFormat('ru-RU',{timeZone:'Europe/Moscow',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
   const fmt=(n,d=4)=>Number.isFinite(n)?Number(n.toFixed(d)).toLocaleString('ru-RU',{maximumFractionDigits:d}):'—';
   const pct=n=>Number.isFinite(n)?(n>0?'+':'')+fmt(n,4)+'%':'—';
-  const reason={weak_score:'Слабая оценка направления',weak_skill:'Недостаточная точность предыдущих 96 прогнозов',volume:'Низкий объём',btc_conflict:'Конфликт с движением BTC',flow_conflict:'Противоположный поток/частичная свеча',cost:'Недостаточный чистый R/R',coinglass_missing:'Нет свежих данных CoinGlass',oi_missing:'Нет OI Binance',funding_missing:'Нет фандинга BingX',book_missing:'Нет свежего стакана',book:'Спред/дисбаланс стакана',funding_crowded:'Перегрузка фандинга',oi_falling:'Сокращение OI',calendar_missing:'Пробел макрокалендаря',macro:'Значимое макрособытие',live_data_invalid:'Некорректные данные'};
+  const reason={weak_score:'Слабая оценка направления',weak_skill:'Недостаточная точность последовательной исторической проверки (96 свечей)',volume:'Низкий объём',btc_conflict:'Конфликт с движением BTC',flow_conflict:'Противоположный поток/частичная свеча',cost:'Недостаточный чистый R/R',coinglass_missing:'Нет свежих данных CoinGlass',oi_missing:'Нет OI Binance',funding_missing:'Нет фандинга BingX',book_missing:'Нет свежего стакана',book:'Спред/дисбаланс стакана',funding_crowded:'Перегрузка фандинга',oi_falling:'Сокращение OI',calendar_missing:'Пробел макрокалендаря',macro:'Значимое макрособытие',live_data_invalid:'Некорректные данные'};
   const outcome={filters:'Пропущен',pending_confirmation:'Ожидаем пробой и ретест',pending_entry:'Ретест подтверждён, ожидание минуты',active:'Открыта учебная позиция',time:'Конец часа',target:'TP',stop:'SL',stopGap:'SL с гэпом',both:'Неоднозначный порядок',noConfirmation:'Нет подтверждения',invalidated_before_entry:'Уровень стопа достигнут до входа',retest_failed:'Ретест не удержан',chase:'Цена ушла за пределы зоны',cost:'Недостаточный R/R'};
   let journal;
   function line(parent,label,value,cls='') {
@@ -30,7 +30,7 @@
       if(!p){container.append(card);continue;}
       line(card,'Учебный допуск',p.direction==='WAIT'?'ВНЕ РЫНКА':'Условный '+p.direction,p.direction==='WAIT'?'amber':'green');
       line(card,'Зафиксировано',date.format(p.issuedAt)+' МСК');
-      line(card,'Последние 96',p.skill.hits+'/'+p.skill.n+' · лучший простой: '+Math.max(p.skill.alwaysLong,p.skill.alwaysShort),p.skill.passGate?'green':'amber');
+      line(card,'Историческая проверка 96',p.skill.hits+'/'+p.skill.n+' · лучший простой: '+Math.max(p.skill.alwaysLong,p.skill.alwaysShort),p.skill.passGate?'green':'amber');
       if(p.reasons?.length){const note=document.createElement('p');note.className='bingx-note';note.textContent=p.reasons.map(x=>reason[x]||x).join(' · ');card.append(note);}
       if(p.reference){
         line(card,'Условный вход',fmt(p.reference.trigger)+' — '+fmt(p.reference.entryLimit));
@@ -49,7 +49,7 @@
         card.append(det);
       }
       if(r){line(card,'Факт H1',r.actual+' · '+fmt(r.open)+' → '+fmt(r.close),r.hit?'green':'red');position(card,'Проверенный план',r.position);
-        if(r.shadowPosition?.status==='closed'&&r.position.status==='skip')position(card,'Гипотетически без живых фильтров',r.shadowPosition);
+        if(r.shadowPosition?.status==='closed'&&r.position.status==='skip')position(card,'Гипотетически без фильтра качества и живых данных',r.shadowPosition);
       }else if(progress){line(card,'Промежуточные данные',date.format(progress.observedThrough)+' МСК');position(card,'Предварительно',progress);}
       else if(t+3600000<=Date.now())line(card,'Сверка','Пока нет подтверждённых данных','amber');
       container.append(card);

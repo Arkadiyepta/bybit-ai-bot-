@@ -164,7 +164,7 @@ there was no completed live evidence to claim a v2 failure or success.
   trading filters refuse entry. A missing input is retried before the deadline;
   a started hour is never backfilled. Exact source data and late publication
   checks remain required.
-- Before a simulated entry, the previous 96 resolved model predictions must
+- Before a simulated entry, the previous 96 retrospectively computed walk-forward predictions (each using only earlier resolved labels, not previously published live calls) must
   exceed both always-LONG and always-SHORT and reach >=55%. This is a conservative
   screening rule, not a significance claim. The tested directional score is
   not a calibrated probability. The unfiltered v3 position is recorded as a
