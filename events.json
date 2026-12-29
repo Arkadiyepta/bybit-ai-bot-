@@ -93,6 +93,18 @@
         "Новости ООН"
       ],
       "sources": 22
+    },
+    {
+      "at": 1798502634473,
+      "cryptoSnapshot": false,
+      "failed": [],
+      "sources": 22
+    },
+    {
+      "at": 1798502673362,
+      "cryptoSnapshot": true,
+      "failed": [],
+      "sources": 22
     }
   ],
   "end": 1798524000000,
@@ -418,8 +430,71 @@
       "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
       "topic": "Политика и конфликты",
       "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+    },
+    {
+      "firstSeen": 1798502626634,
+      "kind": "official",
+      "published": 1798501800000,
+      "source": "Банк Японии",
+      "title": "Average Contract Interest Rates on Loans and Discounts (Nov.)",
+      "topic": "Официально",
+      "url": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf"
+    },
+    {
+      "firstSeen": 1798502629622,
+      "kind": "official",
+      "published": 1798501800000,
+      "source": "Банк Японии · данные",
+      "title": "Correction to Data in \"Financial Institutions Accounts\"",
+      "topic": "Официально",
+      "url": "https://www.boj.or.jp/en/statistics/outline/notice_2026/not261229a.htm"
+    },
+    {
+      "firstSeen": 1798502630962,
+      "kind": "media",
+      "published": 1798459200000,
+      "source": "Новости ООН",
+      "title": "Разминирование в условиях продолжающейся войны: почему необходим новый подход",
+      "topic": "Политика и конфликты",
+      "url": "https://news.un.org/feed/view/ru/story/2026/12/1469396"
+    },
+    {
+      "firstSeen": 1798502633750,
+      "kind": "media",
+      "published": 1798501769000,
+      "source": "CNBC · мир",
+      "title": "S&P 500 futures slip after major averages kick off final trading week of 2026 on a losing note: Live updates",
+      "topic": "Рынки",
+      "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+    },
+    {
+      "firstSeen": 1798502633750,
+      "kind": "media",
+      "published": 1798487360000,
+      "source": "CNBC · мир",
+      "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+      "topic": "Политика и конфликты",
+      "url": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html"
+    },
+    {
+      "firstSeen": 1798502633750,
+      "kind": "media",
+      "published": 1798462841000,
+      "source": "CNBC · мир",
+      "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+      "topic": "Торговля и санкции",
+      "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html"
+    },
+    {
+      "firstSeen": 1798502633402,
+      "kind": "media",
+      "published": 1798498868000,
+      "source": "Al Jazeera",
+      "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
+      "topic": "Политика и конфликты",
+      "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally"
     }
   ],
-  "updatedAt": 1798498887708,
+  "updatedAt": 1798502673362,
   "version": 1
 }
