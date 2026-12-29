@@ -8,9 +8,13 @@
 
 ```bash
 python3 scripts/impulse_alerts.py --self-test
-python3 -m pip install 'websockets>=13,<16'
+python3 -m pip install 'websockets==16.0'
 python3 scripts/impulse_alerts.py --seconds 30 --symbols BTCUSDT ETHUSDT SOLUSDT ZECUSDT --journal test-impulses.jsonl
 python3 scripts/impulse_alerts.py --journal impulse-events.jsonl
 ```
 
 Без Telegram работает в режиме локального журнала. Для уведомлений установите переменные окружения `TELEGRAM_BOT_TOKEN` и `TELEGRAM_CHAT_ID`, полученные через авторизованного бота и приватный чат. Не записывать секреты в публичный GitHub, код, историю команд или журнал; использовать защищённые переменные хостинга. Отправка просроченного сигнала (старше 45 секунд) запрещена. Ответ Telegram подтверждает приём сервером, а не появление уведомления на телефоне. Для проверки SLA до 60 секунд необходимо сверить время события/передачи и время получения телефона на реально работающем круглосуточном сервере; без него и подключения канала это лишь прототип. GitHub Pages/Actions не являются круглосуточным realtime-сервисом. Издержки, доходность и ликвидации этот модуль не предсказывает.
+
+## Подготовленный контейнер
+
+`docker build -f deploy/impulse/Dockerfile -t impulse-monitor .` (из корня репозитория). На выделенной машине, после безопасной настройки приватных переменных, `docker run -d --restart unless-stopped --name impulse-monitor --env-file /secure/impulse.env -v impulse-data:/data impulse-monitor`. Файл переменных хранится вне репозитория. Сначала запускайте без переменных, сверяйте журнал и покрытие. Контейнер подготовлен, но в этой среде его сборка и длительная автономная работа не подтверждены.
