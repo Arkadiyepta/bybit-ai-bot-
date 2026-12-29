@@ -180,6 +180,12 @@
       "cryptoSnapshot": true,
       "failed": [],
       "sources": 22
+    },
+    {
+      "at": 1798524389288,
+      "cryptoSnapshot": true,
+      "failed": [],
+      "sources": 22
     }
   ],
   "end": 1798524000000,
@@ -718,8 +724,44 @@
       "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
       "topic": "Крипто",
       "url": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft"
+    },
+    {
+      "firstSeen": 1798524387598,
+      "kind": "media",
+      "published": 1798521451000,
+      "source": "CNBC · мир",
+      "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+      "topic": "Энергия и поставки",
+      "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+    },
+    {
+      "firstSeen": 1798524387598,
+      "kind": "media",
+      "published": 1798523649000,
+      "source": "CNBC · мир",
+      "title": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
+      "topic": "Рынки",
+      "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+    },
+    {
+      "firstSeen": 1798524389282,
+      "kind": "media",
+      "published": 1798523100000,
+      "source": "Al Jazeera",
+      "title": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit",
+      "topic": "Энергия и поставки",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz"
+    },
+    {
+      "firstSeen": 1798524389282,
+      "kind": "media",
+      "published": 1798521738000,
+      "source": "Al Jazeera",
+      "title": "Thousands march in Havana to condemn US military strikes",
+      "topic": "Политика и конфликты",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes"
     }
   ],
-  "updatedAt": 1798520548957,
+  "updatedAt": 1798524389288,
   "version": 1
 }
