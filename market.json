@@ -1,122 +1,188 @@
 {
   "version": 1,
-  "closeTime": 1798544700000,
+  "closeTime": 1798573500000,
   "symbols": {
     "BTC": {
       "coinglass": {
-        "time": 1798545360000,
-        "openInterestUsd": 35180000000.0,
-        "change24h": -0.0060999999999999995,
-        "volume24hUsd": 49060000000.0,
-        "weightedFunding": -2e-06,
-        "liquidatedLongUsd": 32970000.0,
-        "liquidatedShortUsd": 34680000.0,
-        "liquidated24hUsd": 67640000.0
+        "time": 1798573500000,
+        "openInterestUsd": 34410000000.0,
+        "change24h": -0.012199999999999999,
+        "volume24hUsd": 49740000000.0,
+        "weightedFunding": 5.7999999999999994e-05,
+        "liquidatedLongUsd": 47270000.0,
+        "liquidatedShortUsd": 25370000.0,
+        "liquidated24hUsd": 72640000.0
       },
       "bingx": {
-        "close": 48418.9,
-        "high": 48438.8,
-        "low": 48279.7,
-        "priorHigh": 48853.6,
-        "priorLow": 48151.8,
-        "pivotHigh": 48831.5
+        "close": 47748.9,
+        "high": 47842.8,
+        "low": 47740.4,
+        "priorHigh": 48383.5,
+        "priorLow": 47712.3,
+        "pivotHigh": 47981.2,
+        "pivotLow": 47770.9
       },
       "oiBingx": {
-        "usdt": 484779612.0,
-        "time": 1798545519304
+        "usdt": 450768308.6,
+        "time": 1798573977413
       },
       "fundingBingx": {
-        "rate": 3.42e-05,
-        "time": 1798531200000
+        "rate": 7.9e-05,
+        "time": 1798560000000
       }
     },
     "ETH": {
       "coinglass": {
-        "time": 1798545240000,
-        "openInterestUsd": 19420000000.0,
-        "change24h": -0.0025,
-        "volume24hUsd": 23530000000.0,
-        "weightedFunding": 5.4999999999999995e-05,
-        "liquidatedLongUsd": 15680000.0,
-        "liquidatedShortUsd": 25030000.0,
-        "liquidated24hUsd": 40710000.0
+        "time": 1798573560000,
+        "openInterestUsd": 18950000000.0,
+        "change24h": -0.0147,
+        "volume24hUsd": 25340000000.0,
+        "weightedFunding": 1.5e-05,
+        "liquidatedLongUsd": 26510000.0,
+        "liquidatedShortUsd": 24890000.0,
+        "liquidated24hUsd": 51400000.0
       },
       "bingx": {
-        "close": 1552.96,
-        "high": 1553.35,
-        "low": 1548.08,
-        "priorHigh": 1568.48,
-        "priorLow": 1544.44,
-        "pivotHigh": 1565.68,
-        "pivotLow": 1545.11
+        "close": 1524.66,
+        "high": 1528.24,
+        "low": 1523.58,
+        "priorHigh": 1549.75,
+        "priorLow": 1525.54,
+        "pivotHigh": 1534.66,
+        "pivotLow": 1527.45
       },
       "oiBingx": {
-        "usdt": 177317476.55,
-        "time": 1798545519538
+        "usdt": 168476045.95,
+        "time": 1798573977695
       },
       "fundingBingx": {
-        "rate": 5e-05,
-        "time": 1798531200000
+        "rate": 7.1e-05,
+        "time": 1798560000000
       }
     },
     "ZEC": {
       "coinglass": {
-        "time": 1798545480000,
-        "openInterestUsd": 1820000000.0,
-        "change24h": 0.1052,
-        "volume24hUsd": 4070000000.0000005,
-        "weightedFunding": 7.5e-05,
-        "liquidatedLongUsd": 1370000.0,
-        "liquidatedShortUsd": 3950000.0,
-        "liquidated24hUsd": 5320000.0
+        "time": 1798573800000,
+        "openInterestUsd": 1880000000.0,
+        "change24h": 0.1219,
+        "volume24hUsd": 6550000000.0,
+        "weightedFunding": 6.9e-05,
+        "liquidatedLongUsd": 2780000.0,
+        "liquidatedShortUsd": 14440000.0,
+        "liquidated24hUsd": 17220000.0
       },
       "bingx": {
-        "close": 815.94,
-        "high": 816.66,
-        "low": 813.2,
-        "priorHigh": 821.5,
-        "priorLow": 808.72,
-        "pivotHigh": 818.98
+        "close": 843.18,
+        "high": 846.2,
+        "low": 842.34,
+        "priorHigh": 889.54,
+        "priorLow": 831.8,
+        "pivotHigh": 889.54,
+        "pivotLow": 838.02
       },
       "oiBingx": {
-        "usdt": 41390009.29,
-        "time": 1798545519817
+        "usdt": 37868607.92,
+        "time": 1798573977865
       },
       "fundingBingx": {
         "rate": 8e-05,
-        "time": 1798531200000
+        "time": 1798560000000
       }
     },
     "SOL": {
       "coinglass": {
-        "time": 1798545240000,
-        "openInterestUsd": 3580000000.0,
-        "change24h": 0.0255,
-        "volume24hUsd": 4040000000.0,
-        "weightedFunding": 8.9e-05,
-        "liquidatedLongUsd": 1030000.0,
-        "liquidatedShortUsd": 1750000.0,
-        "liquidated24hUsd": 2780000.0
+        "time": 1798573560000,
+        "openInterestUsd": 3420000000.0,
+        "change24h": -0.0351,
+        "volume24hUsd": 4269999999.9999995,
+        "weightedFunding": 4.4999999999999996e-05,
+        "liquidatedLongUsd": 2210000.0,
+        "liquidatedShortUsd": 1710000.0,
+        "liquidated24hUsd": 3920000.0
       },
       "bingx": {
-        "close": 59.697,
-        "high": 59.698,
-        "low": 59.452,
-        "priorHigh": 60.04,
-        "priorLow": 59.31,
-        "pivotHigh": 60.038
+        "close": 58.742,
+        "high": 58.792,
+        "low": 58.656,
+        "priorHigh": 59.808,
+        "priorLow": 58.702,
+        "pivotHigh": 59.206,
+        "pivotLow": 58.71
       },
       "oiBingx": {
-        "usdt": 75490998.711,
-        "time": 1798545520071
+        "usdt": 83527585.714,
+        "time": 1798573978113
       },
       "fundingBingx": {
         "rate": 0.0001,
-        "time": 1798531200000
+        "time": 1798560000000
       }
     }
   },
   "news": [
+    {
+      "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+      "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": 1798566109000,
+      "source": "Cointelegraph",
+      "coins": [
+        "BTC"
+      ]
+    },
+    {
+      "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+      "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": 1798563151000,
+      "source": "Cointelegraph",
+      "coins": [
+        "BTC"
+      ]
+    },
+    {
+      "title": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
+      "url": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers",
+      "time": 1798558565000,
+      "source": "CoinDesk",
+      "coins": [
+        "ZEC"
+      ]
+    },
+    {
+      "title": "BTC \u00b7 bitcoin/bitcoin v30.6",
+      "url": "https://github.com/bitcoin/bitcoin/releases/tag/v30.6",
+      "time": 1798557553000,
+      "source": "GitHub",
+      "coins": [
+        "BTC"
+      ]
+    },
+    {
+      "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+      "url": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": 1798552005000,
+      "source": "Cointelegraph",
+      "coins": [
+        "BTC"
+      ]
+    },
+    {
+      "title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
+      "url": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve",
+      "time": 1798549132000,
+      "source": "CoinDesk",
+      "coins": [
+        "BTC"
+      ]
+    },
+    {
+      "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+      "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": 1798546314000,
+      "source": "Cointelegraph",
+      "coins": [
+        "BTC"
+      ]
+    },
     {
       "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
       "url": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
@@ -268,42 +334,6 @@
       "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
       "time": 1798434530000,
       "source": "CoinDesk",
-      "coins": [
-        "BTC"
-      ]
-    },
-    {
-      "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
-      "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
-      "time": 1798430665000,
-      "source": "CoinDesk",
-      "coins": [
-        "BTC"
-      ]
-    },
-    {
-      "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
-      "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "time": 1798428504000,
-      "source": "Cointelegraph",
-      "coins": [
-        "BTC"
-      ]
-    },
-    {
-      "title": "Coinbase\u2019s Christmas exploit, Bitcoin\u2019s Santa rally: Hodler\u2019s Digest",
-      "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "time": 1798422083000,
-      "source": "Cointelegraph",
-      "coins": [
-        "BTC"
-      ]
-    },
-    {
-      "title": "Bitcoin\u2019s government adoption came with a hefty price tag in 2026",
-      "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "time": 1798372800000,
-      "source": "Cointelegraph",
       "coins": [
         "BTC"
       ]
