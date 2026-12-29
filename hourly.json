@@ -1811,6 +1811,17 @@
       "through": 1798513200000,
       "touchOnly": false
     },
+    "BTC-1798513200000": {
+      "checkedAt": 1798516387461,
+      "entryAtOpen": true,
+      "entryPrice": 48871.2,
+      "entryTime": 1798513200000,
+      "final": false,
+      "minutes": 53,
+      "status": "open",
+      "through": 1798516380000,
+      "touchOnly": false
+    },
     "ETH-1798498800000": {
       "checkedAt": 1798502637351,
       "final": true,
@@ -1863,6 +1874,15 @@
       "through": 1798513200000,
       "touchOnly": false
     },
+    "ETH-1798513200000": {
+      "checkedAt": 1798516387461,
+      "final": false,
+      "minutes": 53,
+      "reason": "expired",
+      "status": "noEntry",
+      "through": 1798516380000,
+      "touchOnly": false
+    },
     "SOL-1798498800000": {
       "checkedAt": 1798502637351,
       "final": true,
@@ -1905,6 +1925,15 @@
       "reason": "stop",
       "status": "closed",
       "through": 1798513200000,
+      "touchOnly": false
+    },
+    "SOL-1798513200000": {
+      "checkedAt": 1798516387461,
+      "final": false,
+      "minutes": 53,
+      "reason": "expired",
+      "status": "noEntry",
+      "through": 1798516380000,
       "touchOnly": false
     },
     "ZEC-1798498800000": {
@@ -1957,6 +1986,23 @@
       "reason": "stop",
       "status": "closed",
       "through": 1798513200000,
+      "touchOnly": false
+    },
+    "ZEC-1798513200000": {
+      "afterFee": -0.0039059102,
+      "checkedAt": 1798516387461,
+      "entryAtOpen": true,
+      "entryPrice": 819.43,
+      "entryTime": 1798513200000,
+      "exitPrice": 821.81,
+      "exitTime": 1798513440000,
+      "fees": 0.0010014522,
+      "final": false,
+      "gross": -0.002904458,
+      "minutes": 53,
+      "reason": "stop",
+      "status": "closed",
+      "through": 1798516380000,
       "touchOnly": false
     }
   },
@@ -3112,7 +3158,7 @@
     "ZEC",
     "SOL"
   ],
-  "updatedAt": 1798513265311,
+  "updatedAt": 1798516387461,
   "venue": "BingX",
   "version": 1
 }

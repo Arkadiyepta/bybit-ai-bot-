@@ -1,124 +1,133 @@
 {
   "version": 1,
-  "closeTime": 1798497000000,
+  "closeTime": 1798515900000,
   "symbols": {
     "BTC": {
       "coinglass": {
-        "time": 1798497420000,
-        "openInterestUsd": 34880000000.0,
-        "change24h": -0.042199999999999994,
-        "volume24hUsd": 56890000000.0,
-        "weightedFunding": 4.7000000000000004e-05,
-        "liquidatedLongUsd": 100470000.0,
-        "liquidatedShortUsd": 28870000.0,
-        "liquidated24hUsd": 129340000.0
+        "time": 1798516080000,
+        "openInterestUsd": 35020000000.0,
+        "change24h": -0.0052,
+        "volume24hUsd": 53780000000.0,
+        "weightedFunding": 5e-05,
+        "liquidatedLongUsd": 64920000.0,
+        "liquidatedShortUsd": 40360000.0,
+        "liquidated24hUsd": 105280000.0
       },
       "bingx": {
-        "close": 48573.9,
-        "high": 48674.7,
-        "low": 48546.0,
-        "priorHigh": 48893.5,
-        "priorLow": 48373.4,
-        "pivotHigh": 48893.5,
-        "pivotLow": 48517.5
+        "close": 49170.5,
+        "high": 49204.2,
+        "low": 48967.9,
+        "priorHigh": 49265.0,
+        "priorLow": 48681.0,
+        "pivotHigh": 49091.4,
+        "pivotLow": 48681.0
       },
       "oiBingx": {
-        "usdt": 552220485.1,
-        "time": 1798497785937
+        "usdt": 503958931.5,
+        "time": 1798516385572
       },
       "fundingBingx": {
-        "rate": 4.5e-05,
-        "time": 1798473600000
+        "rate": 5.9e-05,
+        "time": 1798502400000
       }
     },
     "ETH": {
       "coinglass": {
-        "time": 1798497600000,
-        "openInterestUsd": 19230000000.0,
-        "change24h": -0.0378,
-        "volume24hUsd": 26260000000.0,
-        "weightedFunding": 3.4e-05,
-        "liquidatedLongUsd": 39140000.0,
-        "liquidatedShortUsd": 17160000.0,
-        "liquidated24hUsd": 56300000.0
+        "time": 1798515900000,
+        "openInterestUsd": 19620000000.0,
+        "change24h": -0.0051,
+        "volume24hUsd": 25560000000.0,
+        "weightedFunding": 1.8e-05,
+        "liquidatedLongUsd": 33420000.0,
+        "liquidatedShortUsd": 27410000.0,
+        "liquidated24hUsd": 60830000.0
       },
       "bingx": {
-        "close": 1554.87,
-        "high": 1558.63,
-        "low": 1553.96,
-        "priorHigh": 1566.7,
-        "priorLow": 1538.71,
-        "pivotHigh": 1566.7,
-        "pivotLow": 1549.23
+        "close": 1584.0,
+        "high": 1586.48,
+        "low": 1578.35,
+        "priorHigh": 1584.79,
+        "priorLow": 1564.17,
+        "pivotHigh": 1578.58,
+        "pivotLow": 1564.17
       },
       "oiBingx": {
-        "usdt": 179203063.06,
-        "time": 1798497786240
+        "usdt": 167447748.55,
+        "time": 1798516385842
       },
       "fundingBingx": {
-        "rate": 2.5e-05,
-        "time": 1798473600000
+        "rate": 5e-05,
+        "time": 1798502400000
       }
     },
     "ZEC": {
       "coinglass": {
-        "time": 1798497600000,
-        "openInterestUsd": 1690000000.0,
-        "change24h": -0.0434,
-        "volume24hUsd": 4820000000.0,
-        "weightedFunding": 7.3e-05,
-        "liquidatedLongUsd": 6920000.0,
-        "liquidatedShortUsd": 3680000.0,
-        "liquidated24hUsd": 10600000.0
+        "time": 1798516140000,
+        "openInterestUsd": 1810000000.0,
+        "change24h": 0.0617,
+        "volume24hUsd": 4570000000.0,
+        "weightedFunding": 8.2e-05,
+        "liquidatedLongUsd": 5890000.0,
+        "liquidatedShortUsd": 4450000.0,
+        "liquidated24hUsd": 10340000.0
       },
       "bingx": {
-        "close": 802.2,
-        "high": 804.73,
-        "low": 800.79,
-        "priorHigh": 819.43,
-        "priorLow": 788.25,
-        "pivotHigh": 815.31
+        "close": 827.91,
+        "high": 829.0,
+        "low": 824.17,
+        "priorHigh": 828.84,
+        "priorLow": 811.34,
+        "pivotLow": 811.43
       },
       "oiBingx": {
-        "usdt": 51591530.81,
-        "time": 1798497786912
+        "usdt": 49756216.15,
+        "time": 1798516386109
       },
       "fundingBingx": {
         "rate": 0.0001,
-        "time": 1798473600000
+        "time": 1798502400000
       }
     },
     "SOL": {
       "coinglass": {
-        "time": 1798497540000,
-        "openInterestUsd": 3540000000.0,
-        "change24h": -0.0161,
-        "volume24hUsd": 4620000000.0,
-        "weightedFunding": 6.2e-05,
-        "liquidatedLongUsd": 6190000.0,
-        "liquidatedShortUsd": 1220000.0,
-        "liquidated24hUsd": 7410000.0
+        "time": 1798516140000,
+        "openInterestUsd": 3560000000.0,
+        "change24h": 0.0052,
+        "volume24hUsd": 4390000000.0,
+        "weightedFunding": 6.6e-05,
+        "liquidatedLongUsd": 4510000.0,
+        "liquidatedShortUsd": 1960000.0,
+        "liquidated24hUsd": 6470000.0
       },
       "bingx": {
-        "close": 59.293,
-        "high": 59.343,
-        "low": 59.229,
-        "priorHigh": 59.678,
-        "priorLow": 58.918,
-        "pivotHigh": 59.678,
-        "pivotLow": 59.041
+        "close": 60.388,
+        "high": 60.444,
+        "low": 60.105,
+        "priorHigh": 60.278,
+        "priorLow": 59.599,
+        "pivotHigh": 60.278,
+        "pivotLow": 59.702
       },
       "oiBingx": {
-        "usdt": 79264352.157,
-        "time": 1798497787312
+        "usdt": 70298553.532,
+        "time": 1798516386338
       },
       "fundingBingx": {
-        "rate": 5.1e-05,
-        "time": 1798473600000
+        "rate": 9.7e-05,
+        "time": 1798502400000
       }
     }
   },
   "news": [
+    {
+      "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+      "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": 1798503645000,
+      "source": "Cointelegraph",
+      "coins": [
+        "ETH"
+      ]
+    },
     {
       "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
       "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",

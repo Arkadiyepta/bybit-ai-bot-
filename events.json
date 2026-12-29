@@ -141,6 +141,18 @@
       "cryptoSnapshot": true,
       "failed": [],
       "sources": 22
+    },
+    {
+      "at": 1798516389709,
+      "cryptoSnapshot": true,
+      "failed": [
+        "Календарь · BLS",
+        "BLS · CPI",
+        "BLS · PPI",
+        "BLS · занятость",
+        "BLS · вакансии"
+      ],
+      "sources": 22
     }
   ],
   "end": 1798524000000,
@@ -631,8 +643,26 @@
       "title": "Eastern Libya’s new military commander Saddam Haftar takes oath",
       "topic": "Политика и конфликты",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath"
+    },
+    {
+      "firstSeen": 1798516388643,
+      "kind": "media",
+      "published": 1798515883000,
+      "source": "CNBC · мир",
+      "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+      "topic": "Политика и конфликты",
+      "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html"
+    },
+    {
+      "firstSeen": 1798516388643,
+      "kind": "media",
+      "published": 1798515594000,
+      "source": "CNBC · мир",
+      "title": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
+      "topic": "Рынки",
+      "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
     }
   ],
-  "updatedAt": 1798513246793,
+  "updatedAt": 1798516389709,
   "version": 1
 }
