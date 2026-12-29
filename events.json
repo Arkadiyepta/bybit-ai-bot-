@@ -153,6 +153,12 @@
         "BLS · вакансии"
       ],
       "sources": 22
+    },
+    {
+      "at": 1798516973628,
+      "cryptoSnapshot": true,
+      "failed": [],
+      "sources": 22
     }
   ],
   "end": 1798524000000,
@@ -661,8 +667,26 @@
       "title": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
       "topic": "Рынки",
       "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+    },
+    {
+      "firstSeen": 1798516972160,
+      "kind": "media",
+      "published": 1798516773000,
+      "source": "CNBC · мир",
+      "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+      "topic": "Энергия и поставки",
+      "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+    },
+    {
+      "firstSeen": 1798516973616,
+      "kind": "media",
+      "published": 1798500446000,
+      "source": "Financial Times",
+      "title": "US strikes Cuba as it happened: President leads anti-US rallies in Havana",
+      "topic": "Политика и конфликты",
+      "url": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5"
     }
   ],
-  "updatedAt": 1798516389709,
+  "updatedAt": 1798516973628,
   "version": 1
 }
