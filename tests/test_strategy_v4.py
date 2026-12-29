@@ -2,6 +2,7 @@ import copy
 import math
 import sys
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
 import strategy_v2 as v2
@@ -122,6 +123,19 @@ class V4(unittest.TestCase):
         out=check.scan({},T-v.Q+6000,clock=lambda _:self.fail('clock'),fetch=lambda *a:self.fail('fetch'))
         self.assertEqual(len(out),4)
         self.assertTrue(all(p['direction']=='WAIT' for p in out))
+    def test_missing_holdout_is_not_wait_or_win(self):
+        def verified(data,coin,t):
+            if coin=='ETH' and t==T+v.H:raise ValueError('OHLC mismatch')
+            return []
+        with patch.object(check,'MIN_TRAIN',v.H), patch.object(check,'MIN_TEST',v.H), \
+             patch.object(check,'verified',side_effect=verified), patch.object(check,'features',return_value=[]):
+            r=check.backtest({},T,T+v.H,T+2*v.H)
+        self.assertEqual(r['holdout']['missing'],1)
+        self.assertEqual(r['holdout']['wait'],3)
+        self.assertEqual(r['holdout']['verifiedSlots'],3)
+        self.assertFalse(r['passed'])
+        self.assertIsNone(r['holdout']['winRate'])
+
     def test_multi_timeframe_mismatch(self):
         data={'ETH':{v.M:{r['time']:r for r in confirmed('LONG')}}}
         rows=confirmed('LONG')
