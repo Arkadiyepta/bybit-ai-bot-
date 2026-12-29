@@ -1,0 +1,85 @@
+{
+  "decision": "WAIT",
+  "productionApproved": false,
+  "reasons": {
+    "dev": [
+      "win_rate",
+      "full_2R_rate"
+    ],
+    "rep": [
+      "small_sample",
+      "win_rate",
+      "full_2R_rate",
+      "netUsd",
+      "stressUsd"
+    ],
+    "walk": [
+      "win_rate",
+      "full_2R_rate",
+      "netUsd",
+      "stressUsd"
+    ]
+  },
+  "walkDecisions": [
+    {
+      "decision": "WAIT",
+      "reasons": [
+        "win_rate",
+        "full_2R_rate",
+        "netUsd",
+        "stressUsd"
+      ],
+      "start": "2026-10-06T00:00+03:00"
+    },
+    {
+      "decision": "WAIT",
+      "reasons": [
+        "win_rate",
+        "full_2R_rate",
+        "netUsd",
+        "stressUsd"
+      ],
+      "start": "2026-10-20T00:00+03:00"
+    },
+    {
+      "decision": "WAIT",
+      "reasons": [
+        "win_rate",
+        "full_2R_rate",
+        "netUsd",
+        "stressUsd"
+      ],
+      "start": "2026-11-03T00:00+03:00"
+    },
+    {
+      "decision": "WAIT",
+      "reasons": [
+        "win_rate",
+        "full_2R_rate",
+        "netUsd",
+        "stressUsd"
+      ],
+      "start": "2026-11-17T00:00+03:00"
+    },
+    {
+      "decision": "WAIT",
+      "reasons": [
+        "win_rate",
+        "full_2R_rate",
+        "netUsd",
+        "stressUsd"
+      ],
+      "start": "2026-12-01T00:00+03:00"
+    },
+    {
+      "decision": "WAIT",
+      "reasons": [
+        "win_rate",
+        "full_2R_rate",
+        "netUsd",
+        "stressUsd"
+      ],
+      "start": "2026-12-15T00:00+03:00"
+    }
+  ]
+}
