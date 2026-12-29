@@ -117,6 +117,18 @@
       "cryptoSnapshot": true,
       "failed": [],
       "sources": 22
+    },
+    {
+      "at": 1798509806406,
+      "cryptoSnapshot": false,
+      "failed": [],
+      "sources": 22
+    },
+    {
+      "at": 1798509830971,
+      "cryptoSnapshot": true,
+      "failed": [],
+      "sources": 22
     }
   ],
   "end": 1798524000000,
@@ -562,8 +574,17 @@
       "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
       "topic": "Крипто",
       "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind"
+    },
+    {
+      "firstSeen": 1798509803712,
+      "kind": "media",
+      "published": 1798508791000,
+      "source": "CNBC · мир",
+      "title": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
+      "topic": "Рынки",
+      "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
     }
   ],
-  "updatedAt": 1798506271089,
+  "updatedAt": 1798509830971,
   "version": 1
 }
