@@ -3748,6 +3748,23 @@
       "verifiedAt": 1798555072364,
       "verifiedMinutes": 60
     },
+    "BTC-1798552800000": {
+      "actual": "LONG",
+      "close": 48354.6,
+      "high": 48590.0,
+      "hit": null,
+      "low": 48145.0,
+      "open": 48240.6,
+      "position": {
+        "net": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "verified15m": 4,
+      "verified5m": 12,
+      "verifiedAt": 1798556595375,
+      "verifiedMinutes": 60
+    },
     "ETH-1798531200000": {
       "actual": "LONG",
       "close": 1559.76,
@@ -3848,6 +3865,23 @@
       "verified15m": 4,
       "verified5m": 12,
       "verifiedAt": 1798555075060,
+      "verifiedMinutes": 60
+    },
+    "ETH-1798552800000": {
+      "actual": "LONG",
+      "close": 1550.8,
+      "high": 1561.45,
+      "hit": null,
+      "low": 1543.89,
+      "open": 1546.39,
+      "position": {
+        "net": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "verified15m": 4,
+      "verified5m": 12,
+      "verifiedAt": 1798556597717,
       "verifiedMinutes": 60
     },
     "SOL-1798531200000": {
@@ -3952,6 +3986,23 @@
       "verifiedAt": 1798555077604,
       "verifiedMinutes": 60
     },
+    "SOL-1798552800000": {
+      "actual": "LONG",
+      "close": 59.741,
+      "high": 60.011,
+      "hit": null,
+      "low": 59.35,
+      "open": 59.458,
+      "position": {
+        "net": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "verified15m": 4,
+      "verified5m": 12,
+      "verifiedAt": 1798556599829,
+      "verifiedMinutes": 60
+    },
     "ZEC-1798531200000": {
       "actual": "LONG",
       "close": 819.22,
@@ -4053,11 +4104,28 @@
       "verified5m": 12,
       "verifiedAt": 1798555080101,
       "verifiedMinutes": 60
+    },
+    "ZEC-1798552800000": {
+      "actual": "LONG",
+      "close": 839.24,
+      "high": 853.72,
+      "hit": null,
+      "low": 819.54,
+      "open": 820.81,
+      "position": {
+        "net": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "verified15m": 4,
+      "verified5m": 12,
+      "verifiedAt": 1798556602839,
+      "verifiedMinutes": 60
     }
   },
   "start": 1798531200000,
   "summary": {
-    "alwaysLong": 9,
+    "alwaysLong": 13,
     "alwaysLongOnSignals": 0,
     "alwaysShort": 15,
     "alwaysShortOnSignals": 0,
@@ -4070,10 +4138,10 @@
     "missing": 0,
     "noEntry": 0,
     "pending": 0,
-    "verified": 24,
+    "verified": 28,
     "wait": 28,
     "wins": 0
   },
-  "updatedAt": 1798555083029,
+  "updatedAt": 1798556605008,
   "version": "trend-confirm-v2.0"
 }
