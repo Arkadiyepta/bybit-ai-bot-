@@ -422,6 +422,135 @@
       "start": 1798538400000,
       "takerBuyShare": null
     },
+    "BTC-1798542000000": {
+      "asOf": 1798538400000,
+      "atr": 352.692857,
+      "btcTrend": "SHORT",
+      "candidate": "SHORT",
+      "coin": "BTC",
+      "correlation": 1.0,
+      "direction": "WAIT",
+      "features": {
+        "atr": 352.692857,
+        "change6h": -0.0099965,
+        "close": 48636.1,
+        "ema20": 48773.162728,
+        "ema50": 48878.224056,
+        "pattern": "range",
+        "priorHigh": 49280.5,
+        "priorLow": 48268.0,
+        "relativeVolume": 0.528,
+        "rsi": 45.8
+      },
+      "issuedAt": 1798540953061,
+      "marketEvidence": {
+        "book": {
+          "ask": 48373.3,
+          "askUsdt": 74968018.89,
+          "bid": 48373.2,
+          "bidUsdt": 53796656.01,
+          "spreadBps": 0.020673,
+          "time": 1798540950427
+        },
+        "coinglass": {
+          "change24h": -0.0039000000000000003,
+          "liquidated24hUsd": 64840000.0,
+          "liquidatedLongUsd": 29950000.0,
+          "liquidatedShortUsd": 34890000.0,
+          "openInterestUsd": 35220000000.0,
+          "time": 1798540500000,
+          "volume24hUsd": 47610000000.0,
+          "weightedFunding": -1e-06
+        },
+        "crypto": [],
+        "fundingBingx": {
+          "rate": 3.42e-05,
+          "time": 1798531200000
+        },
+        "macro": {
+          "checkedAt": 1798540948330,
+          "events": [],
+          "failed": [],
+          "headlines": [
+            {
+              "firstSeen": 1798540941171,
+              "kind": "media",
+              "published": 1798540511000,
+              "source": "CNBC · мир",
+              "title": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
+              "topic": "Рынки",
+              "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+            },
+            {
+              "firstSeen": 1798540941171,
+              "kind": "media",
+              "published": 1798539833000,
+              "source": "CNBC · мир",
+              "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+              "topic": "Политика и конфликты",
+              "url": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html"
+            },
+            {
+              "firstSeen": 1798540947303,
+              "kind": "media",
+              "published": 1798539514000,
+              "source": "Al Jazeera",
+              "title": "Cubans describe shrapnel falling on homes during US attack",
+              "topic": "Политика и конфликты",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/cubans-describe-shrapnel-falling-on-homes-during-us-attack"
+            },
+            {
+              "firstSeen": 1798540941171,
+              "kind": "media",
+              "published": 1798538134000,
+              "source": "CNBC · мир",
+              "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+              "topic": "Политика и конфликты",
+              "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+            },
+            {
+              "firstSeen": 1798540941344,
+              "kind": "media",
+              "published": 1798538134000,
+              "source": "CNBC · политика",
+              "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+              "topic": "Политика и конфликты",
+              "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+            },
+            {
+              "firstSeen": 1798540943275,
+              "kind": "media",
+              "published": 1798537746000,
+              "source": "Financial Times",
+              "title": "UK cannot support US strikes on Cuba, says Miliband",
+              "topic": "Политика и конфликты",
+              "url": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd"
+            }
+          ],
+          "newsFailed": [],
+          "recentOfficial": []
+        },
+        "oiBinance": {
+          "change1h": 0.0020244568604319557,
+          "time": 1798540200000,
+          "usd": 5778283612.73
+        }
+      },
+      "previousRule": "SHORT",
+      "reasons": [
+        "cost"
+      ],
+      "reference": {
+        "entry": 48636.1,
+        "netRR": 1.2703,
+        "stop": 48847.8,
+        "target": 48212.7,
+        "targetNet": 0.0073130251
+      },
+      "relativeTurnover": 0.5450182867559961,
+      "start": 1798542000000,
+      "takerBuyShare": 0.45178084887119013
+    },
     "ETH-1798531200000": {
       "asOf": 1798527600000,
       "atr": 11.617857,
@@ -788,6 +917,136 @@
       "relativeTurnover": null,
       "start": 1798538400000,
       "takerBuyShare": null
+    },
+    "ETH-1798542000000": {
+      "asOf": 1798538400000,
+      "atr": 13.227143,
+      "btcTrend": "SHORT",
+      "candidate": "SHORT",
+      "coin": "ETH",
+      "correlation": 0.9163976120875117,
+      "direction": "WAIT",
+      "features": {
+        "atr": 13.227143,
+        "change6h": -0.0155904,
+        "close": 1557.71,
+        "ema20": 1562.690129,
+        "ema50": 1564.099464,
+        "pattern": "range",
+        "priorHigh": 1586.48,
+        "priorLow": 1538.71,
+        "relativeVolume": 0.425,
+        "rsi": 46.72
+      },
+      "issuedAt": 1798540953061,
+      "marketEvidence": {
+        "book": {
+          "ask": 1551.71,
+          "askUsdt": 33124758.26,
+          "bid": 1551.7,
+          "bidUsdt": 24679535.46,
+          "spreadBps": 0.064445,
+          "time": 1798540950474
+        },
+        "coinglass": {
+          "change24h": 0.0007000000000000001,
+          "liquidated24hUsd": 39910000.0,
+          "liquidatedLongUsd": 13990000.0,
+          "liquidatedShortUsd": 25920000.0,
+          "openInterestUsd": 19460000000.0,
+          "time": 1798540740000,
+          "volume24hUsd": 23330000000.0,
+          "weightedFunding": 5.4000000000000005e-05
+        },
+        "crypto": [],
+        "fundingBingx": {
+          "rate": 5e-05,
+          "time": 1798531200000
+        },
+        "macro": {
+          "checkedAt": 1798540948330,
+          "events": [],
+          "failed": [],
+          "headlines": [
+            {
+              "firstSeen": 1798540941171,
+              "kind": "media",
+              "published": 1798540511000,
+              "source": "CNBC · мир",
+              "title": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
+              "topic": "Рынки",
+              "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+            },
+            {
+              "firstSeen": 1798540941171,
+              "kind": "media",
+              "published": 1798539833000,
+              "source": "CNBC · мир",
+              "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+              "topic": "Политика и конфликты",
+              "url": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html"
+            },
+            {
+              "firstSeen": 1798540947303,
+              "kind": "media",
+              "published": 1798539514000,
+              "source": "Al Jazeera",
+              "title": "Cubans describe shrapnel falling on homes during US attack",
+              "topic": "Политика и конфликты",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/cubans-describe-shrapnel-falling-on-homes-during-us-attack"
+            },
+            {
+              "firstSeen": 1798540941171,
+              "kind": "media",
+              "published": 1798538134000,
+              "source": "CNBC · мир",
+              "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+              "topic": "Политика и конфликты",
+              "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+            },
+            {
+              "firstSeen": 1798540941344,
+              "kind": "media",
+              "published": 1798538134000,
+              "source": "CNBC · политика",
+              "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+              "topic": "Политика и конфликты",
+              "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+            },
+            {
+              "firstSeen": 1798540943275,
+              "kind": "media",
+              "published": 1798537746000,
+              "source": "Financial Times",
+              "title": "UK cannot support US strikes on Cuba, says Miliband",
+              "topic": "Политика и конфликты",
+              "url": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd"
+            }
+          ],
+          "newsFailed": [],
+          "recentOfficial": []
+        },
+        "oiBinance": {
+          "change1h": 0.0013348249243041455,
+          "time": 1798540200000,
+          "usd": 4397628799.81608
+        }
+      },
+      "previousRule": "SHORT",
+      "reasons": [
+        "volume",
+        "cost"
+      ],
+      "reference": {
+        "entry": 1557.71,
+        "netRR": 1.3539,
+        "stop": 1565.65,
+        "target": 1541.83,
+        "targetNet": 0.0088033499
+      },
+      "relativeTurnover": 0.5083526289731631,
+      "start": 1798542000000,
+      "takerBuyShare": 0.4935395482697857
     },
     "SOL-1798531200000": {
       "asOf": 1798527600000,
@@ -1157,6 +1416,130 @@
       "start": 1798538400000,
       "takerBuyShare": null
     },
+    "SOL-1798542000000": {
+      "asOf": 1798538400000,
+      "atr": 0.474786,
+      "btcTrend": "SHORT",
+      "candidate": "WAIT",
+      "coin": "SOL",
+      "correlation": 0.8884374294937291,
+      "direction": "WAIT",
+      "features": {
+        "atr": 0.474786,
+        "change6h": -0.0072859,
+        "close": 59.814,
+        "ema20": 59.702417,
+        "ema50": 59.700363,
+        "pattern": "range",
+        "priorHigh": 60.444,
+        "priorLow": 58.918,
+        "relativeVolume": 1.573,
+        "rsi": 53.09
+      },
+      "issuedAt": 1798540953061,
+      "marketEvidence": {
+        "book": {
+          "ask": 59.548,
+          "askUsdt": 4420191.39,
+          "bid": 59.547,
+          "bidUsdt": 4051773.8,
+          "spreadBps": 0.167933,
+          "time": 1798540950432
+        },
+        "coinglass": {
+          "change24h": 0.026099999999999998,
+          "liquidated24hUsd": 2700000.0,
+          "liquidatedLongUsd": 906560.0,
+          "liquidatedShortUsd": 1790000.0,
+          "openInterestUsd": 3590000000.0,
+          "time": 1798540800000,
+          "volume24hUsd": 3980000000.0,
+          "weightedFunding": 8.999999999999999e-05
+        },
+        "crypto": [],
+        "fundingBingx": {
+          "rate": 0.0001,
+          "time": 1798531200000
+        },
+        "macro": {
+          "checkedAt": 1798540948330,
+          "events": [],
+          "failed": [],
+          "headlines": [
+            {
+              "firstSeen": 1798540941171,
+              "kind": "media",
+              "published": 1798540511000,
+              "source": "CNBC · мир",
+              "title": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
+              "topic": "Рынки",
+              "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+            },
+            {
+              "firstSeen": 1798540941171,
+              "kind": "media",
+              "published": 1798539833000,
+              "source": "CNBC · мир",
+              "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+              "topic": "Политика и конфликты",
+              "url": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html"
+            },
+            {
+              "firstSeen": 1798540947303,
+              "kind": "media",
+              "published": 1798539514000,
+              "source": "Al Jazeera",
+              "title": "Cubans describe shrapnel falling on homes during US attack",
+              "topic": "Политика и конфликты",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/cubans-describe-shrapnel-falling-on-homes-during-us-attack"
+            },
+            {
+              "firstSeen": 1798540941171,
+              "kind": "media",
+              "published": 1798538134000,
+              "source": "CNBC · мир",
+              "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+              "topic": "Политика и конфликты",
+              "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+            },
+            {
+              "firstSeen": 1798540941344,
+              "kind": "media",
+              "published": 1798538134000,
+              "source": "CNBC · политика",
+              "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+              "topic": "Политика и конфликты",
+              "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+            },
+            {
+              "firstSeen": 1798540943275,
+              "kind": "media",
+              "published": 1798537746000,
+              "source": "Financial Times",
+              "title": "UK cannot support US strikes on Cuba, says Miliband",
+              "topic": "Политика и конфликты",
+              "url": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd"
+            }
+          ],
+          "newsFailed": [],
+          "recentOfficial": []
+        },
+        "oiBinance": {
+          "change1h": -0.0009164649279382875,
+          "time": 1798540200000,
+          "usd": 586297196.784
+        }
+      },
+      "previousRule": "LONG",
+      "reasons": [
+        "trend",
+        "flow"
+      ],
+      "reference": null,
+      "relativeTurnover": 0.49872584573770995,
+      "start": 1798542000000,
+      "takerBuyShare": 0.4844581802215916
+    },
     "ZEC-1798531200000": {
       "asOf": 1798527600000,
       "atr": 10.46,
@@ -1518,6 +1901,131 @@
       "relativeTurnover": null,
       "start": 1798538400000,
       "takerBuyShare": null
+    },
+    "ZEC-1798542000000": {
+      "asOf": 1798538400000,
+      "atr": 10.855,
+      "btcTrend": "SHORT",
+      "candidate": "WAIT",
+      "coin": "ZEC",
+      "correlation": 0.7440938698973906,
+      "direction": "WAIT",
+      "features": {
+        "atr": 10.855,
+        "change6h": -0.0120181,
+        "close": 817.97,
+        "ema20": 811.423967,
+        "ema50": 804.256075,
+        "pattern": "range",
+        "priorHigh": 832.42,
+        "priorLow": 788.25,
+        "relativeVolume": 0.465,
+        "rsi": 57.2
+      },
+      "issuedAt": 1798540953061,
+      "marketEvidence": {
+        "book": {
+          "ask": 815.07,
+          "askUsdt": 1445016.48,
+          "bid": 815.06,
+          "bidUsdt": 1250410.14,
+          "spreadBps": 0.12269,
+          "time": 1798540950478
+        },
+        "coinglass": {
+          "change24h": 0.1159,
+          "liquidated24hUsd": 5400000.0,
+          "liquidatedLongUsd": 1410000.0,
+          "liquidatedShortUsd": 3990000.0,
+          "openInterestUsd": 1840000000.0,
+          "time": 1798540740000,
+          "volume24hUsd": 4070000000.0000005,
+          "weightedFunding": 7.2e-05
+        },
+        "crypto": [],
+        "fundingBingx": {
+          "rate": 8e-05,
+          "time": 1798531200000
+        },
+        "macro": {
+          "checkedAt": 1798540948330,
+          "events": [],
+          "failed": [],
+          "headlines": [
+            {
+              "firstSeen": 1798540941171,
+              "kind": "media",
+              "published": 1798540511000,
+              "source": "CNBC · мир",
+              "title": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
+              "topic": "Рынки",
+              "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+            },
+            {
+              "firstSeen": 1798540941171,
+              "kind": "media",
+              "published": 1798539833000,
+              "source": "CNBC · мир",
+              "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+              "topic": "Политика и конфликты",
+              "url": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html"
+            },
+            {
+              "firstSeen": 1798540947303,
+              "kind": "media",
+              "published": 1798539514000,
+              "source": "Al Jazeera",
+              "title": "Cubans describe shrapnel falling on homes during US attack",
+              "topic": "Политика и конфликты",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/cubans-describe-shrapnel-falling-on-homes-during-us-attack"
+            },
+            {
+              "firstSeen": 1798540941171,
+              "kind": "media",
+              "published": 1798538134000,
+              "source": "CNBC · мир",
+              "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+              "topic": "Политика и конфликты",
+              "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+            },
+            {
+              "firstSeen": 1798540941344,
+              "kind": "media",
+              "published": 1798538134000,
+              "source": "CNBC · политика",
+              "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+              "topic": "Политика и конфликты",
+              "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+            },
+            {
+              "firstSeen": 1798540943275,
+              "kind": "media",
+              "published": 1798537746000,
+              "source": "Financial Times",
+              "title": "UK cannot support US strikes on Cuba, says Miliband",
+              "topic": "Политика и конфликты",
+              "url": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd"
+            }
+          ],
+          "newsFailed": [],
+          "recentOfficial": []
+        },
+        "oiBinance": {
+          "change1h": -0.00013568328654245398,
+          "time": 1798540200000,
+          "usd": 426413706.2700518
+        }
+      },
+      "previousRule": "LONG",
+      "reasons": [
+        "trend",
+        "volume",
+        "flow"
+      ],
+      "reference": null,
+      "relativeTurnover": 0.42393087027050336,
+      "start": 1798542000000,
+      "takerBuyShare": 0.4762843481021681
     }
   },
   "end": 1798556400000,
@@ -1539,6 +2047,23 @@
       "verifiedAt": 1798536683810,
       "verifiedMinutes": 60
     },
+    "BTC-1798534800000": {
+      "actual": "SHORT",
+      "close": 48636.1,
+      "high": 48806.5,
+      "hit": null,
+      "low": 48607.9,
+      "open": 48665.0,
+      "position": {
+        "net": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "verified15m": 4,
+      "verified5m": 12,
+      "verifiedAt": 1798540955458,
+      "verifiedMinutes": 60
+    },
     "ETH-1798531200000": {
       "actual": "LONG",
       "close": 1559.76,
@@ -1554,6 +2079,23 @@
       "verified15m": 4,
       "verified5m": 12,
       "verifiedAt": 1798536684021,
+      "verifiedMinutes": 60
+    },
+    "ETH-1798534800000": {
+      "actual": "SHORT",
+      "close": 1557.71,
+      "high": 1563.27,
+      "hit": null,
+      "low": 1556.59,
+      "open": 1559.76,
+      "position": {
+        "net": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "verified15m": 4,
+      "verified5m": 12,
+      "verifiedAt": 1798540958121,
       "verifiedMinutes": 60
     },
     "SOL-1798531200000": {
@@ -1573,6 +2115,23 @@
       "verifiedAt": 1798536684240,
       "verifiedMinutes": 60
     },
+    "SOL-1798534800000": {
+      "actual": "SHORT",
+      "close": 59.814,
+      "high": 59.991,
+      "hit": null,
+      "low": 59.728,
+      "open": 59.888,
+      "position": {
+        "net": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "verified15m": 4,
+      "verified5m": 12,
+      "verifiedAt": 1798540963060,
+      "verifiedMinutes": 60
+    },
     "ZEC-1798531200000": {
       "actual": "LONG",
       "close": 819.22,
@@ -1589,27 +2148,44 @@
       "verified5m": 12,
       "verifiedAt": 1798536684462,
       "verifiedMinutes": 60
+    },
+    "ZEC-1798534800000": {
+      "actual": "SHORT",
+      "close": 817.97,
+      "high": 819.85,
+      "hit": null,
+      "low": 815.44,
+      "open": 819.22,
+      "position": {
+        "net": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "verified15m": 4,
+      "verified5m": 12,
+      "verifiedAt": 1798540965771,
+      "verifiedMinutes": 60
     }
   },
   "start": 1798531200000,
   "summary": {
     "alwaysLong": 4,
     "alwaysLongOnSignals": 0,
-    "alwaysShort": 0,
+    "alwaysShort": 4,
     "alwaysShortOnSignals": 0,
     "ambiguous": 0,
     "closed": 0,
     "directional": 0,
     "hits": 0,
-    "issued": 12,
+    "issued": 16,
     "meanPerPlanPct": 0.0,
     "missing": 0,
     "noEntry": 0,
     "pending": 0,
-    "verified": 4,
-    "wait": 12,
+    "verified": 8,
+    "wait": 16,
     "wins": 0
   },
-  "updatedAt": 1798536684671,
+  "updatedAt": 1798540968494,
   "version": "trend-confirm-v2.0"
 }
