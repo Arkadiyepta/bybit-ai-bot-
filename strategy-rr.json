@@ -522,6 +522,23 @@
       "verifiedAt": 1798551442605,
       "verifiedMinutes": 60
     },
+    "BTC-1798549200000": {
+      "actual": "SHORT",
+      "filtered": {
+        "netUsd": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "research": {
+        "netUsd": 0,
+        "reason": "noConfirmation",
+        "status": "noEntry"
+      },
+      "verified15m": 4,
+      "verified5m": 12,
+      "verifiedAt": 1798555140036,
+      "verifiedMinutes": 60
+    },
     "ETH-1798538400000": {
       "actual": "SHORT",
       "filtered": {
@@ -592,6 +609,23 @@
       "verifiedAt": 1798551451879,
       "verifiedMinutes": 60
     },
+    "ETH-1798549200000": {
+      "actual": "SHORT",
+      "filtered": {
+        "netUsd": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "research": {
+        "netUsd": 0,
+        "reason": "noConfirmation",
+        "status": "noEntry"
+      },
+      "verified15m": 4,
+      "verified5m": 12,
+      "verifiedAt": 1798555158402,
+      "verifiedMinutes": 60
+    },
     "SOL-1798538400000": {
       "actual": "SHORT",
       "filtered": {
@@ -641,6 +675,23 @@
       "verified15m": 4,
       "verified5m": 12,
       "verifiedAt": 1798551461492,
+      "verifiedMinutes": 60
+    },
+    "SOL-1798549200000": {
+      "actual": "SHORT",
+      "filtered": {
+        "netUsd": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "research": {
+        "netUsd": 0,
+        "reason": "noConfirmation",
+        "status": "noEntry"
+      },
+      "verified15m": 4,
+      "verified5m": 12,
+      "verifiedAt": 1798555174530,
       "verifiedMinutes": 60
     },
     "ZEC-1798538400000": {
@@ -693,6 +744,23 @@
       "verified5m": 12,
       "verifiedAt": 1798551470270,
       "verifiedMinutes": 60
+    },
+    "ZEC-1798549200000": {
+      "actual": "SHORT",
+      "filtered": {
+        "netUsd": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "research": {
+        "netUsd": 0,
+        "reason": "noConfirmation",
+        "status": "noEntry"
+      },
+      "verified15m": 4,
+      "verified5m": 12,
+      "verifiedAt": 1798555192325,
+      "verifiedMinutes": 60
     }
   },
   "riskCap": 1.0,
@@ -711,11 +779,11 @@
       "noEntry": 0,
       "pending": 0,
       "published": 20,
-      "skips": 12,
+      "skips": 16,
       "targets": 0,
       "totalFees": 0.0,
       "trades": 0,
-      "verified": 12,
+      "verified": 16,
       "wins": 0
     },
     "research": {
@@ -727,17 +795,17 @@
       "losses": 2,
       "meanR": -0.18394161456673297,
       "missing": 0,
-      "noEntry": 10,
+      "noEntry": 14,
       "pending": 0,
       "published": 20,
       "skips": 0,
       "targets": 0,
       "totalFees": 0.27570009975611864,
       "trades": 2,
-      "verified": 12,
+      "verified": 16,
       "wins": 0
     }
   },
-  "updatedAt": 1798551471761,
+  "updatedAt": 1798555195131,
   "version": "rr2-100-10x-v1"
 }
