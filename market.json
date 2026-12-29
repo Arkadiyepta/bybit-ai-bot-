@@ -1,30 +1,29 @@
 {
   "version": 1,
-  "closeTime": 1798515900000,
+  "closeTime": 1798530300000,
   "symbols": {
     "BTC": {
       "coinglass": {
-        "time": 1798516080000,
-        "openInterestUsd": 35020000000.0,
-        "change24h": -0.0052,
-        "volume24hUsd": 53780000000.0,
-        "weightedFunding": 5e-05,
-        "liquidatedLongUsd": 64920000.0,
-        "liquidatedShortUsd": 40360000.0,
-        "liquidated24hUsd": 105280000.0
+        "time": 1798530540000,
+        "openInterestUsd": 35000000000.0,
+        "change24h": 0.0066,
+        "volume24hUsd": 48030000000.0,
+        "weightedFunding": 2.6e-05,
+        "liquidatedLongUsd": 17180000.0,
+        "liquidatedShortUsd": 38510000.0,
+        "liquidated24hUsd": 55680000.0
       },
       "bingx": {
-        "close": 49170.5,
-        "high": 49204.2,
-        "low": 48967.9,
-        "priorHigh": 49265.0,
-        "priorLow": 48681.0,
-        "pivotHigh": 49091.4,
-        "pivotLow": 48681.0
+        "close": 48600.3,
+        "high": 48853.6,
+        "low": 48560.6,
+        "priorHigh": 49280.5,
+        "priorLow": 48827.5,
+        "pivotHigh": 49267.1
       },
       "oiBingx": {
-        "usdt": 503958931.5,
-        "time": 1798516385572
+        "usdt": 479096962.1,
+        "time": 1798530944331
       },
       "fundingBingx": {
         "rate": 5.9e-05,
@@ -33,27 +32,26 @@
     },
     "ETH": {
       "coinglass": {
-        "time": 1798515900000,
-        "openInterestUsd": 19620000000.0,
-        "change24h": -0.0051,
-        "volume24hUsd": 25560000000.0,
-        "weightedFunding": 1.8e-05,
-        "liquidatedLongUsd": 33420000.0,
-        "liquidatedShortUsd": 27410000.0,
-        "liquidated24hUsd": 60830000.0
+        "time": 1798530600000,
+        "openInterestUsd": 19500000000.0,
+        "change24h": 0.0179,
+        "volume24hUsd": 22630000000.0,
+        "weightedFunding": 3.8e-05,
+        "liquidatedLongUsd": 13180000.0,
+        "liquidatedShortUsd": 25880000.0,
+        "liquidated24hUsd": 39070000.0
       },
       "bingx": {
-        "close": 1584.0,
-        "high": 1586.48,
-        "low": 1578.35,
-        "priorHigh": 1584.79,
-        "priorLow": 1564.17,
-        "pivotHigh": 1578.58,
-        "pivotLow": 1564.17
+        "close": 1558.6,
+        "high": 1568.48,
+        "low": 1557.77,
+        "priorHigh": 1586.48,
+        "priorLow": 1567.68,
+        "pivotHigh": 1585.77
       },
       "oiBingx": {
-        "usdt": 167447748.55,
-        "time": 1798516385842
+        "usdt": 161753757.87,
+        "time": 1798530944570
       },
       "fundingBingx": {
         "rate": 5e-05,
@@ -62,26 +60,26 @@
     },
     "ZEC": {
       "coinglass": {
-        "time": 1798516140000,
+        "time": 1798530840000,
         "openInterestUsd": 1810000000.0,
-        "change24h": 0.0617,
-        "volume24hUsd": 4570000000.0,
-        "weightedFunding": 8.2e-05,
-        "liquidatedLongUsd": 5890000.0,
-        "liquidatedShortUsd": 4450000.0,
-        "liquidated24hUsd": 10340000.0
+        "change24h": 0.1118,
+        "volume24hUsd": 4269999999.9999995,
+        "weightedFunding": 8e-05,
+        "liquidatedLongUsd": 1210000.0,
+        "liquidatedShortUsd": 4210000.0,
+        "liquidated24hUsd": 5420000.0
       },
       "bingx": {
-        "close": 827.91,
-        "high": 829.0,
-        "low": 824.17,
-        "priorHigh": 828.84,
-        "priorLow": 811.34,
-        "pivotLow": 811.43
+        "close": 815.89,
+        "high": 820.0,
+        "low": 815.58,
+        "priorHigh": 832.42,
+        "priorLow": 813.0,
+        "pivotHigh": 832.42
       },
       "oiBingx": {
-        "usdt": 49756216.15,
-        "time": 1798516386109
+        "usdt": 42860367.76,
+        "time": 1798530944779
       },
       "fundingBingx": {
         "rate": 0.0001,
@@ -90,27 +88,26 @@
     },
     "SOL": {
       "coinglass": {
-        "time": 1798516140000,
-        "openInterestUsd": 3560000000.0,
-        "change24h": 0.0052,
-        "volume24hUsd": 4390000000.0,
-        "weightedFunding": 6.6e-05,
-        "liquidatedLongUsd": 4510000.0,
-        "liquidatedShortUsd": 1960000.0,
-        "liquidated24hUsd": 6470000.0
+        "time": 1798530720000,
+        "openInterestUsd": 3570000000.0,
+        "change24h": 0.039599999999999996,
+        "volume24hUsd": 4010000000.0,
+        "weightedFunding": 8e-05,
+        "liquidatedLongUsd": 754640.0,
+        "liquidatedShortUsd": 1850000.0,
+        "liquidated24hUsd": 2610000.0
       },
       "bingx": {
-        "close": 60.388,
-        "high": 60.444,
-        "low": 60.105,
-        "priorHigh": 60.278,
-        "priorLow": 59.599,
-        "pivotHigh": 60.278,
-        "pivotLow": 59.702
+        "close": 59.732,
+        "high": 60.04,
+        "low": 59.697,
+        "priorHigh": 60.444,
+        "priorLow": 59.857,
+        "pivotHigh": 60.375
       },
       "oiBingx": {
-        "usdt": 70298553.532,
-        "time": 1798516386338
+        "usdt": 71215265.034,
+        "time": 1798530944914
       },
       "fundingBingx": {
         "rate": 9.7e-05,
@@ -119,6 +116,35 @@
     }
   },
   "news": [
+    {
+      "title": "BTC \u00b7 bitcoin/bitcoin v32.2",
+      "url": "https://github.com/bitcoin/bitcoin/releases/tag/v32.2",
+      "time": 1798527158000,
+      "source": "GitHub",
+      "coins": [
+        "BTC"
+      ]
+    },
+    {
+      "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
+      "url": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
+      "time": 1798521002000,
+      "source": "CoinDesk",
+      "coins": [
+        "BTC",
+        "SOL",
+        "ZEC"
+      ]
+    },
+    {
+      "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
+      "url": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft",
+      "time": 1798519920000,
+      "source": "CoinDesk",
+      "coins": [
+        "BTC"
+      ]
+    },
     {
       "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
       "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
