@@ -1,5 +1,97 @@
 {
-  "calls": {},
+  "calls": {
+    "BTC-1798538400000": {
+      "atr": 351.771429,
+      "coin": "BTC",
+      "filtered": "WAIT",
+      "forecast": "LONG",
+      "issuedAt": 1798536832208,
+      "reasons": [
+        "weak_score",
+        "weak_skill",
+        "oi_missing"
+      ],
+      "reference": {
+        "entryLimit": 48929.6,
+        "stop": 48577.8,
+        "target": 49838.9,
+        "trigger": 48806.5,
+        "worstNetRR": 2.000123101328611
+      },
+      "research": "LONG",
+      "sourceIssuedAt": 1798536782169,
+      "sourceSha256": "4d681cea8d356edecbe5db994aff0f36e270629bec013dd1a247e08446f65bfe",
+      "start": 1798538400000
+    },
+    "ETH-1798538400000": {
+      "atr": 13.5,
+      "coin": "ETH",
+      "filtered": "WAIT",
+      "forecast": "LONG",
+      "issuedAt": 1798536832208,
+      "reasons": [
+        "weak_skill",
+        "oi_missing"
+      ],
+      "reference": {
+        "entryLimit": 1567.99,
+        "stop": 1554.49,
+        "target": 1601.59,
+        "trigger": 1563.27,
+        "worstNetRR": 2.00062621213496
+      },
+      "research": "LONG",
+      "sourceIssuedAt": 1798536782169,
+      "sourceSha256": "223a87ed03da069e89a0b7d89beec0dce8503e124528b31afeee91118af1c2a5",
+      "start": 1798538400000
+    },
+    "SOL-1798538400000": {
+      "atr": 0.478,
+      "coin": "SOL",
+      "filtered": "WAIT",
+      "forecast": "LONG",
+      "issuedAt": 1798536832208,
+      "reasons": [
+        "weak_score",
+        "weak_skill",
+        "oi_missing"
+      ],
+      "reference": {
+        "entryLimit": 60.158,
+        "stop": 59.68,
+        "target": 61.367,
+        "trigger": 59.991,
+        "worstNetRR": 2.0002835522557927
+      },
+      "research": "LONG",
+      "sourceIssuedAt": 1798536782169,
+      "sourceSha256": "8866f65c6588dd759b4febbfbc7e718291e74c4e9dcffde8f329e1c57821e7b3",
+      "start": 1798538400000
+    },
+    "ZEC-1798538400000": {
+      "atr": 10.972143,
+      "coin": "ZEC",
+      "filtered": "WAIT",
+      "forecast": "LONG",
+      "issuedAt": 1798536832208,
+      "reasons": [
+        "weak_score",
+        "weak_skill",
+        "oi_missing"
+      ],
+      "reference": {
+        "entryLimit": 823.69,
+        "stop": 812.71,
+        "target": 849.12,
+        "trigger": 819.85,
+        "worstNetRR": 2.000665818076732
+      },
+      "research": "LONG",
+      "sourceIssuedAt": 1798536782169,
+      "sourceSha256": "597e6df082c6cdf228b89ef2ea3dff062ee2765c9d2e9891481aa29c348b647a",
+      "start": 1798538400000
+    }
+  },
   "end": 1798556400000,
   "fee": 0.0005,
   "initial": 100.0,
@@ -21,7 +113,7 @@
       "missing": 0,
       "noEntry": 0,
       "pending": 0,
-      "published": 0,
+      "published": 4,
       "skips": 0,
       "targets": 0,
       "totalFees": 0.0,
@@ -40,7 +132,7 @@
       "missing": 0,
       "noEntry": 0,
       "pending": 0,
-      "published": 0,
+      "published": 4,
       "skips": 0,
       "targets": 0,
       "totalFees": 0.0,
@@ -49,6 +141,6 @@
       "wins": 0
     }
   },
-  "updatedAt": 1798536685222,
+  "updatedAt": 1798536835818,
   "version": "rr2-100-10x-v1"
 }
