@@ -129,6 +129,18 @@
       "cryptoSnapshot": true,
       "failed": [],
       "sources": 22
+    },
+    {
+      "at": 1798513221789,
+      "cryptoSnapshot": false,
+      "failed": [],
+      "sources": 22
+    },
+    {
+      "at": 1798513246793,
+      "cryptoSnapshot": true,
+      "failed": [],
+      "sources": 22
     }
   ],
   "end": 1798524000000,
@@ -583,8 +595,44 @@
       "title": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
       "topic": "Рынки",
       "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+    },
+    {
+      "firstSeen": 1798513220709,
+      "kind": "media",
+      "published": 1798512457000,
+      "source": "CNBC · мир",
+      "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+      "topic": "Политика и конфликты",
+      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+    },
+    {
+      "firstSeen": 1798513221306,
+      "kind": "media",
+      "published": 1798506001000,
+      "source": "Financial Times",
+      "title": "Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026",
+      "topic": "Рынки",
+      "url": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0"
+    },
+    {
+      "firstSeen": 1798513221785,
+      "kind": "media",
+      "published": 1798511444000,
+      "source": "Al Jazeera",
+      "title": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
+      "topic": "Политика и конфликты",
+      "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba"
+    },
+    {
+      "firstSeen": 1798513221785,
+      "kind": "media",
+      "published": 1798509426000,
+      "source": "Al Jazeera",
+      "title": "Eastern Libya’s new military commander Saddam Haftar takes oath",
+      "topic": "Политика и конфликты",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath"
     }
   ],
-  "updatedAt": 1798509830971,
+  "updatedAt": 1798513246793,
   "version": 1
 }
