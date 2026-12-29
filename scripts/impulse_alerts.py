@@ -107,9 +107,11 @@ async def sender(queue,path):
     while True:
         event = await queue.get()
         try:
-            age = int(time.time()*1000)-event["exchange_ms"]
+            started = int(time.time()*1000)
+            age = started-event["exchange_ms"]
             r = {"status":"expired"} if age>45_000 else await asyncio.to_thread(telegram_send,event_message(event))
-            journal(path,{"kind":"dispatch","symbol":event["symbol"],"exchange_ms":event["exchange_ms"],"attempt_ms":int(time.time()*1000),**r})
+            completed = int(time.time()*1000)
+            journal(path,{"kind":"dispatch","symbol":event["symbol"],"exchange_ms":event["exchange_ms"],"dispatch_start_ms":started,"dispatch_end_ms":completed,"queue_ms":started-event["detected_ms"],"exchange_to_dispatch_end_ms":completed-event["exchange_ms"],**r})
         finally:
             queue.task_done()
 
@@ -132,6 +134,8 @@ async def stream(symbols, queue, path, stats):
                     delay=received-ts
                     if 0<=delay<10_000:
                         stats["delays"].append(delay)
+                    else:
+                        stats["invalid_delays"]+=1
                     event=detectors[d["s"]].trade(ts,float(d["p"]),float(d["q"]),int(d["a"]),received)
                     if event:
                         journal(path,{"kind":"impulse",**event})
@@ -147,7 +151,7 @@ async def stream(symbols, queue, path, stats):
 
 async def run(symbols,path,seconds):
     queue=asyncio.Queue(maxsize=30)
-    stats={"seen":set(),"count":0,"delays":collections.deque(maxlen=20000)}
+    stats={"seen":set(),"count":0,"invalid_delays":0,"delays":collections.deque(maxlen=20000)}
     tasks=[asyncio.create_task(sender(queue,path))]
     tasks.extend(asyncio.create_task(stream(symbols[i:i+35],queue,path,stats)) for i in range(0,len(symbols),35))
     try:
@@ -157,7 +161,7 @@ async def run(symbols,path,seconds):
         for t in tasks:t.cancel()
         await asyncio.gather(*tasks,return_exceptions=True)
         delay=sorted(stats["delays"])
-        print(json.dumps({"subscribed":len(symbols),"seen":len(stats["seen"]),"trades":stats["count"],"exchange_to_process_p50_ms":statistics.median(delay) if delay else None,"p95_ms":delay[min(len(delay)-1,int(.95*len(delay)))] if delay else None,"note":"not phone receipt latency"}),flush=True)
+        print(json.dumps({"subscribed":len(symbols),"seen":len(stats["seen"]),"trades":stats["count"],"stale_or_clock_skew_trades":stats["invalid_delays"],"exchange_to_process_p50_ms":statistics.median(delay) if delay else None,"p95_ms":delay[min(len(delay)-1,int(.95*len(delay)))] if delay else None,"note":"not phone receipt latency"}),flush=True)
 
 def self_test():
     for sign in (-1,1):
