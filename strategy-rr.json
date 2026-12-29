@@ -23,6 +23,28 @@
       "sourceSha256": "4d681cea8d356edecbe5db994aff0f36e270629bec013dd1a247e08446f65bfe",
       "start": 1798538400000
     },
+    "BTC-1798542000000": {
+      "atr": 352.692857,
+      "coin": "BTC",
+      "filtered": "WAIT",
+      "forecast": "LONG",
+      "issuedAt": 1798541126650,
+      "reasons": [
+        "weak_score",
+        "weak_skill"
+      ],
+      "reference": {
+        "entryLimit": 48793.0,
+        "stop": 48440.3,
+        "target": 49703.5,
+        "trigger": 48669.6,
+        "worstNetRR": 2.0000614379118167
+      },
+      "research": "LONG",
+      "sourceIssuedAt": 1798540899908,
+      "sourceSha256": "f32a6f9787deb066c68671e8c6f2f4774c569f349ac7215d8f1b48fadef38757",
+      "start": 1798542000000
+    },
     "ETH-1798538400000": {
       "atr": 13.5,
       "coin": "ETH",
@@ -44,6 +66,28 @@
       "sourceIssuedAt": 1798536782169,
       "sourceSha256": "223a87ed03da069e89a0b7d89beec0dce8503e124528b31afeee91118af1c2a5",
       "start": 1798538400000
+    },
+    "ETH-1798542000000": {
+      "atr": 13.227143,
+      "coin": "ETH",
+      "filtered": "WAIT",
+      "forecast": "LONG",
+      "issuedAt": 1798541126650,
+      "reasons": [
+        "weak_score",
+        "weak_skill"
+      ],
+      "reference": {
+        "entryLimit": 1563.38,
+        "stop": 1550.16,
+        "target": 1596.4,
+        "trigger": 1558.76,
+        "worstNetRR": 2.0005973406476008
+      },
+      "research": "LONG",
+      "sourceIssuedAt": 1798540899908,
+      "sourceSha256": "985af12139f278f56825417ffd0d1f265a7f39d0b71f004405babf60ffd1d467",
+      "start": 1798542000000
     },
     "SOL-1798538400000": {
       "atr": 0.478,
@@ -68,6 +112,27 @@
       "sourceSha256": "8866f65c6588dd759b4febbfbc7e718291e74c4e9dcffde8f329e1c57821e7b3",
       "start": 1798538400000
     },
+    "SOL-1798542000000": {
+      "atr": 0.474786,
+      "coin": "SOL",
+      "filtered": "WAIT",
+      "forecast": "LONG",
+      "issuedAt": 1798541126650,
+      "reasons": [
+        "weak_skill"
+      ],
+      "reference": {
+        "entryLimit": 59.988,
+        "stop": 59.513,
+        "target": 61.191,
+        "trigger": 59.822,
+        "worstNetRR": 2.0015632735937574
+      },
+      "research": "LONG",
+      "sourceIssuedAt": 1798540899908,
+      "sourceSha256": "bd462cf505d356e8cd593f97ba5c3deada7dbbf86d6ac5785be7ed5fbdb3e064",
+      "start": 1798542000000
+    },
     "ZEC-1798538400000": {
       "atr": 10.972143,
       "coin": "ZEC",
@@ -90,6 +155,28 @@
       "sourceIssuedAt": 1798536782169,
       "sourceSha256": "597e6df082c6cdf228b89ef2ea3dff062ee2765c9d2e9891481aa29c348b647a",
       "start": 1798538400000
+    },
+    "ZEC-1798542000000": {
+      "atr": 10.855,
+      "coin": "ZEC",
+      "filtered": "WAIT",
+      "forecast": "SHORT",
+      "issuedAt": 1798541126650,
+      "reasons": [
+        "weak_score",
+        "weak_skill"
+      ],
+      "reference": {
+        "entryLimit": 811.79,
+        "stop": 822.64,
+        "target": 786.68,
+        "trigger": 815.58,
+        "worstNetRR": 2.000239236614194
+      },
+      "research": "SHORT",
+      "sourceIssuedAt": 1798540899908,
+      "sourceSha256": "4d0f52398e9a748b6508d4a6ff0d68c79ec5d9536952307fcd3991ca7ac14ec8",
+      "start": 1798542000000
     }
   },
   "end": 1798556400000,
@@ -113,7 +200,7 @@
       "missing": 0,
       "noEntry": 0,
       "pending": 0,
-      "published": 4,
+      "published": 8,
       "skips": 0,
       "targets": 0,
       "totalFees": 0.0,
@@ -132,7 +219,7 @@
       "missing": 0,
       "noEntry": 0,
       "pending": 0,
-      "published": 4,
+      "published": 8,
       "skips": 0,
       "targets": 0,
       "totalFees": 0.0,
@@ -141,6 +228,6 @@
       "wins": 0
     }
   },
-  "updatedAt": 1798536835818,
+  "updatedAt": 1798541129226,
   "version": "rr2-100-10x-v1"
 }
