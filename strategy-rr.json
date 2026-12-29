@@ -184,7 +184,76 @@
   "initial": 100.0,
   "leverage": 10,
   "marginShare": 0.8,
-  "results": {},
+  "results": {
+    "BTC-1798538400000": {
+      "actual": "SHORT",
+      "filtered": {
+        "netUsd": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "research": {
+        "netUsd": 0,
+        "reason": "invalidated_before_entry",
+        "status": "noEntry"
+      },
+      "verified15m": 4,
+      "verified5m": 12,
+      "verifiedAt": 1798544559442,
+      "verifiedMinutes": 60
+    },
+    "ETH-1798538400000": {
+      "actual": "SHORT",
+      "filtered": {
+        "netUsd": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "research": {
+        "netUsd": 0,
+        "reason": "noConfirmation",
+        "status": "noEntry"
+      },
+      "verified15m": 4,
+      "verified5m": 12,
+      "verifiedAt": 1798544579154,
+      "verifiedMinutes": 60
+    },
+    "SOL-1798538400000": {
+      "actual": "SHORT",
+      "filtered": {
+        "netUsd": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "research": {
+        "netUsd": 0,
+        "reason": "invalidated_before_entry",
+        "status": "noEntry"
+      },
+      "verified15m": 4,
+      "verified5m": 12,
+      "verifiedAt": 1798544598738,
+      "verifiedMinutes": 60
+    },
+    "ZEC-1798538400000": {
+      "actual": "SHORT",
+      "filtered": {
+        "netUsd": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "research": {
+        "netUsd": 0,
+        "reason": "noConfirmation",
+        "status": "noEntry"
+      },
+      "verified15m": 4,
+      "verified5m": 12,
+      "verifiedAt": 1798544616278,
+      "verifiedMinutes": 60
+    }
+  },
   "riskCap": 1.0,
   "slip": 0.0002,
   "start": 1798538400000,
@@ -201,11 +270,11 @@
       "noEntry": 0,
       "pending": 0,
       "published": 8,
-      "skips": 0,
+      "skips": 4,
       "targets": 0,
       "totalFees": 0.0,
       "trades": 0,
-      "verified": 0,
+      "verified": 4,
       "wins": 0
     },
     "research": {
@@ -217,17 +286,17 @@
       "losses": 0,
       "meanR": null,
       "missing": 0,
-      "noEntry": 0,
+      "noEntry": 4,
       "pending": 0,
       "published": 8,
       "skips": 0,
       "targets": 0,
       "totalFees": 0.0,
       "trades": 0,
-      "verified": 0,
+      "verified": 4,
       "wins": 0
     }
   },
-  "updatedAt": 1798541129226,
+  "updatedAt": 1798544619878,
   "version": "rr2-100-10x-v1"
 }
