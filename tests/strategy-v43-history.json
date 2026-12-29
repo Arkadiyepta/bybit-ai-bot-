@@ -1,0 +1,1815 @@
+{
+  "dev": {
+    "byWindow": {
+      "2026-10-06T00:00+03:00": {
+        "beforeFundingUsd": 7.952239454844564,
+        "beyondRisk": 0,
+        "closedDrawdownUsd": 1.9444135085031746,
+        "entries": 14,
+        "feeUsd": 2.0244933956205657,
+        "full2R": 6,
+        "fullRate": 0.42857142857142855,
+        "fullWilson95": [
+          0.21380509930400526,
+          0.6740973309713064
+        ],
+        "fundingUsd": 0.03931960008191554,
+        "netUsd": 7.99155905492648,
+        "stops": 5,
+        "stressUsd": 7.17915870612435,
+        "targets": 6,
+        "timeExits": 3,
+        "tpRate": 0.42857142857142855,
+        "unknown": 0,
+        "winRate": 0.5714285714285714,
+        "wins": 8
+      },
+      "2026-10-20T00:00+03:00": {
+        "beforeFundingUsd": 11.578833512090181,
+        "beyondRisk": 0,
+        "closedDrawdownUsd": 2.6420508070518167,
+        "entries": 20,
+        "feeUsd": 2.661521486653821,
+        "full2R": 10,
+        "fullRate": 0.5,
+        "fullWilson95": [
+          0.2992949144298199,
+          0.7007050855701801
+        ],
+        "fundingUsd": 0.019399252979266035,
+        "netUsd": 11.598232765069447,
+        "stops": 9,
+        "stressUsd": 10.532655873645021,
+        "targets": 10,
+        "timeExits": 1,
+        "tpRate": 0.5,
+        "unknown": 0,
+        "winRate": 0.5,
+        "wins": 10
+      },
+      "2026-11-03T00:00+03:00": {
+        "beforeFundingUsd": -13.599280944564347,
+        "beyondRisk": 0,
+        "closedDrawdownUsd": 13.57624099394279,
+        "entries": 21,
+        "feeUsd": 2.4249781779776853,
+        "full2R": 1,
+        "fullRate": 0.047619047619047616,
+        "fullWilson95": [
+          0.008455769471923294,
+          0.22669816586235464
+        ],
+        "fundingUsd": 0.023039950621573786,
+        "netUsd": -13.576240993942774,
+        "stops": 18,
+        "stressUsd": -14.544886002503176,
+        "targets": 1,
+        "timeExits": 2,
+        "tpRate": 0.047619047619047616,
+        "unknown": 0,
+        "winRate": 0.14285714285714285,
+        "wins": 3
+      },
+      "2026-11-17T00:00+03:00": {
+        "beforeFundingUsd": -2.3643995170009795,
+        "beyondRisk": 0,
+        "closedDrawdownUsd": 9.936641202989762,
+        "entries": 27,
+        "feeUsd": 2.774933809656997,
+        "full2R": 7,
+        "fullRate": 0.25925925925925924,
+        "fullWilson95": [
+          0.13170208422866778,
+          0.4467893040261568
+        ],
+        "fundingUsd": 0.00039140508749812425,
+        "netUsd": -2.3640081119134813,
+        "stops": 20,
+        "stressUsd": -3.4747401725356277,
+        "targets": 7,
+        "timeExits": 0,
+        "tpRate": 0.25925925925925924,
+        "unknown": 0,
+        "winRate": 0.25925925925925924,
+        "wins": 7
+      },
+      "2026-12-01T00:00+03:00": {
+        "beforeFundingUsd": -1.37813110128381,
+        "beyondRisk": 0,
+        "closedDrawdownUsd": 7.956567306795634,
+        "entries": 23,
+        "feeUsd": 1.8502682927916496,
+        "full2R": 6,
+        "fullRate": 0.2608695652173913,
+        "fullWilson95": [
+          0.1254844588924897,
+          0.4647039054375056
+        ],
+        "fundingUsd": 0.010510503406061415,
+        "netUsd": -1.3676205978777487,
+        "stops": 17,
+        "stressUsd": -2.108452413979038,
+        "targets": 6,
+        "timeExits": 0,
+        "tpRate": 0.2608695652173913,
+        "unknown": 0,
+        "winRate": 0.2608695652173913,
+        "wins": 6
+      },
+      "2026-12-15T00:00+03:00": {
+        "beforeFundingUsd": 3.8204239419542545,
+        "beyondRisk": 0,
+        "closedDrawdownUsd": 3.8050710034700046,
+        "entries": 17,
+        "feeUsd": 1.5833504658854098,
+        "full2R": 7,
+        "fullRate": 0.4117647058823529,
+        "fullWilson95": [
+          0.21610786039131383,
+          0.6399492561448447
+        ],
+        "fundingUsd": 0.0,
+        "netUsd": 3.8204239419542545,
+        "stops": 9,
+        "stressUsd": 3.185967798679677,
+        "targets": 7,
+        "timeExits": 1,
+        "tpRate": 0.4117647058823529,
+        "unknown": 0,
+        "winRate": 0.4117647058823529,
+        "wins": 7
+      }
+    },
+    "code": {
+      "check_strategy_v43.py": "6e0931f91a2de3e317ad3cb19e8d119faa31fdeaf6a00a50da84e9971342f695",
+      "strategy_v43.py": "8a8e2bbaeaf2f4b877ce3765800df8e9402629a2f285b12dd31b2aaa070f84d9"
+    },
+    "coverage": [
+      {
+        "candlesSHA256": "0205c34caf8010095a99f859548a34a841c934cf6df714b31f39dbce8f78e6de",
+        "errors": [
+          {
+            "coin": "ZEC",
+            "reason": "OHLC mismatch 15m 2026-11-04T03:30+03:00",
+            "start": "2026-11-04T03:00+03:00"
+          },
+          {
+            "coin": "SOL",
+            "reason": "OHLC mismatch 15m 2026-11-04T03:30+03:00",
+            "start": "2026-11-04T03:00+03:00"
+          }
+        ],
+        "oiGaps": 0,
+        "oiSHA256": {
+          "BTC": "fdac19b4ca3e39ca12aa22e6eb06cb4ce0201ba8431ff1cbe6a8808ad2685f79",
+          "ETH": "9abd1d3ac7c19517e8af28f8184818ff785fe53cc04b39d8d8a94ac625ea29d9",
+          "SOL": "3ee7bd706f8b47e6de611e5a026aaa1a6496aaa6704cdf8253e2466aa63b47bf",
+          "ZEC": "ae6297265db70ae58c57160edb7f168877937ad42e550b46cc813e11c32b5dd8"
+        },
+        "verified": {
+          "H1_M1": 0,
+          "H1_M15_M1": 4030,
+          "H1_M15_M5_M1": 0
+        }
+      },
+      {
+        "candlesSHA256": "152533d43d60394a795fa2a1e85764a5ed594bd3bae7ad01c5999f170717c8ff",
+        "errors": [
+          {
+            "coin": "BTC",
+            "reason": "OHLC mismatch 5m 2026-12-21T07:20+03:00",
+            "start": "2026-12-21T07:00+03:00"
+          },
+          {
+            "coin": "ETH",
+            "reason": "OHLC mismatch 15m 2026-12-21T07:15+03:00",
+            "start": "2026-12-21T07:00+03:00"
+          },
+          {
+            "coin": "ZEC",
+            "reason": "OHLC mismatch 5m 2026-12-15T10:30+03:00",
+            "start": "2026-12-15T10:00+03:00"
+          }
+        ],
+        "oiGaps": 0,
+        "oiSHA256": {
+          "BTC": "c9800041b36086c0e7189cf07362ece814a05f9cf900332ca2b620bed01d3529",
+          "ETH": "786ea2c855b9f50f6f57f12eeaaecd09cfaa950dce2b9d1de6479ca7f3a549a8",
+          "SOL": "f6a2ab500593906707a481bf6ce6ee129ed84d68498f7b7f7446c1b45c0ebe78",
+          "ZEC": "3ba21f6cca5e9ffb58b925e2b1ce07cc92006031a0d648b5b137cdd91d046f3a"
+        },
+        "verified": {
+          "H1_M1": 0,
+          "H1_M15_M1": 0,
+          "H1_M15_M5_M1": 4029
+        }
+      }
+    ],
+    "endExclusive": "2026-12-29T00:00+03:00",
+    "fundingDigest": "968714ff4adbde8b5db819743fb012aeb1db23de05a16d330801cfe83f90d559",
+    "goalReached": false,
+    "locked": [
+      "continuation",
+      "expansion",
+      6
+    ],
+    "pairedGates": {
+      "all": {
+        "beforeFundingUsd": -42.9103008582028,
+        "beyondRisk": 0,
+        "closedDrawdownUsd": 50.61383876269159,
+        "entries": 509,
+        "feeUsd": 49.161467467462664,
+        "full2R": 126,
+        "fullRate": 0.2475442043222004,
+        "fullWilson95": [
+          0.21203396136656563,
+          0.28683664507409745
+        ],
+        "fundingUsd": 0.31690077111541404,
+        "netUsd": -42.59340008708739,
+        "stops": 325,
+        "stressUsd": -62.26536754056766,
+        "targets": 126,
+        "timeExits": 58,
+        "tpRate": 0.2475442043222004,
+        "unknown": 0,
+        "winRate": 0.3241650294695481,
+        "wins": 165
+      },
+      "contraction": {
+        "beforeFundingUsd": -17.743926235210196,
+        "beyondRisk": 0,
+        "closedDrawdownUsd": 19.708899573998792,
+        "entries": 88,
+        "feeUsd": 9.581736845984357,
+        "full2R": 17,
+        "fullRate": 0.19318181818181818,
+        "fullWilson95": [
+          0.12425855430009695,
+          0.28777259498301655
+        ],
+        "fundingUsd": 0.05119894705576948,
+        "netUsd": -17.692727288154426,
+        "stops": 61,
+        "stressUsd": -21.525424522637586,
+        "targets": 17,
+        "timeExits": 10,
+        "tpRate": 0.19318181818181818,
+        "unknown": 0,
+        "winRate": 0.29545454545454547,
+        "wins": 26
+      },
+      "expansion": {
+        "beforeFundingUsd": 6.009685346039863,
+        "beyondRisk": 0,
+        "closedDrawdownUsd": 23.8968164126519,
+        "entries": 122,
+        "feeUsd": 13.319545628586129,
+        "full2R": 37,
+        "fullRate": 0.30327868852459017,
+        "fullWilson95": [
+          0.22874525512189398,
+          0.3898228495430181
+        ],
+        "fundingUsd": 0.0926607121763149,
+        "netUsd": 6.1023460582161775,
+        "stops": 78,
+        "stressUsd": 0.7697037894312062,
+        "targets": 37,
+        "timeExits": 7,
+        "tpRate": 0.30327868852459017,
+        "unknown": 0,
+        "winRate": 0.3360655737704918,
+        "wins": 41
+      }
+    },
+    "previousFundingCheck": {
+      "v41_development": {
+        "after": -16.915800289951772,
+        "before": -17.048883438683358,
+        "funding": 0.1330831487315875,
+        "known": 103,
+        "unknown": 0
+      },
+      "v41_earlier_replication": {
+        "after": 3.412840244109506,
+        "before": 3.408636516106536,
+        "funding": 0.004203728002970081,
+        "known": 23,
+        "unknown": 0
+      },
+      "v42_development": {
+        "after": null,
+        "before": 0.30421854666838233,
+        "funding": 0.16243434721094735,
+        "known": 172,
+        "unknown": 2
+      }
+    },
+    "productionApproved": false,
+    "result": {
+      "balances": {
+        "BTC": 15.234079663025398,
+        "ETH": 12.663281964651295,
+        "SOL": 29.58088731774706,
+        "ZEC": 48.624097112792406
+      },
+      "coins": {
+        "BTC": {
+          "beforeFundingUsd": -9.794144129805451,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": 14.102912737615043,
+          "entries": 29,
+          "feeUsd": 3.3080877110452445,
+          "full2R": 5,
+          "fullRate": 0.1724137931034483,
+          "fullWilson95": [
+            0.07597745271479928,
+            0.34548800572815114
+          ],
+          "fundingUsd": 0.028223792830854404,
+          "netUsd": -9.765920336974597,
+          "stops": 23,
+          "stressUsd": -11.087971427397733,
+          "targets": 5,
+          "timeExits": 1,
+          "tpRate": 0.1724137931034483,
+          "unknown": 0,
+          "winRate": 0.20689655172413793,
+          "wins": 6
+        },
+        "ETH": {
+          "beforeFundingUsd": -12.337748296678031,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": 13.317149493021759,
+          "entries": 26,
+          "feeUsd": 2.9068120825166055,
+          "full2R": 2,
+          "fullRate": 0.07692307692307693,
+          "fullWilson95": [
+            0.02135463918337556,
+            0.24141947480515052
+          ],
+          "fundingUsd": 0.0010302613293226696,
+          "netUsd": -12.336718035348708,
+          "stops": 21,
+          "stressUsd": -13.498957419559718,
+          "targets": 2,
+          "timeExits": 3,
+          "tpRate": 0.07692307692307693,
+          "unknown": 0,
+          "winRate": 0.11538461538461539,
+          "wins": 3
+        },
+        "SOL": {
+          "beforeFundingUsd": 4.580457657198601,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": 7.886953998251073,
+          "entries": 26,
+          "feeUsd": 3.4739158655327307,
+          "full2R": 10,
+          "fullRate": 0.38461538461538464,
+          "fullWilson95": [
+            0.22428359511834428,
+            0.5746547996057992
+          ],
+          "fundingUsd": 0.00042966054845910615,
+          "netUsd": 4.58088731774706,
+          "stops": 16,
+          "stressUsd": 3.1900872629085484,
+          "targets": 10,
+          "timeExits": 0,
+          "tpRate": 0.38461538461538464,
+          "unknown": 0,
+          "winRate": 0.38461538461538464,
+          "wins": 10
+        },
+        "ZEC": {
+          "beforeFundingUsd": 23.561120115324744,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": 5.050162210298609,
+          "entries": 41,
+          "feeUsd": 3.630729969491547,
+          "full2R": 20,
+          "fullRate": 0.4878048780487805,
+          "fullWilson95": [
+            0.3425418723993569,
+            0.6351574068413481
+          ],
+          "fundingUsd": 0.06297699746767872,
+          "netUsd": 23.624097112792423,
+          "stops": 18,
+          "stressUsd": 22.16654537348011,
+          "targets": 20,
+          "timeExits": 3,
+          "tpRate": 0.4878048780487805,
+          "unknown": 0,
+          "winRate": 0.5365853658536586,
+          "wins": 22
+        }
+      },
+      "metrics": {
+        "beforeFundingUsd": 6.009685346039863,
+        "beyondRisk": 0,
+        "closedDrawdownUsd": 23.8968164126519,
+        "entries": 122,
+        "feeUsd": 13.319545628586129,
+        "full2R": 37,
+        "fullRate": 0.30327868852459017,
+        "fullWilson95": [
+          0.22874525512189398,
+          0.3898228495430181
+        ],
+        "fundingUsd": 0.0926607121763149,
+        "netUsd": 6.1023460582161775,
+        "stops": 78,
+        "stressUsd": 0.7697037894312062,
+        "targets": 37,
+        "timeExits": 7,
+        "tpRate": 0.30327868852459017,
+        "unknown": 0,
+        "winRate": 0.3360655737704918,
+        "wins": 41
+      },
+      "missingOI": 0,
+      "rule": [
+        "continuation",
+        "expansion",
+        6
+      ],
+      "sides": {
+        "LONG": {
+          "beforeFundingUsd": -5.540578711865922,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": 9.2356965578159,
+          "entries": 26,
+          "feeUsd": 3.1451447318281027,
+          "full2R": 6,
+          "fullRate": 0.23076923076923078,
+          "fullWilson95": [
+            0.11033699683676687,
+            0.42051925751956787
+          ],
+          "fundingUsd": 0.002528916777685874,
+          "netUsd": -5.538049795088236,
+          "stops": 19,
+          "stressUsd": -6.7965867770042525,
+          "targets": 6,
+          "timeExits": 1,
+          "tpRate": 0.23076923076923078,
+          "unknown": 0,
+          "winRate": 0.23076923076923078,
+          "wins": 6
+        },
+        "SHORT": {
+          "beforeFundingUsd": 11.550264057905784,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": 17.4921689881795,
+          "entries": 96,
+          "feeUsd": 10.174400896758025,
+          "full2R": 31,
+          "fullRate": 0.3229166666666667,
+          "fullWilson95": [
+            0.23775702086652156,
+            0.4217035647010175
+          ],
+          "fundingUsd": 0.09013179539862902,
+          "netUsd": 11.640395853304414,
+          "stops": 59,
+          "stressUsd": 7.566290566435459,
+          "targets": 31,
+          "timeExits": 6,
+          "tpRate": 0.3229166666666667,
+          "unknown": 0,
+          "winRate": 0.3645833333333333,
+          "wins": 35
+        }
+      },
+      "skipped": 6
+    },
+    "stage": "develop",
+    "start": "2026-10-06T00:00+03:00",
+    "variants": [
+      {
+        "metrics": {
+          "beforeFundingUsd": -42.9103008582028,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": 50.61383876269159,
+          "entries": 509,
+          "feeUsd": 49.161467467462664,
+          "full2R": 126,
+          "fullRate": 0.2475442043222004,
+          "fullWilson95": [
+            0.21203396136656563,
+            0.28683664507409745
+          ],
+          "fundingUsd": 0.31690077111541404,
+          "netUsd": -42.59340008708739,
+          "stops": 325,
+          "stressUsd": -62.26536754056766,
+          "targets": 126,
+          "timeExits": 58,
+          "tpRate": 0.2475442043222004,
+          "unknown": 0,
+          "winRate": 0.3241650294695481,
+          "wins": 165
+        },
+        "missingOI": 0,
+        "rule": [
+          "continuation",
+          "all",
+          6
+        ],
+        "skipped": 96
+      },
+      {
+        "metrics": {
+          "beforeFundingUsd": -33.510924089853326,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": 47.51919360551776,
+          "entries": 494,
+          "feeUsd": 50.75077057846427,
+          "full2R": 139,
+          "fullRate": 0.2813765182186235,
+          "fullWilson95": [
+            0.24352679167061622,
+            0.32260026561025373
+          ],
+          "fundingUsd": 0.4569473471639842,
+          "netUsd": -33.05397674268934,
+          "stops": 342,
+          "stressUsd": -53.36339203994976,
+          "targets": 139,
+          "timeExits": 13,
+          "tpRate": 0.2813765182186235,
+          "unknown": 0,
+          "winRate": 0.3016194331983806,
+          "wins": 149
+        },
+        "missingOI": 0,
+        "rule": [
+          "continuation",
+          "all",
+          12
+        ],
+        "skipped": 111
+      },
+      {
+        "metrics": {
+          "beforeFundingUsd": 6.009685346039863,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": 23.8968164126519,
+          "entries": 122,
+          "feeUsd": 13.319545628586129,
+          "full2R": 37,
+          "fullRate": 0.30327868852459017,
+          "fullWilson95": [
+            0.22874525512189398,
+            0.3898228495430181
+          ],
+          "fundingUsd": 0.0926607121763149,
+          "netUsd": 6.1023460582161775,
+          "stops": 78,
+          "stressUsd": 0.7697037894312062,
+          "targets": 37,
+          "timeExits": 7,
+          "tpRate": 0.30327868852459017,
+          "unknown": 0,
+          "winRate": 0.3360655737704918,
+          "wins": 41
+        },
+        "missingOI": 0,
+        "rule": [
+          "continuation",
+          "expansion",
+          6
+        ],
+        "skipped": 6
+      },
+      {
+        "metrics": {
+          "beforeFundingUsd": 0.9267698029512622,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": 25.27149341768245,
+          "entries": 121,
+          "feeUsd": 12.685842952535348,
+          "full2R": 35,
+          "fullRate": 0.2892561983471074,
+          "fullWilson95": [
+            0.21593930152944865,
+            0.3755430248745705
+          ],
+          "fundingUsd": 0.13334151845369638,
+          "netUsd": 1.0601113214049585,
+          "stops": 83,
+          "stressUsd": -4.018010204456683,
+          "targets": 35,
+          "timeExits": 3,
+          "tpRate": 0.2892561983471074,
+          "unknown": 0,
+          "winRate": 0.2975206611570248,
+          "wins": 36
+        },
+        "missingOI": 0,
+        "rule": [
+          "continuation",
+          "expansion",
+          12
+        ],
+        "skipped": 7
+      },
+      {
+        "metrics": {
+          "beforeFundingUsd": -17.743926235210196,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": 19.708899573998792,
+          "entries": 88,
+          "feeUsd": 9.581736845984357,
+          "full2R": 17,
+          "fullRate": 0.19318181818181818,
+          "fullWilson95": [
+            0.12425855430009695,
+            0.28777259498301655
+          ],
+          "fundingUsd": 0.05119894705576948,
+          "netUsd": -17.692727288154426,
+          "stops": 61,
+          "stressUsd": -21.525424522637586,
+          "targets": 17,
+          "timeExits": 10,
+          "tpRate": 0.19318181818181818,
+          "unknown": 0,
+          "winRate": 0.29545454545454547,
+          "wins": 26
+        },
+        "missingOI": 0,
+        "rule": [
+          "continuation",
+          "contraction",
+          6
+        ],
+        "skipped": 3
+      },
+      {
+        "metrics": {
+          "beforeFundingUsd": -12.501353596897562,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": 15.077981470583168,
+          "entries": 88,
+          "feeUsd": 9.41477535564104,
+          "full2R": 22,
+          "fullRate": 0.25,
+          "fullWilson95": [
+            0.1712820103346811,
+            0.3496322594515597
+          ],
+          "fundingUsd": 0.06282430160130097,
+          "netUsd": -12.438529295296263,
+          "stops": 64,
+          "stressUsd": -16.20510357344459,
+          "targets": 22,
+          "timeExits": 2,
+          "tpRate": 0.25,
+          "unknown": 0,
+          "winRate": 0.2727272727272727,
+          "wins": 24
+        },
+        "missingOI": 0,
+        "rule": [
+          "continuation",
+          "contraction",
+          12
+        ],
+        "skipped": 3
+      },
+      {
+        "metrics": {
+          "beforeFundingUsd": null,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": null,
+          "entries": 722,
+          "feeUsd": null,
+          "full2R": 131,
+          "fullRate": 0.1814404432132964,
+          "fullWilson95": [
+            0.15503907866504252,
+            0.21121383381613795
+          ],
+          "fundingUsd": null,
+          "netUsd": null,
+          "stops": 475,
+          "stressUsd": null,
+          "targets": 131,
+          "timeExits": 115,
+          "tpRate": 0.1814404432132964,
+          "unknown": 1,
+          "winRate": 0.30193905817174516,
+          "wins": 218
+        },
+        "missingOI": 0,
+        "rule": [
+          "reversal",
+          "all",
+          6
+        ],
+        "skipped": 177
+      },
+      {
+        "metrics": {
+          "beforeFundingUsd": null,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": null,
+          "entries": 677,
+          "feeUsd": null,
+          "full2R": 152,
+          "fullRate": 0.22451994091580502,
+          "fullWilson95": [
+            0.1946924204381414,
+            0.2574562144278832
+          ],
+          "fundingUsd": null,
+          "netUsd": null,
+          "stops": 485,
+          "stressUsd": null,
+          "targets": 152,
+          "timeExits": 39,
+          "tpRate": 0.22451994091580502,
+          "unknown": 1,
+          "winRate": 0.26440177252584934,
+          "wins": 179
+        },
+        "missingOI": 0,
+        "rule": [
+          "reversal",
+          "all",
+          12
+        ],
+        "skipped": 222
+      },
+      {
+        "metrics": {
+          "beforeFundingUsd": -18.92045680337565,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": 26.81545335331245,
+          "entries": 190,
+          "feeUsd": 20.56288328862508,
+          "full2R": 43,
+          "fullRate": 0.22631578947368422,
+          "fullWilson95": [
+            0.1725828776563489,
+            0.2908965818611128
+          ],
+          "fundingUsd": 0.06685735896787988,
+          "netUsd": -18.85359944440777,
+          "stops": 120,
+          "stressUsd": -27.07801097007277,
+          "targets": 43,
+          "timeExits": 27,
+          "tpRate": 0.22631578947368422,
+          "unknown": 0,
+          "winRate": 0.3684210526315789,
+          "wins": 70
+        },
+        "missingOI": 0,
+        "rule": [
+          "reversal",
+          "expansion",
+          6
+        ],
+        "skipped": 4
+      },
+      {
+        "metrics": {
+          "beforeFundingUsd": -4.255557163403829,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": 17.216925110873802,
+          "entries": 186,
+          "feeUsd": 21.002705362854595,
+          "full2R": 55,
+          "fullRate": 0.2956989247311828,
+          "fullWilson95": [
+            0.23478372240116246,
+            0.36488252567091456
+          ],
+          "fundingUsd": 0.0703643297434299,
+          "netUsd": -4.185192833660398,
+          "stops": 123,
+          "stressUsd": -12.585915543503148,
+          "targets": 55,
+          "timeExits": 8,
+          "tpRate": 0.2956989247311828,
+          "unknown": 0,
+          "winRate": 0.3333333333333333,
+          "wins": 62
+        },
+        "missingOI": 0,
+        "rule": [
+          "reversal",
+          "expansion",
+          12
+        ],
+        "skipped": 8
+      },
+      {
+        "metrics": {
+          "beforeFundingUsd": null,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": null,
+          "entries": 149,
+          "feeUsd": null,
+          "full2R": 28,
+          "fullRate": 0.18791946308724833,
+          "fullWilson95": [
+            0.13333589924508105,
+            0.2581910148934781
+          ],
+          "fundingUsd": null,
+          "netUsd": null,
+          "stops": 98,
+          "stressUsd": null,
+          "targets": 28,
+          "timeExits": 22,
+          "tpRate": 0.18791946308724833,
+          "unknown": 1,
+          "winRate": 0.3087248322147651,
+          "wins": 46
+        },
+        "missingOI": 0,
+        "rule": [
+          "reversal",
+          "contraction",
+          6
+        ],
+        "skipped": 7
+      },
+      {
+        "metrics": {
+          "beforeFundingUsd": null,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": null,
+          "entries": 148,
+          "feeUsd": null,
+          "full2R": 31,
+          "fullRate": 0.20945945945945946,
+          "fullWilson95": [
+            0.15166898311631932,
+            0.28195131593216277
+          ],
+          "fundingUsd": null,
+          "netUsd": null,
+          "stops": 107,
+          "stressUsd": null,
+          "targets": 31,
+          "timeExits": 9,
+          "tpRate": 0.20945945945945946,
+          "unknown": 1,
+          "winRate": 0.22972972972972974,
+          "wins": 34
+        },
+        "missingOI": 0,
+        "rule": [
+          "reversal",
+          "contraction",
+          12
+        ],
+        "skipped": 8
+      },
+      {
+        "metrics": {
+          "beforeFundingUsd": null,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": null,
+          "entries": 432,
+          "feeUsd": null,
+          "full2R": 78,
+          "fullRate": 0.18055555555555555,
+          "fullWilson95": [
+            0.14714915907225512,
+            0.219593253767639
+          ],
+          "fundingUsd": null,
+          "netUsd": null,
+          "stops": 285,
+          "stressUsd": null,
+          "targets": 78,
+          "timeExits": 68,
+          "tpRate": 0.18055555555555555,
+          "unknown": 1,
+          "winRate": 0.2847222222222222,
+          "wins": 123
+        },
+        "missingOI": 0,
+        "rule": [
+          "pullback",
+          "all",
+          6
+        ],
+        "skipped": 40
+      },
+      {
+        "metrics": {
+          "beforeFundingUsd": null,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": null,
+          "entries": 418,
+          "feeUsd": null,
+          "full2R": 93,
+          "fullRate": 0.22248803827751196,
+          "fullWilson95": [
+            0.18524423674551643,
+            0.26478629604214604
+          ],
+          "fundingUsd": null,
+          "netUsd": null,
+          "stops": 300,
+          "stressUsd": null,
+          "targets": 93,
+          "timeExits": 24,
+          "tpRate": 0.22248803827751196,
+          "unknown": 1,
+          "winRate": 0.2631578947368421,
+          "wins": 110
+        },
+        "missingOI": 0,
+        "rule": [
+          "pullback",
+          "all",
+          12
+        ],
+        "skipped": 54
+      },
+      {
+        "metrics": {
+          "beforeFundingUsd": -7.157393506857828,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": 15.695379052716504,
+          "entries": 88,
+          "feeUsd": 10.494185507173516,
+          "full2R": 22,
+          "fullRate": 0.25,
+          "fullWilson95": [
+            0.1712820103346811,
+            0.3496322594515597
+          ],
+          "fundingUsd": 0.04438186040007152,
+          "netUsd": -7.113011646457756,
+          "stops": 57,
+          "stressUsd": -11.313982052817376,
+          "targets": 22,
+          "timeExits": 9,
+          "tpRate": 0.25,
+          "unknown": 0,
+          "winRate": 0.3409090909090909,
+          "wins": 30
+        },
+        "missingOI": 0,
+        "rule": [
+          "pullback",
+          "expansion",
+          6
+        ],
+        "skipped": 0
+      },
+      {
+        "metrics": {
+          "beforeFundingUsd": 0.19841766098494307,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": 11.527465028580096,
+          "entries": 88,
+          "feeUsd": 10.303932244382965,
+          "full2R": 27,
+          "fullRate": 0.3068181818181818,
+          "fullWilson95": [
+            0.22023391113033136,
+            0.4095634791590365
+          ],
+          "fundingUsd": 0.09291316414339121,
+          "netUsd": 0.2913308251283343,
+          "stops": 59,
+          "stressUsd": -3.8333670661000365,
+          "targets": 27,
+          "timeExits": 2,
+          "tpRate": 0.3068181818181818,
+          "unknown": 0,
+          "winRate": 0.32954545454545453,
+          "wins": 29
+        },
+        "missingOI": 0,
+        "rule": [
+          "pullback",
+          "expansion",
+          12
+        ],
+        "skipped": 0
+      },
+      {
+        "metrics": {
+          "beforeFundingUsd": null,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": null,
+          "entries": 94,
+          "feeUsd": null,
+          "full2R": 20,
+          "fullRate": 0.2127659574468085,
+          "fullWilson95": [
+            0.14216772302859196,
+            0.305919798025847
+          ],
+          "fundingUsd": null,
+          "netUsd": null,
+          "stops": 61,
+          "stressUsd": null,
+          "targets": 20,
+          "timeExits": 12,
+          "tpRate": 0.2127659574468085,
+          "unknown": 1,
+          "winRate": 0.2872340425531915,
+          "wins": 27
+        },
+        "missingOI": 0,
+        "rule": [
+          "pullback",
+          "contraction",
+          6
+        ],
+        "skipped": 1
+      },
+      {
+        "metrics": {
+          "beforeFundingUsd": null,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": null,
+          "entries": 93,
+          "feeUsd": null,
+          "full2R": 23,
+          "fullRate": 0.24731182795698925,
+          "fullWilson95": [
+            0.17082099814063503,
+            0.3438503827535262
+          ],
+          "fundingUsd": null,
+          "netUsd": null,
+          "stops": 64,
+          "stressUsd": null,
+          "targets": 23,
+          "timeExits": 5,
+          "tpRate": 0.24731182795698925,
+          "unknown": 1,
+          "winRate": 0.27956989247311825,
+          "wins": 26
+        },
+        "missingOI": 0,
+        "rule": [
+          "pullback",
+          "contraction",
+          12
+        ],
+        "skipped": 2
+      }
+    ],
+    "version": "v4.3-oi-funding",
+    "reportSha256": "f474b1ad16cd593822fc178137703c7d3610c79b5d6f258813d3e9e996c31bac",
+    "sumKnownR": 0.15117454195252322
+  },
+  "rep": {
+    "byWindow": {
+      "2026-08-25T00:00+03:00": {
+        "beforeFundingUsd": -6.410262184625406,
+        "beyondRisk": 0,
+        "closedDrawdownUsd": 11.112063907541028,
+        "entries": 17,
+        "feeUsd": 2.1016312056694613,
+        "full2R": 3,
+        "fullRate": 0.17647058823529413,
+        "fullWilson95": [
+          0.0619101371254899,
+          0.41029929017375777
+        ],
+        "fundingUsd": 0.0,
+        "netUsd": -6.410262184625406,
+        "stops": 13,
+        "stressUsd": -7.250549674471037,
+        "targets": 3,
+        "timeExits": 1,
+        "tpRate": 0.17647058823529413,
+        "unknown": 0,
+        "winRate": 0.23529411764705882,
+        "wins": 4
+      },
+      "2026-09-08T00:00+03:00": {
+        "beforeFundingUsd": -8.918877615524645,
+        "beyondRisk": 0,
+        "closedDrawdownUsd": 9.20496142888527,
+        "entries": 18,
+        "feeUsd": 2.2250262603724846,
+        "full2R": 2,
+        "fullRate": 0.1111111111111111,
+        "fullWilson95": [
+          0.031018868453582787,
+          0.3280024486660421
+        ],
+        "fundingUsd": -0.0376671377465446,
+        "netUsd": -8.95654475327119,
+        "stops": 15,
+        "stressUsd": -9.846415213557487,
+        "targets": 2,
+        "timeExits": 1,
+        "tpRate": 0.1111111111111111,
+        "unknown": 0,
+        "winRate": 0.16666666666666666,
+        "wins": 3
+      },
+      "2026-09-22T00:00+03:00": {
+        "beforeFundingUsd": 0.03959251665242239,
+        "beyondRisk": 0,
+        "closedDrawdownUsd": 2.6194104880529068,
+        "entries": 13,
+        "feeUsd": 1.565413558830883,
+        "full2R": 3,
+        "fullRate": 0.23076923076923078,
+        "fullWilson95": [
+          0.08179379092465713,
+          0.5025687399512693
+        ],
+        "fundingUsd": 0.01822752092135123,
+        "netUsd": 0.05782003757377363,
+        "stops": 6,
+        "stressUsd": -0.5682870622514902,
+        "targets": 3,
+        "timeExits": 4,
+        "tpRate": 0.23076923076923078,
+        "unknown": 0,
+        "winRate": 0.38461538461538464,
+        "wins": 5
+      }
+    },
+    "code": {
+      "check_strategy_v43.py": "6e0931f91a2de3e317ad3cb19e8d119faa31fdeaf6a00a50da84e9971342f695",
+      "strategy_v43.py": "8a8e2bbaeaf2f4b877ce3765800df8e9402629a2f285b12dd31b2aaa070f84d9"
+    },
+    "coverage": [
+      {
+        "candlesSHA256": "51dc728619d8326b016640d77d79b3cf3d667b2351a56ad1dcb6859250a423a4",
+        "errors": [],
+        "oiGaps": 0,
+        "oiSHA256": {
+          "BTC": "fd6557753159ee53da266f92ab483442b1bff51b44b8f063b38d6a8932c82766",
+          "ETH": "9604b54a501f83cf7fd0de3c5676ed5e2b707244f152e9cc67167b549a7596c5",
+          "SOL": "9e8a10d71e8b5db86c492675e683355db608018646234e22c1db11ce89128928",
+          "ZEC": "389c38a8f664b6dcb7fd7a15ebbfbe09a46e2cc477548894cdf40aa3a91771f7"
+        },
+        "verified": {
+          "H1_M1": 2688,
+          "H1_M15_M1": 1344,
+          "H1_M15_M5_M1": 0
+        }
+      }
+    ],
+    "developmentDigest": "82648fbc895e0498b92c26986b312d4ea244570b207588fe13d92a39cc0f2577",
+    "endExclusive": "2026-10-06T00:00+03:00",
+    "fundingDigest": "3626006eebb32f673b6447f5b6dbc622a70d48beec4d78d8acb400d7456541e8",
+    "goalReached": false,
+    "locked": [
+      "continuation",
+      "expansion",
+      6
+    ],
+    "pairedGates": {
+      "all": {
+        "beforeFundingUsd": -54.36259474751083,
+        "beyondRisk": 0,
+        "closedDrawdownUsd": 57.73914036882335,
+        "entries": 238,
+        "feeUsd": 23.248846614382423,
+        "full2R": 34,
+        "fullRate": 0.14285714285714285,
+        "fullWilson95": [
+          0.10406389428420891,
+          0.19299666105449204
+        ],
+        "fundingUsd": -0.07876018533480468,
+        "netUsd": -54.44135493284564,
+        "stops": 158,
+        "stressUsd": -63.74254786481366,
+        "targets": 34,
+        "timeExits": 46,
+        "tpRate": 0.14285714285714285,
+        "unknown": 0,
+        "winRate": 0.25630252100840334,
+        "wins": 61
+      },
+      "contraction": {
+        "beforeFundingUsd": -16.64202286992392,
+        "beyondRisk": 0,
+        "closedDrawdownUsd": 19.056050927755948,
+        "entries": 50,
+        "feeUsd": 6.396139982447647,
+        "full2R": 8,
+        "fullRate": 0.16,
+        "fullWilson95": [
+          0.08337321362087696,
+          0.2851448096176598
+        ],
+        "fundingUsd": 0.008688069965851634,
+        "netUsd": -16.633334799958067,
+        "stops": 36,
+        "stressUsd": -19.193624000891393,
+        "targets": 8,
+        "timeExits": 6,
+        "tpRate": 0.16,
+        "unknown": 0,
+        "winRate": 0.24,
+        "wins": 12
+      },
+      "expansion": {
+        "beforeFundingUsd": -15.28954728349763,
+        "beyondRisk": 0,
+        "closedDrawdownUsd": 17.066428220113536,
+        "entries": 48,
+        "feeUsd": 5.892071024872829,
+        "full2R": 8,
+        "fullRate": 0.16666666666666666,
+        "fullWilson95": [
+          0.08695410039453222,
+          0.29578100037396254
+        ],
+        "fundingUsd": -0.019439616825193372,
+        "netUsd": -15.308986900322823,
+        "stops": 34,
+        "stressUsd": -17.665251950280012,
+        "targets": 8,
+        "timeExits": 6,
+        "tpRate": 0.16666666666666666,
+        "unknown": 0,
+        "winRate": 0.25,
+        "wins": 12
+      }
+    },
+    "productionApproved": false,
+    "result": {
+      "balances": {
+        "BTC": 18.9055202598366,
+        "ETH": 21.31191939150218,
+        "SOL": 25.263350910928676,
+        "ZEC": 19.210222537409724
+      },
+      "coins": {
+        "BTC": {
+          "beforeFundingUsd": -6.117749454116748,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": 6.803087710691045,
+          "entries": 12,
+          "feeUsd": 1.8199771304863346,
+          "full2R": 1,
+          "fullRate": 0.08333333333333333,
+          "fullWilson95": [
+            0.014864709450773478,
+            0.35388592179859524
+          ],
+          "fundingUsd": 0.0232697139533465,
+          "netUsd": -6.094479740163401,
+          "stops": 9,
+          "stressUsd": -6.8223964357249125,
+          "targets": 1,
+          "timeExits": 2,
+          "tpRate": 0.08333333333333333,
+          "unknown": 0,
+          "winRate": 0.16666666666666666,
+          "wins": 2
+        },
+        "ETH": {
+          "beforeFundingUsd": -3.6880806084978204,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": 3.6880806084978275,
+          "entries": 4,
+          "feeUsd": 0.6457106666044128,
+          "full2R": 0,
+          "fullRate": 0.0,
+          "fullWilson95": [
+            0.0,
+            0.48990002040399916
+          ],
+          "fundingUsd": 0.0,
+          "netUsd": -3.6880806084978204,
+          "stops": 4,
+          "stressUsd": -3.9463635791340947,
+          "targets": 0,
+          "timeExits": 0,
+          "tpRate": 0.0,
+          "unknown": 0,
+          "winRate": 0.0,
+          "wins": 0
+        },
+        "SOL": {
+          "beforeFundingUsd": 0.30566495749509814,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": 4.581331741334182,
+          "entries": 14,
+          "feeUsd": 2.0054679025671205,
+          "full2R": 4,
+          "fullRate": 0.2857142857142857,
+          "fullWilson95": [
+            0.11721187910109099,
+            0.5464954117248438
+          ],
+          "fundingUsd": -0.0423140465664175,
+          "netUsd": 0.2633509109286808,
+          "stops": 8,
+          "stressUsd": -0.538045790971982,
+          "targets": 4,
+          "timeExits": 2,
+          "tpRate": 0.2857142857142857,
+          "unknown": 0,
+          "winRate": 0.35714285714285715,
+          "wins": 5
+        },
+        "ZEC": {
+          "beforeFundingUsd": -5.789382178378159,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": 7.966404768993584,
+          "entries": 18,
+          "feeUsd": 1.4209153252149611,
+          "full2R": 3,
+          "fullRate": 0.16666666666666666,
+          "fullWilson95": [
+            0.05836470400465757,
+            0.39222499638359243
+          ],
+          "fundingUsd": -0.00039528421212237097,
+          "netUsd": -5.789777462590282,
+          "stops": 13,
+          "stressUsd": -6.358446144449024,
+          "targets": 3,
+          "timeExits": 2,
+          "tpRate": 0.16666666666666666,
+          "unknown": 0,
+          "winRate": 0.2777777777777778,
+          "wins": 5
+        }
+      },
+      "metrics": {
+        "beforeFundingUsd": -15.28954728349763,
+        "beyondRisk": 0,
+        "closedDrawdownUsd": 17.066428220113536,
+        "entries": 48,
+        "feeUsd": 5.892071024872829,
+        "full2R": 8,
+        "fullRate": 0.16666666666666666,
+        "fullWilson95": [
+          0.08695410039453222,
+          0.29578100037396254
+        ],
+        "fundingUsd": -0.019439616825193372,
+        "netUsd": -15.308986900322823,
+        "stops": 34,
+        "stressUsd": -17.665251950280012,
+        "targets": 8,
+        "timeExits": 6,
+        "tpRate": 0.16666666666666666,
+        "unknown": 0,
+        "winRate": 0.25,
+        "wins": 12
+      },
+      "missingOI": 0,
+      "rule": [
+        "continuation",
+        "expansion",
+        6
+      ],
+      "sides": {
+        "LONG": {
+          "beforeFundingUsd": -7.277997317200829,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": 8.26130066519535,
+          "entries": 32,
+          "feeUsd": 3.9876994489937476,
+          "full2R": 7,
+          "fullRate": 0.21875,
+          "fullWilson95": [
+            0.11023696931531854,
+            0.3875533079044484
+          ],
+          "fundingUsd": -0.054141299068689946,
+          "netUsd": -7.3321386162695195,
+          "stops": 22,
+          "stressUsd": -8.927876463721981,
+          "targets": 7,
+          "timeExits": 3,
+          "tpRate": 0.21875,
+          "unknown": 0,
+          "winRate": 0.25,
+          "wins": 8
+        },
+        "SHORT": {
+          "beforeFundingUsd": -8.0115499662968,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": 9.064852905183201,
+          "entries": 16,
+          "feeUsd": 1.9043715758790811,
+          "full2R": 1,
+          "fullRate": 0.0625,
+          "fullWilson95": [
+            0.01111905730833121,
+            0.2832926836802987
+          ],
+          "fundingUsd": 0.034701682243496575,
+          "netUsd": -7.976848284053303,
+          "stops": 12,
+          "stressUsd": -8.737375486558031,
+          "targets": 1,
+          "timeExits": 3,
+          "tpRate": 0.0625,
+          "unknown": 0,
+          "winRate": 0.25,
+          "wins": 4
+        }
+      },
+      "skipped": 1
+    },
+    "stage": "replicate",
+    "start": "2026-08-25T00:00+03:00",
+    "version": "v4.3-oi-funding",
+    "reportSha256": "6c1be9a12a43efeda2a67dbaf0c3f364687aa0fc84ef9ccabe1b9167024edcd4",
+    "sumKnownR": -16.133266522334107
+  },
+  "walk": {
+    "balances": {
+      "BTC": 9.7153389813704,
+      "ETH": 7.965643052601895,
+      "SOL": 2.059266611915224,
+      "ZEC": 14.28702916370305
+    },
+    "metrics": {
+      "beforeFundingUsd": -66.11154777827521,
+      "beyondRisk": 0,
+      "closedDrawdownUsd": 68.23959115944781,
+      "entries": 515,
+      "feeUsd": 42.4976840063804,
+      "full2R": 111,
+      "fullRate": 0.21553398058252426,
+      "fullWilson95": [
+        0.18219548386246584,
+        0.2530849562564452
+      ],
+      "fundingUsd": 0.13882558786576876,
+      "netUsd": -65.97272219040944,
+      "stops": 376,
+      "stressUsd": -82.97584495095808,
+      "targets": 111,
+      "timeExits": 28,
+      "tpRate": 0.21553398058252426,
+      "unknown": 0,
+      "winRate": 0.2563106796116505,
+      "wins": 132
+    },
+    "passed": false,
+    "periods": [
+      {
+        "choice": [
+          "reversal",
+          "all",
+          12
+        ],
+        "eligibleRules": 6,
+        "endExclusive": "2026-10-20T00:00+03:00",
+        "start": "2026-10-06T00:00+03:00",
+        "test": {
+          "beforeFundingUsd": -23.857563520080333,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": 25.907401544663585,
+          "entries": 128,
+          "feeUsd": 16.60926802654609,
+          "full2R": 24,
+          "fullRate": 0.1875,
+          "fullWilson95": [
+            0.12936052020943412,
+            0.2638507272268834
+          ],
+          "fundingUsd": 0.007086772996704202,
+          "netUsd": -23.85047674708363,
+          "stops": 89,
+          "stressUsd": -30.49633752559755,
+          "targets": 24,
+          "timeExits": 15,
+          "tpRate": 0.1875,
+          "unknown": 0,
+          "winRate": 0.265625,
+          "wins": 34
+        },
+        "training": {
+          "beforeFundingUsd": -56.48379644583801,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": 62.27246440651612,
+          "entries": 368,
+          "feeUsd": 34.69541223611713,
+          "full2R": 76,
+          "fullRate": 0.20652173913043478,
+          "fullWilson95": [
+            0.1682961967288472,
+            0.2508112942027753
+          ],
+          "fundingUsd": -0.09236695098852436,
+          "netUsd": -56.57616339682653,
+          "stops": 257,
+          "stressUsd": -70.45057770821937,
+          "targets": 77,
+          "timeExits": 34,
+          "tpRate": 0.20923913043478262,
+          "unknown": 0,
+          "winRate": 0.26358695652173914,
+          "wins": 97
+        }
+      },
+      {
+        "choice": [
+          "reversal",
+          "all",
+          12
+        ],
+        "eligibleRules": 10,
+        "endExclusive": "2026-11-03T00:00+03:00",
+        "start": "2026-10-20T00:00+03:00",
+        "test": {
+          "beforeFundingUsd": -12.559312735266325,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": 18.03611636349798,
+          "entries": 122,
+          "feeUsd": 11.026865455885826,
+          "full2R": 26,
+          "fullRate": 0.21311475409836064,
+          "fullWilson95": [
+            0.14978911098268174,
+            0.2939560416536483
+          ],
+          "fundingUsd": -0.004752531323161922,
+          "netUsd": -12.564065266589488,
+          "stops": 90,
+          "stressUsd": -16.975971255934308,
+          "targets": 26,
+          "timeExits": 6,
+          "tpRate": 0.21311475409836064,
+          "unknown": 0,
+          "winRate": 0.2540983606557377,
+          "wins": 31
+        },
+        "training": {
+          "beforeFundingUsd": -65.91394794788522,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": 71.31276082818884,
+          "entries": 496,
+          "feeUsd": 41.93637944953864,
+          "full2R": 100,
+          "fullRate": 0.20161290322580644,
+          "fullWilson95": [
+            0.16865880771805564,
+            0.2391535872486698
+          ],
+          "fundingUsd": -0.08122300606401328,
+          "netUsd": -65.99517095394924,
+          "stops": 346,
+          "stressUsd": -82.7670596738247,
+          "targets": 101,
+          "timeExits": 49,
+          "tpRate": 0.20362903225806453,
+          "unknown": 0,
+          "winRate": 0.26411290322580644,
+          "wins": 131
+        }
+      },
+      {
+        "choice": [
+          "continuation",
+          "all",
+          12
+        ],
+        "eligibleRules": 10,
+        "endExclusive": "2026-11-17T00:00+03:00",
+        "start": "2026-11-03T00:00+03:00",
+        "test": {
+          "beforeFundingUsd": -9.602161510684509,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": 15.691089057906936,
+          "entries": 92,
+          "feeUsd": 5.996187822654801,
+          "full2R": 21,
+          "fullRate": 0.22826086956521738,
+          "fullWilson95": [
+            0.1544207850299761,
+            0.32388508632442525
+          ],
+          "fundingUsd": 0.10156705503933235,
+          "netUsd": -9.500594455645176,
+          "stops": 67,
+          "stressUsd": -11.89989953172826,
+          "targets": 21,
+          "timeExits": 4,
+          "tpRate": 0.22826086956521738,
+          "unknown": 0,
+          "winRate": 0.2608695652173913,
+          "wins": 24
+        },
+        "training": {
+          "beforeFundingUsd": -49.16114990769326,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": 62.316301267588784,
+          "entries": 382,
+          "feeUsd": 32.60038829981735,
+          "full2R": 89,
+          "fullRate": 0.23298429319371727,
+          "fullWilson95": [
+            0.19337810530750363,
+            0.27790752071104907
+          ],
+          "fundingUsd": 0.07275773306234015,
+          "netUsd": -49.08839217463092,
+          "stops": 274,
+          "stressUsd": -62.13233485678412,
+          "targets": 89,
+          "timeExits": 19,
+          "tpRate": 0.23298429319371727,
+          "unknown": 0,
+          "winRate": 0.2643979057591623,
+          "wins": 101
+        }
+      },
+      {
+        "choice": [
+          "continuation",
+          "all",
+          12
+        ],
+        "eligibleRules": 16,
+        "endExclusive": "2026-12-01T00:00+03:00",
+        "start": "2026-11-17T00:00+03:00",
+        "test": {
+          "beforeFundingUsd": -9.789974133804078,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": 12.804945856146787,
+          "entries": 82,
+          "feeUsd": 4.82070036359981,
+          "full2R": 19,
+          "fullRate": 0.23170731707317074,
+          "fullWilson95": [
+            0.15365345107261638,
+            0.33377455586108484
+          ],
+          "fundingUsd": 0.032466510488962264,
+          "netUsd": -9.757507623315115,
+          "stops": 60,
+          "stressUsd": -11.685794248542791,
+          "targets": 19,
+          "timeExits": 3,
+          "tpRate": 0.23170731707317074,
+          "unknown": 0,
+          "winRate": 0.2682926829268293,
+          "wins": 22
+        },
+        "training": {
+          "beforeFundingUsd": -61.3343298358329,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": 65.46771468773677,
+          "entries": 479,
+          "feeUsd": 37.68993820044403,
+          "full2R": 112,
+          "fullRate": 0.23382045929018788,
+          "fullWilson95": [
+            0.19812512954756528,
+            0.273751361624695
+          ],
+          "fundingUsd": 0.12790485277095998,
+          "netUsd": -61.206424983061936,
+          "stops": 344,
+          "stressUsd": -76.28622416698343,
+          "targets": 112,
+          "timeExits": 23,
+          "tpRate": 0.23382045929018788,
+          "unknown": 0,
+          "winRate": 0.2651356993736952,
+          "wins": 127
+        }
+      },
+      {
+        "choice": [
+          "continuation",
+          "all",
+          12
+        ],
+        "eligibleRules": 18,
+        "endExclusive": "2026-12-15T00:00+03:00",
+        "start": "2026-12-01T00:00+03:00",
+        "test": {
+          "beforeFundingUsd": -7.336890078162526,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": 8.309408125727671,
+          "entries": 70,
+          "feeUsd": 3.0949053870949474,
+          "full2R": 17,
+          "fullRate": 0.24285714285714285,
+          "fullWilson95": [
+            0.1575173261192311,
+            0.3549526095268004
+          ],
+          "fundingUsd": 0.006444146182685256,
+          "netUsd": -7.33044593197984,
+          "stops": 53,
+          "stressUsd": -8.568362185147992,
+          "targets": 17,
+          "timeExits": 0,
+          "tpRate": 0.24285714285714285,
+          "unknown": 0,
+          "winRate": 0.24285714285714285,
+          "wins": 17
+        },
+        "training": {
+          "beforeFundingUsd": -67.66075554958721,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": 72.8323598628833,
+          "entries": 564,
+          "feeUsd": 40.89809847114971,
+          "full2R": 131,
+          "fullRate": 0.2322695035460993,
+          "fullWilson95": [
+            0.19930052352179675,
+            0.2688610201199513
+          ],
+          "fundingUsd": 0.15092429107516345,
+          "netUsd": -67.50983125851204,
+          "stops": 407,
+          "stressUsd": -83.87307574488493,
+          "targets": 131,
+          "timeExits": 26,
+          "tpRate": 0.2322695035460993,
+          "unknown": 0,
+          "winRate": 0.2641843971631206,
+          "wins": 149
+        }
+      },
+      {
+        "choice": [
+          "reversal",
+          "expansion",
+          12
+        ],
+        "eligibleRules": 18,
+        "endExclusive": "2026-12-29T00:00+03:00",
+        "start": "2026-12-15T00:00+03:00",
+        "test": {
+          "beforeFundingUsd": -2.9656458002774344,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": 3.1795763372545878,
+          "entries": 21,
+          "feeUsd": 0.9497569505989264,
+          "full2R": 4,
+          "fullRate": 0.19047619047619047,
+          "fullWilson95": [
+            0.07667440615177301,
+            0.40000986539273287
+          ],
+          "fundingUsd": -0.003986365518753395,
+          "netUsd": -2.9696321657961877,
+          "stops": 17,
+          "stressUsd": -3.3494802040071816,
+          "targets": 4,
+          "timeExits": 0,
+          "tpRate": 0.19047619047619047,
+          "unknown": 0,
+          "winRate": 0.19047619047619047,
+          "wins": 4
+        },
+        "training": {
+          "beforeFundingUsd": -24.239538290610334,
+          "beyondRisk": 0,
+          "closedDrawdownUsd": 38.567751724854496,
+          "entries": 259,
+          "feeUsd": 24.685336978471504,
+          "full2R": 70,
+          "fullRate": 0.2702702702702703,
+          "fullWilson95": [
+            0.21983355291112155,
+            0.3274222848253708
+          ],
+          "fundingUsd": 0.05530004169544869,
+          "netUsd": -24.184238248914884,
+          "stops": 177,
+          "stressUsd": -34.055745174378835,
+          "targets": 70,
+          "timeExits": 12,
+          "tpRate": 0.2702702702702703,
+          "unknown": 0,
+          "winRate": 0.305019305019305,
+          "wins": 79
+        }
+      }
+    ],
+    "productionApproved": false,
+    "reportSha256": "e0edd9e357efd3c211d2a03d9e152b067906a184cf499763c1f7fc4699905ff8",
+    "sumKnownR": -113.98192772560891
+  },
+  "notes": [
+    "Separate simulation ledgers. Walk reuses dates. Do not sum across studies.",
+    "No exchange account or live orders. All price levels before simulated slippage.",
+    "Dates in Moscow, end excluded. Earlier periods have reduced independent timeframe coverage.",
+    "Aggregate net and drawdown null with unknown outcomes. Wilson intervals are descriptive."
+  ]
+}
