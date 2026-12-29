@@ -1,0 +1,543 @@
+{
+  "balances": {
+    "BTC": 25.0,
+    "ETH": 25.0,
+    "SOL": 25.0,
+    "ZEC": 25.0
+  },
+  "cacheChunks": 324,
+  "cacheManifestSha256": "152533d43d60394a795fa2a1e85764a5ed594bd3bae7ad01c5999f170717c8ff",
+  "coinPassed": {
+    "BTC": false,
+    "ETH": false,
+    "SOL": false,
+    "ZEC": false
+  },
+  "dataRecovery": [
+    {
+      "coin": "ZEC",
+      "original": "OHLC mismatch ZEC 1797318000000 300000 30",
+      "retry": "OHLC mismatch ZEC 1797318000000 300000 30",
+      "start": 1797318000000,
+      "status": "unresolved"
+    },
+    {
+      "coin": "BTC",
+      "original": "OHLC mismatch BTC 1797825600000 300000 20",
+      "retry": "OHLC mismatch BTC 1797825600000 300000 20",
+      "start": 1797825600000,
+      "status": "unresolved"
+    },
+    {
+      "coin": "ETH",
+      "original": "OHLC mismatch ETH 1797825600000 900000 15",
+      "retry": "OHLC mismatch ETH 1797825600000 900000 15",
+      "start": 1797825600000,
+      "status": "unresolved"
+    }
+  ],
+  "end": 1798491600000,
+  "fullReportSha256": "c4a262a9e1801accde4720e7044092ccb2b48d2dd8220ae831bea7ebace35379",
+  "holdout": {
+    "ambiguous": 0,
+    "blocked": 0,
+    "closed": 0,
+    "entries": 0,
+    "hours": 1344,
+    "losses": 0,
+    "meanR": null,
+    "missing": 3,
+    "netUsd": 0,
+    "noEntry": 0,
+    "plans": 0,
+    "stops": 0,
+    "targets": 0,
+    "timeExits": 0,
+    "tpRate": null,
+    "tpRateWilson95": null,
+    "verifiedSlots": 1341,
+    "wait": 1341,
+    "winRate": null,
+    "wins": 0
+  },
+  "holdoutMissing": [
+    {
+      "coin": "ZEC",
+      "reason": "OHLC mismatch ZEC 1797318000000 300000 30",
+      "start": 1797318000000
+    },
+    {
+      "coin": "BTC",
+      "reason": "OHLC mismatch BTC 1797825600000 300000 20",
+      "start": 1797825600000
+    },
+    {
+      "coin": "ETH",
+      "reason": "OHLC mismatch ETH 1797825600000 900000 15",
+      "start": 1797825600000
+    }
+  ],
+  "holdoutSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "mode": "historical_only",
+  "parameters": {
+    "cutoffMs": 900000,
+    "fee": 0.0005,
+    "goal": 0.6,
+    "initialSleeve": 25.0,
+    "lastConfirmationMinute": 20,
+    "leadMs": 90000,
+    "leverage": 10,
+    "marginShare": 0.8,
+    "maxChaseATR": 0.15,
+    "maxStopFraction": 0.05,
+    "maxTargetATR": 1.5,
+    "minStopFraction": 0.0015,
+    "minimumCoinEntries": 20,
+    "minimumTestEntries": 100,
+    "neighbors": 50,
+    "riskCap": 1.0,
+    "setups": [
+      "breakout",
+      "sweep_reclaim"
+    ],
+    "slippage": 0.0002,
+    "stopATR": 0.3,
+    "targetR": 2.0,
+    "window": 200
+  },
+  "passed": false,
+  "perCoin": {
+    "BTC": {
+      "ambiguous": 0,
+      "closed": 0,
+      "entries": 0,
+      "hours": 336,
+      "losses": 0,
+      "meanR": null,
+      "missing": 1,
+      "netUsd": 0,
+      "noEntry": 0,
+      "plans": 0,
+      "stops": 0,
+      "targets": 0,
+      "timeExits": 0,
+      "tpRate": null,
+      "tpRateWilson95": null,
+      "verifiedSlots": 335,
+      "wait": 335,
+      "winRate": null,
+      "wins": 0
+    },
+    "ETH": {
+      "ambiguous": 0,
+      "closed": 0,
+      "entries": 0,
+      "hours": 336,
+      "losses": 0,
+      "meanR": null,
+      "missing": 1,
+      "netUsd": 0,
+      "noEntry": 0,
+      "plans": 0,
+      "stops": 0,
+      "targets": 0,
+      "timeExits": 0,
+      "tpRate": null,
+      "tpRateWilson95": null,
+      "verifiedSlots": 335,
+      "wait": 335,
+      "winRate": null,
+      "wins": 0
+    },
+    "SOL": {
+      "ambiguous": 0,
+      "closed": 0,
+      "entries": 0,
+      "hours": 336,
+      "losses": 0,
+      "meanR": null,
+      "missing": 0,
+      "netUsd": 0,
+      "noEntry": 0,
+      "plans": 0,
+      "stops": 0,
+      "targets": 0,
+      "timeExits": 0,
+      "tpRate": null,
+      "tpRateWilson95": null,
+      "verifiedSlots": 336,
+      "wait": 336,
+      "winRate": null,
+      "wins": 0
+    },
+    "ZEC": {
+      "ambiguous": 0,
+      "closed": 0,
+      "entries": 0,
+      "hours": 336,
+      "losses": 0,
+      "meanR": null,
+      "missing": 1,
+      "netUsd": 0,
+      "noEntry": 0,
+      "plans": 0,
+      "stops": 0,
+      "targets": 0,
+      "timeExits": 0,
+      "tpRate": null,
+      "tpRateWilson95": null,
+      "verifiedSlots": 335,
+      "wait": 335,
+      "winRate": null,
+      "wins": 0
+    }
+  },
+  "perSetup": {
+    "breakout": {
+      "ambiguous": 0,
+      "closed": 0,
+      "entries": 0,
+      "losses": 0,
+      "meanR": null,
+      "netUsd": 0,
+      "noEntry": 0,
+      "plans": 0,
+      "stops": 0,
+      "targets": 0,
+      "timeExits": 0,
+      "tpRate": null,
+      "tpRateWilson95": null,
+      "winRate": null,
+      "wins": 0
+    },
+    "sweep_reclaim": {
+      "ambiguous": 0,
+      "closed": 0,
+      "entries": 0,
+      "losses": 0,
+      "meanR": null,
+      "netUsd": 0,
+      "noEntry": 0,
+      "plans": 0,
+      "stops": 0,
+      "targets": 0,
+      "timeExits": 0,
+      "tpRate": null,
+      "tpRateWilson95": null,
+      "winRate": null,
+      "wins": 0
+    }
+  },
+  "perSide": {
+    "LONG": {
+      "ambiguous": 0,
+      "closed": 0,
+      "entries": 0,
+      "losses": 0,
+      "meanR": null,
+      "netUsd": 0,
+      "noEntry": 0,
+      "plans": 0,
+      "stops": 0,
+      "targets": 0,
+      "timeExits": 0,
+      "tpRate": null,
+      "tpRateWilson95": null,
+      "winRate": null,
+      "wins": 0
+    },
+    "SHORT": {
+      "ambiguous": 0,
+      "closed": 0,
+      "entries": 0,
+      "losses": 0,
+      "meanR": null,
+      "netUsd": 0,
+      "noEntry": 0,
+      "plans": 0,
+      "stops": 0,
+      "targets": 0,
+      "timeExits": 0,
+      "tpRate": null,
+      "tpRateWilson95": null,
+      "winRate": null,
+      "wins": 0
+    }
+  },
+  "scriptBlobs": {
+    "scripts/check_strategy_v4.py": "5f8562f515ca7cd16e4f68cad7b7b9be84b74295",
+    "scripts/strategy_v4.py": "764d061179235c0408248c9b39be5dc69cff48d9",
+    "tests/test_strategy_v4.py": "93658ef5fcac3144a2d44d00ba466c8dd41ddca2"
+  },
+  "source": "BingX USDT perp H1/M15/M5/M1",
+  "split": 1797282000000,
+  "testCount": 75,
+  "trainStart": 1794862800000,
+  "trainingCohorts": {
+    "BTC/LONG/breakout": {
+      "entries": 32,
+      "targets": 1,
+      "tpRate": 0.03125
+    },
+    "BTC/LONG/sweep_reclaim": {
+      "entries": 41,
+      "targets": 1,
+      "tpRate": 0.024390243902439025
+    },
+    "BTC/SHORT/breakout": {
+      "entries": 49,
+      "targets": 1,
+      "tpRate": 0.02040816326530612
+    },
+    "BTC/SHORT/sweep_reclaim": {
+      "entries": 33,
+      "targets": 1,
+      "tpRate": 0.030303030303030304
+    },
+    "ETH/LONG/breakout": {
+      "entries": 38,
+      "targets": 1,
+      "tpRate": 0.02631578947368421
+    },
+    "ETH/LONG/sweep_reclaim": {
+      "entries": 39,
+      "targets": 5,
+      "tpRate": 0.1282051282051282
+    },
+    "ETH/SHORT/breakout": {
+      "entries": 42,
+      "targets": 1,
+      "tpRate": 0.023809523809523808
+    },
+    "ETH/SHORT/sweep_reclaim": {
+      "entries": 36,
+      "targets": 1,
+      "tpRate": 0.027777777777777776
+    },
+    "SOL/LONG/breakout": {
+      "entries": 32,
+      "targets": 1,
+      "tpRate": 0.03125
+    },
+    "SOL/LONG/sweep_reclaim": {
+      "entries": 49,
+      "targets": 3,
+      "tpRate": 0.061224489795918366
+    },
+    "SOL/SHORT/breakout": {
+      "entries": 44,
+      "targets": 5,
+      "tpRate": 0.11363636363636363
+    },
+    "SOL/SHORT/sweep_reclaim": {
+      "entries": 47,
+      "targets": 2,
+      "tpRate": 0.0425531914893617
+    },
+    "ZEC/LONG/breakout": {
+      "entries": 40,
+      "targets": 3,
+      "tpRate": 0.075
+    },
+    "ZEC/LONG/sweep_reclaim": {
+      "entries": 48,
+      "targets": 2,
+      "tpRate": 0.041666666666666664
+    },
+    "ZEC/SHORT/breakout": {
+      "entries": 48,
+      "targets": 4,
+      "tpRate": 0.08333333333333333
+    },
+    "ZEC/SHORT/sweep_reclaim": {
+      "entries": 40,
+      "targets": 3,
+      "tpRate": 0.075
+    }
+  },
+  "trainingEntries": 658,
+  "trainingMissing": [],
+  "trainingSha256": "e48aa080e958f3ccf7aad8b0c647f27d58b713054095418fcb1ba59182cdc577",
+  "trainingVerifiedSlots": 2688,
+  "ungatedHypothetical": {
+    "all": {
+      "ambiguous": 0,
+      "closed": 302,
+      "entries": 302,
+      "losses": 190,
+      "meanR": -0.1770709751080801,
+      "noEntry": 4543,
+      "plans": 4845,
+      "stops": 112,
+      "targets": 17,
+      "timeExits": 173,
+      "tpRate": 0.056291390728476824,
+      "tpRateWilson95": [
+        0.035438913045486534,
+        0.08829049459559304
+      ],
+      "winRate": 0.3708609271523179,
+      "wins": 112
+    },
+    "byCoin": {
+      "BTC": {
+        "ambiguous": 0,
+        "closed": 76,
+        "entries": 76,
+        "losses": 48,
+        "meanR": -0.24721068719985256,
+        "noEntry": 1020,
+        "plans": 1096,
+        "stops": 30,
+        "targets": 3,
+        "timeExits": 43,
+        "tpRate": 0.039473684210526314,
+        "tpRateWilson95": [
+          0.013514390129808602,
+          0.10974967271462335
+        ],
+        "winRate": 0.3684210526315789,
+        "wins": 28
+      },
+      "ETH": {
+        "ambiguous": 0,
+        "closed": 73,
+        "entries": 73,
+        "losses": 46,
+        "meanR": -0.09492470199858455,
+        "noEntry": 1145,
+        "plans": 1218,
+        "stops": 27,
+        "targets": 7,
+        "timeExits": 39,
+        "tpRate": 0.0958904109589041,
+        "tpRateWilson95": [
+          0.04722835432935106,
+          0.18495837785738106
+        ],
+        "winRate": 0.3698630136986301,
+        "wins": 27
+      },
+      "SOL": {
+        "ambiguous": 0,
+        "closed": 79,
+        "entries": 79,
+        "losses": 53,
+        "meanR": -0.28808275797914995,
+        "noEntry": 1112,
+        "plans": 1191,
+        "stops": 33,
+        "targets": 2,
+        "timeExits": 44,
+        "tpRate": 0.02531645569620253,
+        "tpRateWilson95": [
+          0.006970221164761904,
+          0.08768753532473128
+        ],
+        "winRate": 0.3291139240506329,
+        "wins": 26
+      },
+      "ZEC": {
+        "ambiguous": 0,
+        "closed": 74,
+        "entries": 74,
+        "losses": 43,
+        "meanR": -0.06755920444867394,
+        "noEntry": 1266,
+        "plans": 1340,
+        "stops": 22,
+        "targets": 5,
+        "timeExits": 47,
+        "tpRate": 0.06756756756756757,
+        "tpRateWilson95": [
+          0.029203655548562038,
+          0.14861386104924684
+        ],
+        "winRate": 0.4189189189189189,
+        "wins": 31
+      }
+    },
+    "bySetup": {
+      "breakout": {
+        "ambiguous": 0,
+        "closed": 151,
+        "entries": 151,
+        "losses": 99,
+        "meanR": -0.17928455504522137,
+        "noEntry": 2271,
+        "plans": 2422,
+        "stops": 57,
+        "targets": 13,
+        "timeExits": 81,
+        "tpRate": 0.08609271523178808,
+        "tpRateWilson95": [
+          0.051001900671616,
+          0.1417215018248707
+        ],
+        "winRate": 0.3443708609271523,
+        "wins": 52
+      },
+      "sweep_reclaim": {
+        "ambiguous": 0,
+        "closed": 151,
+        "entries": 151,
+        "losses": 91,
+        "meanR": -0.1748573951709388,
+        "noEntry": 2272,
+        "plans": 2423,
+        "stops": 55,
+        "targets": 4,
+        "timeExits": 92,
+        "tpRate": 0.026490066225165563,
+        "tpRateWilson95": [
+          0.01034846284679537,
+          0.06612710960918544
+        ],
+        "winRate": 0.3973509933774834,
+        "wins": 60
+      }
+    },
+    "bySide": {
+      "LONG": {
+        "ambiguous": 0,
+        "closed": 149,
+        "entries": 149,
+        "losses": 92,
+        "meanR": -0.11713099297391512,
+        "noEntry": 2273,
+        "plans": 2422,
+        "stops": 47,
+        "targets": 10,
+        "timeExits": 92,
+        "tpRate": 0.06711409395973154,
+        "tpRateWilson95": [
+          0.03685994200127166,
+          0.11912900341672975
+        ],
+        "winRate": 0.3825503355704698,
+        "wins": 57
+      },
+      "SHORT": {
+        "ambiguous": 0,
+        "closed": 153,
+        "entries": 153,
+        "losses": 98,
+        "meanR": -0.23544389888579628,
+        "noEntry": 2270,
+        "plans": 2423,
+        "stops": 65,
+        "targets": 7,
+        "timeExits": 81,
+        "tpRate": 0.0457516339869281,
+        "tpRateWilson95": [
+          0.022335930569900464,
+          0.0914196036761159
+        ],
+        "winRate": 0.35947712418300654,
+        "wins": 55
+      }
+    }
+  },
+  "validationNote": "Failed goal. All 16 training cohorts had fewer than 50 entries; no eligible holdout plans. Unfiltered diagnostics are overlapping hypothetical entries, not a simultaneous P&L account.",
+  "version": "h1-outcome-2r-v4.0"
+}
