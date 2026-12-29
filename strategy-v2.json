@@ -694,6 +694,167 @@
       "start": 1798545600000,
       "takerBuyShare": 0.3999047580434863
     },
+    "BTC-1798549200000": {
+      "asOf": 1798545600000,
+      "atr": 365.05,
+      "btcTrend": "SHORT",
+      "candidate": "SHORT",
+      "coin": "BTC",
+      "correlation": 1.0,
+      "direction": "WAIT",
+      "features": {
+        "atr": 365.05,
+        "change6h": -0.0154106,
+        "close": 48262.9,
+        "ema20": 48683.734569,
+        "ema50": 48832.146619,
+        "pattern": "sweepLow",
+        "priorHigh": 49280.5,
+        "priorLow": 48210.8,
+        "relativeVolume": 1.295,
+        "rsi": 38.01
+      },
+      "issuedAt": 1798548001712,
+      "marketEvidence": {
+        "book": {
+          "ask": 48351.7,
+          "askUsdt": 63202261.83,
+          "bid": 48351.6,
+          "bidUsdt": 68164509.17,
+          "spreadBps": 0.020682,
+          "time": 1798547999689
+        },
+        "coinglass": {
+          "change24h": -0.0022,
+          "liquidated24hUsd": 67520000.0,
+          "liquidatedLongUsd": 32890000.0,
+          "liquidatedShortUsd": 34630000.0,
+          "openInterestUsd": 35370000000.0,
+          "time": 1798547640000,
+          "volume24hUsd": 48960000000.0,
+          "weightedFunding": 1e-06
+        },
+        "crypto": [
+          {
+            "coins": [
+              "BTC"
+            ],
+            "source": "Cointelegraph",
+            "time": 1798546314000,
+            "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+            "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+          },
+          {
+            "coins": [
+              "BTC"
+            ],
+            "source": "CoinDesk",
+            "time": 1798542928000,
+            "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
+            "url": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin"
+          },
+          {
+            "coins": [
+              "BTC"
+            ],
+            "source": "Cointelegraph",
+            "time": 1798542020000,
+            "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
+            "url": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+          }
+        ],
+        "fundingBingx": {
+          "rate": 3.42e-05,
+          "time": 1798531200000
+        },
+        "macro": {
+          "checkedAt": 1798547998310,
+          "events": [],
+          "failed": [],
+          "headlines": [
+            {
+              "firstSeen": 1798547995156,
+              "kind": "media",
+              "published": 1798546022000,
+              "source": "Financial Times",
+              "title": "World leaders intensify condemnation of US strikes on Cuba",
+              "topic": "Политика и конфликты",
+              "url": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd"
+            },
+            {
+              "firstSeen": 1798547993978,
+              "kind": "media",
+              "published": 1798545813000,
+              "source": "CNBC · мир",
+              "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+              "topic": "Рынки",
+              "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html"
+            },
+            {
+              "firstSeen": 1798547998308,
+              "kind": "media",
+              "published": 1798544198000,
+              "source": "Al Jazeera",
+              "title": "In Miami, US strikes on Cuba draw mixed emotions",
+              "topic": "Политика и конфликты",
+              "url": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions"
+            },
+            {
+              "firstSeen": 1798547998308,
+              "kind": "media",
+              "published": 1798543383000,
+              "source": "Al Jazeera",
+              "title": "Britain cannot support US strike on Cuba, Foreign Secretary says",
+              "topic": "Политика и конфликты",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says"
+            },
+            {
+              "firstSeen": 1798547993978,
+              "kind": "media",
+              "published": 1798542310000,
+              "source": "CNBC · мир",
+              "title": "Markets shrug off U.S. strike on Cuba",
+              "topic": "Политика и конфликты",
+              "url": "https://www.cnbc.com/2026/12/29/cuba-strike-markets-muted-trump.html"
+            },
+            {
+              "firstSeen": 1798547993978,
+              "kind": "media",
+              "published": 1798541171000,
+              "source": "CNBC · мир",
+              "title": "S&P 500 futures are lower after major averages kick off final trading week of 2026 on a losing note: Live updates",
+              "topic": "Рынки",
+              "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+            }
+          ],
+          "newsFailed": [
+            "Новости ООН"
+          ],
+          "recentOfficial": []
+        },
+        "oiBinance": {
+          "change1h": 0.0018580976387274628,
+          "time": 1798547400000,
+          "usd": 5787960495.365978
+        }
+      },
+      "previousRule": "SHORT",
+      "reasons": [
+        "structure",
+        "flow",
+        "cost"
+      ],
+      "reference": {
+        "entry": 48262.9,
+        "netRR": 1.2933,
+        "stop": 48482.0,
+        "target": 47824.7,
+        "targetNet": 0.0076873318
+      },
+      "relativeTurnover": 0.9401393134136332,
+      "start": 1798549200000,
+      "takerBuyShare": 0.5553191433288072
+    },
     "ETH-1798531200000": {
       "asOf": 1798527600000,
       "atr": 11.617857,
@@ -1323,6 +1484,137 @@
       "start": 1798545600000,
       "takerBuyShare": 0.44816666473136796
     },
+    "ETH-1798549200000": {
+      "asOf": 1798545600000,
+      "atr": 13.193571,
+      "btcTrend": "SHORT",
+      "candidate": "SHORT",
+      "coin": "ETH",
+      "correlation": 0.9221289511964887,
+      "direction": "WAIT",
+      "features": {
+        "atr": 13.193571,
+        "change6h": -0.0184145,
+        "close": 1547.98,
+        "ema20": 1560.042305,
+        "ema50": 1562.86536,
+        "pattern": "range",
+        "priorHigh": 1586.48,
+        "priorLow": 1539.4,
+        "relativeVolume": 0.625,
+        "rsi": 41.15
+      },
+      "issuedAt": 1798548001712,
+      "marketEvidence": {
+        "book": {
+          "ask": 1549.35,
+          "askUsdt": 28773712.5,
+          "bid": 1549.34,
+          "bidUsdt": 29526494.38,
+          "spreadBps": 0.064543,
+          "time": 1798547999644
+        },
+        "coinglass": {
+          "change24h": -0.0033,
+          "liquidated24hUsd": 40610000.0,
+          "liquidatedLongUsd": 15590000.0,
+          "liquidatedShortUsd": 25020000.0,
+          "openInterestUsd": 19460000000.0,
+          "time": 1798547880000,
+          "volume24hUsd": 23360000000.0,
+          "weightedFunding": 4.7999999999999994e-05
+        },
+        "crypto": [],
+        "fundingBingx": {
+          "rate": 5e-05,
+          "time": 1798531200000
+        },
+        "macro": {
+          "checkedAt": 1798547998310,
+          "events": [],
+          "failed": [],
+          "headlines": [
+            {
+              "firstSeen": 1798547995156,
+              "kind": "media",
+              "published": 1798546022000,
+              "source": "Financial Times",
+              "title": "World leaders intensify condemnation of US strikes on Cuba",
+              "topic": "Политика и конфликты",
+              "url": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd"
+            },
+            {
+              "firstSeen": 1798547993978,
+              "kind": "media",
+              "published": 1798545813000,
+              "source": "CNBC · мир",
+              "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+              "topic": "Рынки",
+              "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html"
+            },
+            {
+              "firstSeen": 1798547998308,
+              "kind": "media",
+              "published": 1798544198000,
+              "source": "Al Jazeera",
+              "title": "In Miami, US strikes on Cuba draw mixed emotions",
+              "topic": "Политика и конфликты",
+              "url": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions"
+            },
+            {
+              "firstSeen": 1798547998308,
+              "kind": "media",
+              "published": 1798543383000,
+              "source": "Al Jazeera",
+              "title": "Britain cannot support US strike on Cuba, Foreign Secretary says",
+              "topic": "Политика и конфликты",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says"
+            },
+            {
+              "firstSeen": 1798547993978,
+              "kind": "media",
+              "published": 1798542310000,
+              "source": "CNBC · мир",
+              "title": "Markets shrug off U.S. strike on Cuba",
+              "topic": "Политика и конфликты",
+              "url": "https://www.cnbc.com/2026/12/29/cuba-strike-markets-muted-trump.html"
+            },
+            {
+              "firstSeen": 1798547993978,
+              "kind": "media",
+              "published": 1798541171000,
+              "source": "CNBC · мир",
+              "title": "S&P 500 futures are lower after major averages kick off final trading week of 2026 on a losing note: Live updates",
+              "topic": "Рынки",
+              "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+            }
+          ],
+          "newsFailed": [
+            "Новости ООН"
+          ],
+          "recentOfficial": []
+        },
+        "oiBinance": {
+          "change1h": 0.0008514998527455742,
+          "time": 1798547400000,
+          "usd": 4376007130.2878685
+        }
+      },
+      "previousRule": "SHORT",
+      "reasons": [
+        "cost"
+      ],
+      "reference": {
+        "entry": 1547.98,
+        "netRR": 1.3558,
+        "stop": 1555.9,
+        "target": 1532.14,
+        "targetNet": 0.0088416226
+      },
+      "relativeTurnover": 0.9459198110370132,
+      "start": 1798549200000,
+      "takerBuyShare": 0.4871037360926423
+    },
     "SOL-1798531200000": {
       "asOf": 1798527600000,
       "atr": 0.4365,
@@ -1947,6 +2239,138 @@
       "start": 1798545600000,
       "takerBuyShare": 0.46558278741854187
     },
+    "SOL-1798549200000": {
+      "asOf": 1798545600000,
+      "atr": 0.459143,
+      "btcTrend": "SHORT",
+      "candidate": "SHORT",
+      "coin": "SOL",
+      "correlation": 0.8936510870655977,
+      "direction": "WAIT",
+      "features": {
+        "atr": 0.459143,
+        "change6h": -0.0101805,
+        "close": 59.503,
+        "ema20": 59.659521,
+        "ema50": 59.682137,
+        "pattern": "range",
+        "priorHigh": 60.444,
+        "priorLow": 58.921,
+        "relativeVolume": 1.418,
+        "rsi": 47.4
+      },
+      "issuedAt": 1798548001712,
+      "marketEvidence": {
+        "book": {
+          "ask": 59.575,
+          "askUsdt": 3638663.24,
+          "bid": 59.574,
+          "bidUsdt": 5009789.69,
+          "spreadBps": 0.167857,
+          "time": 1798547999635
+        },
+        "coinglass": {
+          "change24h": 0.026099999999999998,
+          "liquidated24hUsd": 2730000.0,
+          "liquidatedLongUsd": 983860.0,
+          "liquidatedShortUsd": 1750000.0,
+          "openInterestUsd": 3600000000.0,
+          "time": 1798547640000,
+          "volume24hUsd": 4030000000.0000005,
+          "weightedFunding": 8.7e-05
+        },
+        "crypto": [],
+        "fundingBingx": {
+          "rate": 0.0001,
+          "time": 1798531200000
+        },
+        "macro": {
+          "checkedAt": 1798547998310,
+          "events": [],
+          "failed": [],
+          "headlines": [
+            {
+              "firstSeen": 1798547995156,
+              "kind": "media",
+              "published": 1798546022000,
+              "source": "Financial Times",
+              "title": "World leaders intensify condemnation of US strikes on Cuba",
+              "topic": "Политика и конфликты",
+              "url": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd"
+            },
+            {
+              "firstSeen": 1798547993978,
+              "kind": "media",
+              "published": 1798545813000,
+              "source": "CNBC · мир",
+              "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+              "topic": "Рынки",
+              "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html"
+            },
+            {
+              "firstSeen": 1798547998308,
+              "kind": "media",
+              "published": 1798544198000,
+              "source": "Al Jazeera",
+              "title": "In Miami, US strikes on Cuba draw mixed emotions",
+              "topic": "Политика и конфликты",
+              "url": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions"
+            },
+            {
+              "firstSeen": 1798547998308,
+              "kind": "media",
+              "published": 1798543383000,
+              "source": "Al Jazeera",
+              "title": "Britain cannot support US strike on Cuba, Foreign Secretary says",
+              "topic": "Политика и конфликты",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says"
+            },
+            {
+              "firstSeen": 1798547993978,
+              "kind": "media",
+              "published": 1798542310000,
+              "source": "CNBC · мир",
+              "title": "Markets shrug off U.S. strike on Cuba",
+              "topic": "Политика и конфликты",
+              "url": "https://www.cnbc.com/2026/12/29/cuba-strike-markets-muted-trump.html"
+            },
+            {
+              "firstSeen": 1798547993978,
+              "kind": "media",
+              "published": 1798541171000,
+              "source": "CNBC · мир",
+              "title": "S&P 500 futures are lower after major averages kick off final trading week of 2026 on a losing note: Live updates",
+              "topic": "Рынки",
+              "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+            }
+          ],
+          "newsFailed": [
+            "Новости ООН"
+          ],
+          "recentOfficial": []
+        },
+        "oiBinance": {
+          "change1h": 0.0008548042923306465,
+          "time": 1798547400000,
+          "usd": 584839730.7688
+        }
+      },
+      "previousRule": "SHORT",
+      "reasons": [
+        "flow",
+        "cost"
+      ],
+      "reference": {
+        "entry": 59.503,
+        "netRR": 1.3048,
+        "stop": 59.779,
+        "target": 58.951,
+        "targetNet": 0.0078849149
+      },
+      "relativeTurnover": 0.9142774072414422,
+      "start": 1798549200000,
+      "takerBuyShare": 0.5368229904151597
+    },
     "ZEC-1798531200000": {
       "asOf": 1798527600000,
       "atr": 10.46,
@@ -2560,6 +2984,131 @@
       "relativeTurnover": 0.6233262280962804,
       "start": 1798545600000,
       "takerBuyShare": 0.5085146913903692
+    },
+    "ZEC-1798549200000": {
+      "asOf": 1798545600000,
+      "atr": 9.327143,
+      "btcTrend": "SHORT",
+      "candidate": "WAIT",
+      "coin": "ZEC",
+      "correlation": 0.7512738689905094,
+      "direction": "WAIT",
+      "features": {
+        "atr": 9.327143,
+        "change6h": -0.0139657,
+        "close": 813.36,
+        "ema20": 811.884608,
+        "ema50": 804.996237,
+        "pattern": "range",
+        "priorHigh": 832.42,
+        "priorLow": 791.27,
+        "relativeVolume": 0.558,
+        "rsi": 53.27
+      },
+      "issuedAt": 1798548001712,
+      "marketEvidence": {
+        "book": {
+          "ask": 820.93,
+          "askUsdt": 598222.01,
+          "bid": 820.92,
+          "bidUsdt": 1967975.21,
+          "spreadBps": 0.121814,
+          "time": 1798547999682
+        },
+        "coinglass": {
+          "change24h": 0.1097,
+          "liquidated24hUsd": 5340000.0,
+          "liquidatedLongUsd": 1370000.0,
+          "liquidatedShortUsd": 3960000.0,
+          "openInterestUsd": 1840000000.0,
+          "time": 1798547700000,
+          "volume24hUsd": 4080000000.0,
+          "weightedFunding": 7.5e-05
+        },
+        "crypto": [],
+        "fundingBingx": {
+          "rate": 8e-05,
+          "time": 1798531200000
+        },
+        "macro": {
+          "checkedAt": 1798547998310,
+          "events": [],
+          "failed": [],
+          "headlines": [
+            {
+              "firstSeen": 1798547995156,
+              "kind": "media",
+              "published": 1798546022000,
+              "source": "Financial Times",
+              "title": "World leaders intensify condemnation of US strikes on Cuba",
+              "topic": "Политика и конфликты",
+              "url": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd"
+            },
+            {
+              "firstSeen": 1798547993978,
+              "kind": "media",
+              "published": 1798545813000,
+              "source": "CNBC · мир",
+              "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+              "topic": "Рынки",
+              "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html"
+            },
+            {
+              "firstSeen": 1798547998308,
+              "kind": "media",
+              "published": 1798544198000,
+              "source": "Al Jazeera",
+              "title": "In Miami, US strikes on Cuba draw mixed emotions",
+              "topic": "Политика и конфликты",
+              "url": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions"
+            },
+            {
+              "firstSeen": 1798547998308,
+              "kind": "media",
+              "published": 1798543383000,
+              "source": "Al Jazeera",
+              "title": "Britain cannot support US strike on Cuba, Foreign Secretary says",
+              "topic": "Политика и конфликты",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says"
+            },
+            {
+              "firstSeen": 1798547993978,
+              "kind": "media",
+              "published": 1798542310000,
+              "source": "CNBC · мир",
+              "title": "Markets shrug off U.S. strike on Cuba",
+              "topic": "Политика и конфликты",
+              "url": "https://www.cnbc.com/2026/12/29/cuba-strike-markets-muted-trump.html"
+            },
+            {
+              "firstSeen": 1798547993978,
+              "kind": "media",
+              "published": 1798541171000,
+              "source": "CNBC · мир",
+              "title": "S&P 500 futures are lower after major averages kick off final trading week of 2026 on a losing note: Live updates",
+              "topic": "Рынки",
+              "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+            }
+          ],
+          "newsFailed": [
+            "Новости ООН"
+          ],
+          "recentOfficial": []
+        },
+        "oiBinance": {
+          "change1h": 0.000535665689559206,
+          "time": 1798547400000,
+          "usd": 424705681.77805597
+        }
+      },
+      "previousRule": "LONG",
+      "reasons": [
+        "trend"
+      ],
+      "reference": null,
+      "relativeTurnover": 0.6084330468688463,
+      "start": 1798549200000,
+      "takerBuyShare": 0.5436472256893423
     }
   },
   "end": 1798556400000,
@@ -2615,6 +3164,23 @@
       "verifiedAt": 1798544913923,
       "verifiedMinutes": 60
     },
+    "BTC-1798542000000": {
+      "actual": "SHORT",
+      "close": 48262.9,
+      "high": 48438.8,
+      "hit": null,
+      "low": 48151.8,
+      "open": 48299.3,
+      "position": {
+        "net": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "verified15m": 4,
+      "verified5m": 12,
+      "verifiedAt": 1798548003400,
+      "verifiedMinutes": 60
+    },
     "ETH-1798531200000": {
       "actual": "LONG",
       "close": 1559.76,
@@ -2664,6 +3230,23 @@
       "verified15m": 4,
       "verified5m": 12,
       "verifiedAt": 1798544917406,
+      "verifiedMinutes": 60
+    },
+    "ETH-1798542000000": {
+      "actual": "SHORT",
+      "close": 1547.98,
+      "high": 1553.35,
+      "hit": null,
+      "low": 1544.44,
+      "open": 1548.22,
+      "position": {
+        "net": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "verified15m": 4,
+      "verified5m": 12,
+      "verifiedAt": 1798548005518,
       "verifiedMinutes": 60
     },
     "SOL-1798531200000": {
@@ -2717,6 +3300,23 @@
       "verifiedAt": 1798544920573,
       "verifiedMinutes": 60
     },
+    "SOL-1798542000000": {
+      "actual": "LONG",
+      "close": 59.503,
+      "high": 59.698,
+      "hit": null,
+      "low": 59.31,
+      "open": 59.425,
+      "position": {
+        "net": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "verified15m": 4,
+      "verified5m": 12,
+      "verifiedAt": 1798548007225,
+      "verifiedMinutes": 60
+    },
     "ZEC-1798531200000": {
       "actual": "LONG",
       "close": 819.22,
@@ -2767,27 +3367,44 @@
       "verified5m": 12,
       "verifiedAt": 1798544924539,
       "verifiedMinutes": 60
+    },
+    "ZEC-1798542000000": {
+      "actual": "SHORT",
+      "close": 813.36,
+      "high": 817.3,
+      "hit": null,
+      "low": 810.4,
+      "open": 814.63,
+      "position": {
+        "net": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "verified15m": 4,
+      "verified5m": 12,
+      "verifiedAt": 1798548008989,
+      "verifiedMinutes": 60
     }
   },
   "start": 1798531200000,
   "summary": {
-    "alwaysLong": 4,
+    "alwaysLong": 5,
     "alwaysLongOnSignals": 0,
-    "alwaysShort": 8,
+    "alwaysShort": 11,
     "alwaysShortOnSignals": 0,
     "ambiguous": 0,
     "closed": 0,
     "directional": 0,
     "hits": 0,
-    "issued": 20,
+    "issued": 24,
     "meanPerPlanPct": 0.0,
     "missing": 0,
     "noEntry": 0,
     "pending": 0,
-    "verified": 12,
-    "wait": 20,
+    "verified": 16,
+    "wait": 24,
     "wins": 0
   },
-  "updatedAt": 1798544927975,
+  "updatedAt": 1798548010803,
   "version": "trend-confirm-v2.0"
 }
