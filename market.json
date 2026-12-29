@@ -1,30 +1,29 @@
 {
   "version": 1,
-  "closeTime": 1798536600000,
+  "closeTime": 1798544700000,
   "symbols": {
     "BTC": {
       "coinglass": {
-        "time": 1798536420000,
-        "openInterestUsd": 35350000000.0,
-        "change24h": 0.0003,
-        "volume24hUsd": 47760000000.0,
-        "weightedFunding": -1e-05,
-        "liquidatedLongUsd": 29800000.0,
-        "liquidatedShortUsd": 35480000.0,
-        "liquidated24hUsd": 65280000.0
+        "time": 1798545360000,
+        "openInterestUsd": 35180000000.0,
+        "change24h": -0.0060999999999999995,
+        "volume24hUsd": 49060000000.0,
+        "weightedFunding": -2e-06,
+        "liquidatedLongUsd": 32970000.0,
+        "liquidatedShortUsd": 34680000.0,
+        "liquidated24hUsd": 67640000.0
       },
       "bingx": {
-        "close": 48761.5,
-        "high": 48787.5,
-        "low": 48701.9,
-        "priorHigh": 49267.1,
-        "priorLow": 48268.0,
-        "pivotHigh": 48831.5,
-        "pivotLow": 48268.0
+        "close": 48418.9,
+        "high": 48438.8,
+        "low": 48279.7,
+        "priorHigh": 48853.6,
+        "priorLow": 48151.8,
+        "pivotHigh": 48831.5
       },
       "oiBingx": {
-        "usdt": 479518241.5,
-        "time": 1798536672785
+        "usdt": 484779612.0,
+        "time": 1798545519304
       },
       "fundingBingx": {
         "rate": 3.42e-05,
@@ -33,27 +32,27 @@
     },
     "ETH": {
       "coinglass": {
-        "time": 1798536660000,
-        "openInterestUsd": 19520000000.0,
-        "change24h": 0.0040999999999999995,
-        "volume24hUsd": 23280000000.0,
-        "weightedFunding": 4.7000000000000004e-05,
-        "liquidatedLongUsd": 13760000.0,
-        "liquidatedShortUsd": 25910000.0,
-        "liquidated24hUsd": 39680000.0
+        "time": 1798545240000,
+        "openInterestUsd": 19420000000.0,
+        "change24h": -0.0025,
+        "volume24hUsd": 23530000000.0,
+        "weightedFunding": 5.4999999999999995e-05,
+        "liquidatedLongUsd": 15680000.0,
+        "liquidatedShortUsd": 25030000.0,
+        "liquidated24hUsd": 40710000.0
       },
       "bingx": {
-        "close": 1561.88,
-        "high": 1562.45,
-        "low": 1559.3,
-        "priorHigh": 1585.77,
-        "priorLow": 1545.11,
+        "close": 1552.96,
+        "high": 1553.35,
+        "low": 1548.08,
+        "priorHigh": 1568.48,
+        "priorLow": 1544.44,
         "pivotHigh": 1565.68,
         "pivotLow": 1545.11
       },
       "oiBingx": {
-        "usdt": 172353505.96,
-        "time": 1798536673021
+        "usdt": 177317476.55,
+        "time": 1798545519538
       },
       "fundingBingx": {
         "rate": 5e-05,
@@ -62,27 +61,26 @@
     },
     "ZEC": {
       "coinglass": {
-        "time": 1798536600000,
-        "openInterestUsd": 1830000000.0,
-        "change24h": 0.1079,
-        "volume24hUsd": 4150000000.0000005,
-        "weightedFunding": 7.3e-05,
-        "liquidatedLongUsd": 1410000.0,
-        "liquidatedShortUsd": 3930000.0,
-        "liquidated24hUsd": 5340000.0
+        "time": 1798545480000,
+        "openInterestUsd": 1820000000.0,
+        "change24h": 0.1052,
+        "volume24hUsd": 4070000000.0000005,
+        "weightedFunding": 7.5e-05,
+        "liquidatedLongUsd": 1370000.0,
+        "liquidatedShortUsd": 3950000.0,
+        "liquidated24hUsd": 5320000.0
       },
       "bingx": {
-        "close": 818.77,
-        "high": 819.56,
-        "low": 817.1,
-        "priorHigh": 829.64,
+        "close": 815.94,
+        "high": 816.66,
+        "low": 813.2,
+        "priorHigh": 821.5,
         "priorLow": 808.72,
-        "pivotHigh": 821.5,
-        "pivotLow": 808.72
+        "pivotHigh": 818.98
       },
       "oiBingx": {
-        "usdt": 41485063.06,
-        "time": 1798536673252
+        "usdt": 41390009.29,
+        "time": 1798545519817
       },
       "fundingBingx": {
         "rate": 8e-05,
@@ -91,26 +89,26 @@
     },
     "SOL": {
       "coinglass": {
-        "time": 1798536420000,
-        "openInterestUsd": 3590000000.0,
-        "change24h": 0.0308,
-        "volume24hUsd": 4000000000.0,
-        "weightedFunding": 8.999999999999999e-05,
-        "liquidatedLongUsd": 904690.0,
-        "liquidatedShortUsd": 1790000.0,
-        "liquidated24hUsd": 2700000.0
+        "time": 1798545240000,
+        "openInterestUsd": 3580000000.0,
+        "change24h": 0.0255,
+        "volume24hUsd": 4040000000.0,
+        "weightedFunding": 8.9e-05,
+        "liquidatedLongUsd": 1030000.0,
+        "liquidatedShortUsd": 1750000.0,
+        "liquidated24hUsd": 2780000.0
       },
       "bingx": {
-        "close": 59.949,
-        "high": 59.979,
-        "low": 59.887,
-        "priorHigh": 60.375,
-        "priorLow": 59.39,
-        "pivotLow": 59.39
+        "close": 59.697,
+        "high": 59.698,
+        "low": 59.452,
+        "priorHigh": 60.04,
+        "priorLow": 59.31,
+        "pivotHigh": 60.038
       },
       "oiBingx": {
-        "usdt": 71904827.035,
-        "time": 1798536673527
+        "usdt": 75490998.711,
+        "time": 1798545520071
       },
       "fundingBingx": {
         "rate": 0.0001,
@@ -119,6 +117,24 @@
     }
   },
   "news": [
+    {
+      "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
+      "url": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
+      "time": 1798542928000,
+      "source": "CoinDesk",
+      "coins": [
+        "BTC"
+      ]
+    },
+    {
+      "title": "Bitcoin capital outflows hit \u2018record\u2019 pace as realized cap falls 6.6%",
+      "url": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": 1798542020000,
+      "source": "Cointelegraph",
+      "coins": [
+        "BTC"
+      ]
+    },
     {
       "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
       "url": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
