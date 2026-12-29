@@ -170,6 +170,182 @@
       "start": 1798534800000,
       "takerBuyShare": 0.43261402036376323
     },
+    "BTC-1798538400000": {
+      "asOf": 1798535700000,
+      "atr": 351.771429,
+      "btcMoveATR": 0.3058804414726886,
+      "btcPartial": {
+        "close": 48772.6,
+        "high": 48806.5,
+        "low": 48649.7,
+        "open": 48665.0,
+        "time": 1798534800000,
+        "volume": 90.9761
+      },
+      "btcTrend": "SHORT",
+      "candidate": "LONG",
+      "coin": "BTC",
+      "correlation": 1.0,
+      "direction": "WAIT",
+      "features": {
+        "atr": 351.771429,
+        "change6h": -0.0042193,
+        "close": 48665.0,
+        "ema20": 48787.590384,
+        "ema50": 48888.199994,
+        "pattern": "range",
+        "priorHigh": 49280.5,
+        "priorLow": 48226.4,
+        "relativeVolume": 1.275,
+        "rsi": 46.47
+      },
+      "forecast": "LONG",
+      "issuedAt": 1798536782169,
+      "marketEvidence": {
+        "book": {
+          "ask": 48766.4,
+          "askUsdt": 66005094.41,
+          "bid": 48766.3,
+          "bidUsdt": 58527404.27,
+          "spreadBps": 0.020506,
+          "time": 1798536778291
+        },
+        "coinglass": {
+          "change24h": 0.0003,
+          "liquidated24hUsd": 65280000.0,
+          "liquidatedLongUsd": 29800000.0,
+          "liquidatedShortUsd": 35480000.0,
+          "openInterestUsd": 35350000000.0,
+          "time": 1798536420000,
+          "volume24hUsd": 47760000000.0,
+          "weightedFunding": -1e-05
+        },
+        "crypto": [
+          {
+            "coins": [
+              "BTC"
+            ],
+            "source": "Cointelegraph",
+            "time": 1798532949000,
+            "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+            "url": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+          },
+          {
+            "coins": [
+              "BTC"
+            ],
+            "source": "GitHub",
+            "time": 1798531899000,
+            "title": "BTC · bitcoin/bitcoin v31.4",
+            "url": "https://github.com/bitcoin/bitcoin/releases/tag/v31.4"
+          }
+        ],
+        "fundingBingx": {
+          "rate": 3.42e-05,
+          "time": 1798531200000
+        },
+        "macro": {
+          "checkedAt": 1798536766762,
+          "events": [],
+          "failed": [],
+          "headlines": [
+            {
+              "firstSeen": 1798536760281,
+              "kind": "official",
+              "published": 1798536600000,
+              "source": "Банк России",
+              "title": "Информация о порядке расчета и публикации процентной ставки RUONIA, индекса RUONIA и срочной версии RUONIA в период новогодних праздников (29.12.2026)",
+              "topic": "Официально",
+              "url": "https://www.cbr.ru/press/PR/?file=639341440208415844RUONIA.htm"
+            },
+            {
+              "firstSeen": 1798536762999,
+              "kind": "media",
+              "published": 1798536195000,
+              "source": "CNBC · мир",
+              "title": "Treasury yields rise as investors await Fed Minutes",
+              "topic": "Ставки и экономика",
+              "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+            },
+            {
+              "firstSeen": 1798536763417,
+              "kind": "media",
+              "published": 1798535138000,
+              "source": "Al Jazeera",
+              "title": "Salva Kiir seeks to extend 15-year rule in South Sudan election",
+              "topic": "Политика и конфликты",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election"
+            },
+            {
+              "firstSeen": 1798536762999,
+              "kind": "media",
+              "published": 1798535136000,
+              "source": "CNBC · мир",
+              "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+              "topic": "Политика и конфликты",
+              "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+            },
+            {
+              "firstSeen": 1798536762997,
+              "kind": "media",
+              "published": 1798535136000,
+              "source": "CNBC · политика",
+              "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+              "topic": "Политика и конфликты",
+              "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+            },
+            {
+              "firstSeen": 1798536762999,
+              "kind": "media",
+              "published": 1798534257000,
+              "source": "CNBC · мир",
+              "title": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
+              "topic": "Рынки",
+              "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+            }
+          ],
+          "newsFailed": [],
+          "recentOfficial": []
+        },
+        "oiBinance": null
+      },
+      "modelScore": 0.01600735,
+      "partial": {
+        "close": 48772.6,
+        "high": 48806.5,
+        "low": 48649.7,
+        "open": 48665.0,
+        "time": 1798534800000,
+        "volume": 90.9761
+      },
+      "partialMoveATR": 0.3058804414726886,
+      "previousRule": "SHORT",
+      "reasons": [
+        "weak_score",
+        "weak_skill",
+        "oi_missing"
+      ],
+      "reference": {
+        "entry": 48806.5,
+        "entryLimit": 48929.6,
+        "netRR": 1.900932,
+        "stop": 48577.8,
+        "target": 49439.6,
+        "targetNet": 0.011560242,
+        "trigger": 48806.5
+      },
+      "relativeTurnover": 1.8653198372861666,
+      "shadowDirection": "WAIT",
+      "skill": {
+        "alwaysLong": 45,
+        "alwaysShort": 51,
+        "hits": 46,
+        "n": 96,
+        "passGate": false
+      },
+      "start": 1798538400000,
+      "takerBuyShare": 0.5276135679740941
+    },
     "ETH-1798534800000": {
       "asOf": 1798532100000,
       "atr": 12.525,
@@ -321,6 +497,162 @@
       },
       "start": 1798534800000,
       "takerBuyShare": 0.4396803478197526
+    },
+    "ETH-1798538400000": {
+      "asOf": 1798535700000,
+      "atr": 13.5,
+      "btcMoveATR": 0.3058804414726886,
+      "btcPartial": {
+        "close": 48772.6,
+        "high": 48806.5,
+        "low": 48649.7,
+        "open": 48665.0,
+        "time": 1798534800000,
+        "volume": 90.9761
+      },
+      "btcTrend": "SHORT",
+      "candidate": "LONG",
+      "coin": "ETH",
+      "correlation": 0.915814897454317,
+      "direction": "WAIT",
+      "features": {
+        "atr": 13.5,
+        "change6h": -0.008625,
+        "close": 1559.76,
+        "ema20": 1563.214353,
+        "ema50": 1564.362903,
+        "pattern": "range",
+        "priorHigh": 1586.48,
+        "priorLow": 1532.29,
+        "relativeVolume": 2.356,
+        "rsi": 47.99
+      },
+      "forecast": "LONG",
+      "issuedAt": 1798536782169,
+      "marketEvidence": {
+        "book": {
+          "ask": 1562.05,
+          "askUsdt": 25654648.67,
+          "bid": 1562.04,
+          "bidUsdt": 28204476.33,
+          "spreadBps": 0.064019,
+          "time": 1798536778252
+        },
+        "coinglass": {
+          "change24h": 0.0040999999999999995,
+          "liquidated24hUsd": 39680000.0,
+          "liquidatedLongUsd": 13760000.0,
+          "liquidatedShortUsd": 25910000.0,
+          "openInterestUsd": 19520000000.0,
+          "time": 1798536660000,
+          "volume24hUsd": 23280000000.0,
+          "weightedFunding": 4.7000000000000004e-05
+        },
+        "crypto": [],
+        "fundingBingx": {
+          "rate": 5e-05,
+          "time": 1798531200000
+        },
+        "macro": {
+          "checkedAt": 1798536766762,
+          "events": [],
+          "failed": [],
+          "headlines": [
+            {
+              "firstSeen": 1798536760281,
+              "kind": "official",
+              "published": 1798536600000,
+              "source": "Банк России",
+              "title": "Информация о порядке расчета и публикации процентной ставки RUONIA, индекса RUONIA и срочной версии RUONIA в период новогодних праздников (29.12.2026)",
+              "topic": "Официально",
+              "url": "https://www.cbr.ru/press/PR/?file=639341440208415844RUONIA.htm"
+            },
+            {
+              "firstSeen": 1798536762999,
+              "kind": "media",
+              "published": 1798536195000,
+              "source": "CNBC · мир",
+              "title": "Treasury yields rise as investors await Fed Minutes",
+              "topic": "Ставки и экономика",
+              "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+            },
+            {
+              "firstSeen": 1798536763417,
+              "kind": "media",
+              "published": 1798535138000,
+              "source": "Al Jazeera",
+              "title": "Salva Kiir seeks to extend 15-year rule in South Sudan election",
+              "topic": "Политика и конфликты",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election"
+            },
+            {
+              "firstSeen": 1798536762999,
+              "kind": "media",
+              "published": 1798535136000,
+              "source": "CNBC · мир",
+              "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+              "topic": "Политика и конфликты",
+              "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+            },
+            {
+              "firstSeen": 1798536762997,
+              "kind": "media",
+              "published": 1798535136000,
+              "source": "CNBC · политика",
+              "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+              "topic": "Политика и конфликты",
+              "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+            },
+            {
+              "firstSeen": 1798536762999,
+              "kind": "media",
+              "published": 1798534257000,
+              "source": "CNBC · мир",
+              "title": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
+              "topic": "Рынки",
+              "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+            }
+          ],
+          "newsFailed": [],
+          "recentOfficial": []
+        },
+        "oiBinance": null
+      },
+      "modelScore": 0.11082517,
+      "partial": {
+        "close": 1561.52,
+        "high": 1563.27,
+        "low": 1559.2,
+        "open": 1559.76,
+        "time": 1798534800000,
+        "volume": 831.56
+      },
+      "partialMoveATR": 0.1303703703703697,
+      "previousRule": "SHORT",
+      "reasons": [
+        "weak_skill",
+        "oi_missing"
+      ],
+      "reference": {
+        "entry": 1563.27,
+        "entryLimit": 1567.99,
+        "netRR": 2.015466,
+        "stop": 1554.49,
+        "target": 1587.57,
+        "targetNet": 0.0141306341,
+        "trigger": 1563.27
+      },
+      "relativeTurnover": 2.1690452265751015,
+      "shadowDirection": "LONG",
+      "skill": {
+        "alwaysLong": 45,
+        "alwaysShort": 51,
+        "hits": 50,
+        "n": 96,
+        "passGate": false
+      },
+      "start": 1798538400000,
+      "takerBuyShare": 0.5191198675703569
     },
     "SOL-1798534800000": {
       "asOf": 1798532100000,
@@ -474,6 +806,163 @@
       "start": 1798534800000,
       "takerBuyShare": 0.4132534105463585
     },
+    "SOL-1798538400000": {
+      "asOf": 1798535700000,
+      "atr": 0.478,
+      "btcMoveATR": 0.3058804414726886,
+      "btcPartial": {
+        "close": 48772.6,
+        "high": 48806.5,
+        "low": 48649.7,
+        "open": 48665.0,
+        "time": 1798534800000,
+        "volume": 90.9761
+      },
+      "btcTrend": "SHORT",
+      "candidate": "LONG",
+      "coin": "SOL",
+      "correlation": 0.8885191417824277,
+      "direction": "WAIT",
+      "features": {
+        "atr": 0.478,
+        "change6h": -0.0018833,
+        "close": 59.888,
+        "ema20": 59.690672,
+        "ema50": 59.695786,
+        "pattern": "range",
+        "priorHigh": 60.444,
+        "priorLow": 58.53,
+        "relativeVolume": 1.671,
+        "rsi": 54.61
+      },
+      "forecast": "LONG",
+      "issuedAt": 1798536782169,
+      "marketEvidence": {
+        "book": {
+          "ask": 59.916,
+          "askUsdt": 3972060.18,
+          "bid": 59.915,
+          "bidUsdt": 3246895.48,
+          "spreadBps": 0.166902,
+          "time": 1798536778251
+        },
+        "coinglass": {
+          "change24h": 0.0308,
+          "liquidated24hUsd": 2700000.0,
+          "liquidatedLongUsd": 904690.0,
+          "liquidatedShortUsd": 1790000.0,
+          "openInterestUsd": 3590000000.0,
+          "time": 1798536420000,
+          "volume24hUsd": 4000000000.0,
+          "weightedFunding": 8.999999999999999e-05
+        },
+        "crypto": [],
+        "fundingBingx": {
+          "rate": 0.0001,
+          "time": 1798531200000
+        },
+        "macro": {
+          "checkedAt": 1798536766762,
+          "events": [],
+          "failed": [],
+          "headlines": [
+            {
+              "firstSeen": 1798536760281,
+              "kind": "official",
+              "published": 1798536600000,
+              "source": "Банк России",
+              "title": "Информация о порядке расчета и публикации процентной ставки RUONIA, индекса RUONIA и срочной версии RUONIA в период новогодних праздников (29.12.2026)",
+              "topic": "Официально",
+              "url": "https://www.cbr.ru/press/PR/?file=639341440208415844RUONIA.htm"
+            },
+            {
+              "firstSeen": 1798536762999,
+              "kind": "media",
+              "published": 1798536195000,
+              "source": "CNBC · мир",
+              "title": "Treasury yields rise as investors await Fed Minutes",
+              "topic": "Ставки и экономика",
+              "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+            },
+            {
+              "firstSeen": 1798536763417,
+              "kind": "media",
+              "published": 1798535138000,
+              "source": "Al Jazeera",
+              "title": "Salva Kiir seeks to extend 15-year rule in South Sudan election",
+              "topic": "Политика и конфликты",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election"
+            },
+            {
+              "firstSeen": 1798536762999,
+              "kind": "media",
+              "published": 1798535136000,
+              "source": "CNBC · мир",
+              "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+              "topic": "Политика и конфликты",
+              "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+            },
+            {
+              "firstSeen": 1798536762997,
+              "kind": "media",
+              "published": 1798535136000,
+              "source": "CNBC · политика",
+              "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+              "topic": "Политика и конфликты",
+              "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+            },
+            {
+              "firstSeen": 1798536762999,
+              "kind": "media",
+              "published": 1798534257000,
+              "source": "CNBC · мир",
+              "title": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
+              "topic": "Рынки",
+              "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+            }
+          ],
+          "newsFailed": [],
+          "recentOfficial": []
+        },
+        "oiBinance": null
+      },
+      "modelScore": 0.03271067,
+      "partial": {
+        "close": 59.956,
+        "high": 59.991,
+        "low": 59.864,
+        "open": 59.888,
+        "time": 1798534800000,
+        "volume": 21885.09
+      },
+      "partialMoveATR": 0.14225941422595179,
+      "previousRule": "WAIT",
+      "reasons": [
+        "weak_score",
+        "weak_skill",
+        "oi_missing"
+      ],
+      "reference": {
+        "entry": 59.991,
+        "entryLimit": 60.158,
+        "netRR": 1.96421,
+        "stop": 59.68,
+        "target": 60.851,
+        "targetNet": 0.0129228657,
+        "trigger": 59.991
+      },
+      "relativeTurnover": 1.2932429493025568,
+      "shadowDirection": "WAIT",
+      "skill": {
+        "alwaysLong": 44,
+        "alwaysShort": 52,
+        "hits": 39,
+        "n": 96,
+        "passGate": false
+      },
+      "start": 1798538400000,
+      "takerBuyShare": 0.5305203805783917
+    },
     "ZEC-1798534800000": {
       "asOf": 1798532100000,
       "atr": 10.743571,
@@ -624,6 +1113,163 @@
       },
       "start": 1798534800000,
       "takerBuyShare": 0.42267607509412014
+    },
+    "ZEC-1798538400000": {
+      "asOf": 1798535700000,
+      "atr": 10.972143,
+      "btcMoveATR": 0.3058804414726886,
+      "btcPartial": {
+        "close": 48772.6,
+        "high": 48806.5,
+        "low": 48649.7,
+        "open": 48665.0,
+        "time": 1798534800000,
+        "volume": 90.9761
+      },
+      "btcTrend": "SHORT",
+      "candidate": "LONG",
+      "coin": "ZEC",
+      "correlation": 0.7404082473384851,
+      "direction": "WAIT",
+      "features": {
+        "atr": 10.972143,
+        "change6h": -0.0002563,
+        "close": 819.22,
+        "ema20": 810.734911,
+        "ema50": 803.700841,
+        "pattern": "range",
+        "priorHigh": 832.42,
+        "priorLow": 784.69,
+        "relativeVolume": 0.702,
+        "rsi": 58.25
+      },
+      "forecast": "LONG",
+      "issuedAt": 1798536782169,
+      "marketEvidence": {
+        "book": {
+          "ask": 818.42,
+          "askUsdt": 1444371.48,
+          "bid": 818.41,
+          "bidUsdt": 1430407.09,
+          "spreadBps": 0.122187,
+          "time": 1798536778291
+        },
+        "coinglass": {
+          "change24h": 0.1079,
+          "liquidated24hUsd": 5340000.0,
+          "liquidatedLongUsd": 1410000.0,
+          "liquidatedShortUsd": 3930000.0,
+          "openInterestUsd": 1830000000.0,
+          "time": 1798536600000,
+          "volume24hUsd": 4150000000.0000005,
+          "weightedFunding": 7.3e-05
+        },
+        "crypto": [],
+        "fundingBingx": {
+          "rate": 8e-05,
+          "time": 1798531200000
+        },
+        "macro": {
+          "checkedAt": 1798536766762,
+          "events": [],
+          "failed": [],
+          "headlines": [
+            {
+              "firstSeen": 1798536760281,
+              "kind": "official",
+              "published": 1798536600000,
+              "source": "Банк России",
+              "title": "Информация о порядке расчета и публикации процентной ставки RUONIA, индекса RUONIA и срочной версии RUONIA в период новогодних праздников (29.12.2026)",
+              "topic": "Официально",
+              "url": "https://www.cbr.ru/press/PR/?file=639341440208415844RUONIA.htm"
+            },
+            {
+              "firstSeen": 1798536762999,
+              "kind": "media",
+              "published": 1798536195000,
+              "source": "CNBC · мир",
+              "title": "Treasury yields rise as investors await Fed Minutes",
+              "topic": "Ставки и экономика",
+              "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+            },
+            {
+              "firstSeen": 1798536763417,
+              "kind": "media",
+              "published": 1798535138000,
+              "source": "Al Jazeera",
+              "title": "Salva Kiir seeks to extend 15-year rule in South Sudan election",
+              "topic": "Политика и конфликты",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election"
+            },
+            {
+              "firstSeen": 1798536762999,
+              "kind": "media",
+              "published": 1798535136000,
+              "source": "CNBC · мир",
+              "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+              "topic": "Политика и конфликты",
+              "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+            },
+            {
+              "firstSeen": 1798536762997,
+              "kind": "media",
+              "published": 1798535136000,
+              "source": "CNBC · политика",
+              "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+              "topic": "Политика и конфликты",
+              "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+            },
+            {
+              "firstSeen": 1798536762999,
+              "kind": "media",
+              "published": 1798534257000,
+              "source": "CNBC · мир",
+              "title": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
+              "topic": "Рынки",
+              "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+            }
+          ],
+          "newsFailed": [],
+          "recentOfficial": []
+        },
+        "oiBinance": null
+      },
+      "modelScore": 0.00859647,
+      "partial": {
+        "close": 819.07,
+        "high": 819.85,
+        "low": 817.38,
+        "open": 819.22,
+        "time": 1798534800000,
+        "volume": 727.848
+      },
+      "partialMoveATR": -0.013670984783918443,
+      "previousRule": "LONG",
+      "reasons": [
+        "weak_score",
+        "weak_skill",
+        "oi_missing"
+      ],
+      "reference": {
+        "entry": 819.85,
+        "entryLimit": 823.69,
+        "netRR": 2.243011,
+        "stop": 812.71,
+        "target": 839.59,
+        "targetNet": 0.022656192,
+        "trigger": 819.85
+      },
+      "relativeTurnover": 1.1133032989333553,
+      "shadowDirection": "WAIT",
+      "skill": {
+        "alwaysLong": 46,
+        "alwaysShort": 50,
+        "hits": 36,
+        "n": 96,
+        "passGate": false
+      },
+      "start": 1798538400000,
+      "takerBuyShare": 0.5414226720946994
     }
   },
   "end": 1798556400000,
@@ -662,7 +1308,7 @@
       "eligible": 0,
       "eligibleHits": 0,
       "hits": 0,
-      "issued": 1,
+      "issued": 2,
       "meanPerPlanPct": null,
       "missing": 0,
       "noEntry": 0,
@@ -670,7 +1316,7 @@
       "shadowClosed": 0,
       "shadowMeanPerPlanPct": null,
       "verified": 0,
-      "wait": 1,
+      "wait": 2,
       "wins": 0
     },
     "ETH": {
@@ -683,7 +1329,7 @@
       "eligible": 0,
       "eligibleHits": 0,
       "hits": 0,
-      "issued": 1,
+      "issued": 2,
       "meanPerPlanPct": null,
       "missing": 0,
       "noEntry": 0,
@@ -691,7 +1337,7 @@
       "shadowClosed": 0,
       "shadowMeanPerPlanPct": null,
       "verified": 0,
-      "wait": 1,
+      "wait": 2,
       "wins": 0
     },
     "SOL": {
@@ -704,7 +1350,7 @@
       "eligible": 0,
       "eligibleHits": 0,
       "hits": 0,
-      "issued": 1,
+      "issued": 2,
       "meanPerPlanPct": null,
       "missing": 0,
       "noEntry": 0,
@@ -712,7 +1358,7 @@
       "shadowClosed": 0,
       "shadowMeanPerPlanPct": null,
       "verified": 0,
-      "wait": 1,
+      "wait": 2,
       "wins": 0
     },
     "ZEC": {
@@ -725,7 +1371,7 @@
       "eligible": 0,
       "eligibleHits": 0,
       "hits": 0,
-      "issued": 1,
+      "issued": 2,
       "meanPerPlanPct": null,
       "missing": 0,
       "noEntry": 0,
@@ -733,7 +1379,7 @@
       "shadowClosed": 0,
       "shadowMeanPerPlanPct": null,
       "verified": 0,
-      "wait": 1,
+      "wait": 2,
       "wins": 0
     },
     "all": {
@@ -746,7 +1392,7 @@
       "eligible": 0,
       "eligibleHits": 0,
       "hits": 0,
-      "issued": 4,
+      "issued": 8,
       "meanPerPlanPct": null,
       "missing": 0,
       "noEntry": 0,
@@ -754,10 +1400,10 @@
       "shadowClosed": 0,
       "shadowMeanPerPlanPct": null,
       "verified": 0,
-      "wait": 4,
+      "wait": 8,
       "wins": 0
     }
   },
-  "updatedAt": 1798536679479,
+  "updatedAt": 1798536785146,
   "version": "h1-retest-v3.1"
 }
