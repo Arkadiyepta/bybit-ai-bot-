@@ -182,6 +182,55 @@
         "up": 178
       }
     },
+    "BTC-1798509600000": {
+      "asOf": 1798506000000,
+      "coin": "BTC",
+      "context": {
+        "fundingBingx": {
+          "rate": 4.5e-05,
+          "time": 1798473600000
+        }
+      },
+      "contribution": {
+        "balance": 0.0441244,
+        "body": 0.0117428,
+        "momentum": -0.0122682,
+        "rsi": 0.0090255,
+        "structure": 0.0,
+        "trend": -0.0006901,
+        "volume": -0.0035024
+      },
+      "direction": "LONG",
+      "features": {
+        "atr": 350.1,
+        "change6h": 0.0097243,
+        "close": 48916.5,
+        "ema20": 48689.390477,
+        "ema50": 48889.950306,
+        "pattern": "range",
+        "priorHigh": 49158.1,
+        "priorLow": 47892.8,
+        "relativeVolume": 0.495,
+        "rsi": 54.98
+      },
+      "issuedAt": 1798506246641,
+      "previousRule": "WAIT",
+      "score": 0.048432,
+      "start": 1798509600000,
+      "stats": {
+        "correct": 172,
+        "down": 158,
+        "end": 1798506000000,
+        "flat": 0,
+        "n": 336,
+        "originalHits": 111,
+        "originalN": 219,
+        "pairedHits": 116,
+        "previous": 154,
+        "start": 1797296400000,
+        "up": 178
+      }
+    },
     "ETH-1798498800000": {
       "asOf": 1798495200000,
       "coin": "ETH",
@@ -362,6 +411,55 @@
         "previous": 165,
         "start": 1797292800000,
         "up": 179
+      }
+    },
+    "ETH-1798509600000": {
+      "asOf": 1798506000000,
+      "coin": "ETH",
+      "context": {
+        "fundingBingx": {
+          "rate": 2.5e-05,
+          "time": 1798473600000
+        }
+      },
+      "contribution": {
+        "balance": 0.0727979,
+        "body": -0.0309343,
+        "momentum": -0.0030659,
+        "rsi": -0.0309899,
+        "structure": -0.0,
+        "trend": 0.0183116,
+        "volume": -0.0110342
+      },
+      "direction": "LONG",
+      "features": {
+        "atr": 12.489286,
+        "change6h": 0.0178782,
+        "close": 1568.53,
+        "ema20": 1554.886828,
+        "ema50": 1561.944834,
+        "pattern": "range",
+        "priorHigh": 1579.0,
+        "priorLow": 1526.52,
+        "relativeVolume": 0.433,
+        "rsi": 58.05
+      },
+      "issuedAt": 1798506246641,
+      "previousRule": "WAIT",
+      "score": 0.0150851,
+      "start": 1798509600000,
+      "stats": {
+        "correct": 182,
+        "down": 158,
+        "end": 1798506000000,
+        "flat": 0,
+        "n": 336,
+        "originalHits": 100,
+        "originalN": 206,
+        "pairedHits": 113,
+        "previous": 165,
+        "start": 1797296400000,
+        "up": 178
       }
     },
     "SOL-1798498800000": {
@@ -546,6 +644,55 @@
         "up": 172
       }
     },
+    "SOL-1798509600000": {
+      "asOf": 1798506000000,
+      "coin": "SOL",
+      "context": {
+        "fundingBingx": {
+          "rate": 5.1e-05,
+          "time": 1798473600000
+        }
+      },
+      "contribution": {
+        "balance": 0.0108971,
+        "body": -0.0165223,
+        "momentum": -0.0325109,
+        "rsi": 0.0072181,
+        "structure": -0.0603006,
+        "trend": 0.0122027,
+        "volume": 0.0009952
+      },
+      "direction": "SHORT",
+      "features": {
+        "atr": 0.481929,
+        "change6h": 0.0124087,
+        "close": 59.723,
+        "ema20": 59.3258,
+        "ema50": 59.582662,
+        "pattern": "sweepHigh",
+        "priorHigh": 60.183,
+        "priorLow": 58.326,
+        "relativeVolume": 0.948,
+        "rsi": 56.35
+      },
+      "issuedAt": 1798506246641,
+      "previousRule": "WAIT",
+      "score": -0.0780209,
+      "start": 1798509600000,
+      "stats": {
+        "correct": 162,
+        "down": 164,
+        "end": 1798506000000,
+        "flat": 0,
+        "n": 336,
+        "originalHits": 108,
+        "originalN": 226,
+        "pairedHits": 111,
+        "previous": 162,
+        "start": 1797296400000,
+        "up": 172
+      }
+    },
     "ZEC-1798498800000": {
       "asOf": 1798495200000,
       "coin": "ZEC",
@@ -727,6 +874,55 @@
         "start": 1797292800000,
         "up": 166
       }
+    },
+    "ZEC-1798509600000": {
+      "asOf": 1798506000000,
+      "coin": "ZEC",
+      "context": {
+        "fundingBingx": {
+          "rate": 0.0001,
+          "time": 1798473600000
+        }
+      },
+      "contribution": {
+        "balance": -0.0166439,
+        "body": -0.0059317,
+        "momentum": -0.0079444,
+        "rsi": 0.0021659,
+        "structure": 0.0,
+        "trend": 0.0010418,
+        "volume": 0.0047202
+      },
+      "direction": "SHORT",
+      "features": {
+        "atr": 11.848571,
+        "change6h": 0.0249846,
+        "close": 813.11,
+        "ema20": 798.38164,
+        "ema50": 797.256511,
+        "pattern": "range",
+        "priorHigh": 824.21,
+        "priorLow": 772.72,
+        "relativeVolume": 0.513,
+        "rsi": 60.5
+      },
+      "issuedAt": 1798506246641,
+      "previousRule": "LONG",
+      "score": -0.022592,
+      "start": 1798509600000,
+      "stats": {
+        "correct": 158,
+        "down": 170,
+        "end": 1798506000000,
+        "flat": 0,
+        "n": 336,
+        "originalHits": 106,
+        "originalN": 206,
+        "pairedHits": 98,
+        "previous": 159,
+        "start": 1797296400000,
+        "up": 166
+      }
     }
   },
   "end": 1798524000000,
@@ -734,14 +930,14 @@
   "model": "h1-ridge-1",
   "paper": {
     "ambiguous": 0,
-    "checked": 4,
+    "checked": 8,
     "closed": 2,
     "losses": 1,
     "meanAfterFee": 0.0005066008,
     "missing": [],
-    "noEntry": 2,
+    "noEntry": 6,
     "pending": [],
-    "planned": 12,
+    "planned": 16,
     "wins": 1
   },
   "plans": {
@@ -784,6 +980,19 @@
       "stop": 49170.1,
       "target": 48647.8
     },
+    "BTC-1798509600000": {
+      "coin": "BTC",
+      "deadline": 1798513200000,
+      "direction": "LONG",
+      "entry": 48916.5,
+      "expires": 1798510500000,
+      "fee": 0.0005,
+      "model": "limit15-atr14-v1",
+      "plannedAt": 1798506246641,
+      "start": 1798509600000,
+      "stop": 48741.4,
+      "target": 49266.7
+    },
     "ETH-1798498800000": {
       "coin": "ETH",
       "deadline": 1798502400000,
@@ -822,6 +1031,19 @@
       "start": 1798506000000,
       "stop": 1579.84,
       "target": 1561.54
+    },
+    "ETH-1798509600000": {
+      "coin": "ETH",
+      "deadline": 1798513200000,
+      "direction": "LONG",
+      "entry": 1568.53,
+      "expires": 1798510500000,
+      "fee": 0.0005,
+      "model": "limit15-atr14-v1",
+      "plannedAt": 1798506246641,
+      "start": 1798509600000,
+      "stop": 1562.29,
+      "target": 1581.01
     },
     "SOL-1798498800000": {
       "coin": "SOL",
@@ -862,6 +1084,19 @@
       "stop": 59.843,
       "target": 60.548
     },
+    "SOL-1798509600000": {
+      "coin": "SOL",
+      "deadline": 1798513200000,
+      "direction": "SHORT",
+      "entry": 59.723,
+      "expires": 1798510500000,
+      "fee": 0.0005,
+      "model": "limit15-atr14-v1",
+      "plannedAt": 1798506246641,
+      "start": 1798509600000,
+      "stop": 59.964,
+      "target": 59.241
+    },
     "ZEC-1798498800000": {
       "coin": "ZEC",
       "deadline": 1798502400000,
@@ -900,6 +1135,19 @@
       "start": 1798506000000,
       "stop": 823.67,
       "target": 806.09
+    },
+    "ZEC-1798509600000": {
+      "coin": "ZEC",
+      "deadline": 1798513200000,
+      "direction": "SHORT",
+      "entry": 813.11,
+      "expires": 1798510500000,
+      "fee": 0.0005,
+      "model": "limit15-atr14-v1",
+      "plannedAt": 1798506246641,
+      "start": 1798509600000,
+      "stop": 819.03,
+      "target": 801.27
     }
   },
   "positions": {
@@ -921,11 +1169,20 @@
       "touchOnly": false
     },
     "BTC-1798502400000": {
-      "checkedAt": 1798502637351,
+      "checkedAt": 1798506246641,
+      "final": true,
+      "minutes": 60,
+      "reason": "expired",
+      "status": "noEntry",
+      "through": 1798506000000,
+      "touchOnly": false
+    },
+    "BTC-1798506000000": {
+      "checkedAt": 1798506246641,
       "final": false,
-      "minutes": 3,
+      "minutes": 4,
       "status": "waiting",
-      "through": 1798502580000,
+      "through": 1798506240000,
       "touchOnly": false
     },
     "ETH-1798498800000": {
@@ -938,12 +1195,20 @@
       "touchOnly": false
     },
     "ETH-1798502400000": {
-      "checkedAt": 1798502637351,
-      "final": false,
-      "minutes": 3,
+      "checkedAt": 1798506246641,
+      "final": true,
+      "minutes": 60,
       "reason": "outside",
       "status": "noEntry",
-      "through": 1798502580000,
+      "through": 1798506000000,
+      "touchOnly": false
+    },
+    "ETH-1798506000000": {
+      "checkedAt": 1798506246641,
+      "final": false,
+      "minutes": 4,
+      "status": "waiting",
+      "through": 1798506240000,
       "touchOnly": false
     },
     "SOL-1798498800000": {
@@ -956,12 +1221,21 @@
       "touchOnly": false
     },
     "SOL-1798502400000": {
-      "checkedAt": 1798502637351,
-      "final": false,
-      "minutes": 3,
+      "checkedAt": 1798506246641,
+      "final": true,
+      "minutes": 60,
       "reason": "outside",
       "status": "noEntry",
-      "through": 1798502580000,
+      "through": 1798506000000,
+      "touchOnly": false
+    },
+    "SOL-1798506000000": {
+      "checkedAt": 1798506246641,
+      "final": false,
+      "minutes": 4,
+      "reason": "outside",
+      "status": "noEntry",
+      "through": 1798506240000,
       "touchOnly": false
     },
     "ZEC-1798498800000": {
@@ -982,12 +1256,20 @@
       "touchOnly": false
     },
     "ZEC-1798502400000": {
-      "checkedAt": 1798502637351,
-      "final": false,
-      "minutes": 3,
+      "checkedAt": 1798506246641,
+      "final": true,
+      "minutes": 60,
       "reason": "outside",
       "status": "noEntry",
-      "through": 1798502580000,
+      "through": 1798506000000,
+      "touchOnly": false
+    },
+    "ZEC-1798506000000": {
+      "checkedAt": 1798506246641,
+      "final": false,
+      "minutes": 4,
+      "status": "waiting",
+      "through": 1798506240000,
       "touchOnly": false
     }
   },
@@ -1029,6 +1311,18 @@
         "takerBuyUsdt": 292743815.8971,
         "takerSellUsdt": 252793880.86530006
       },
+      "BTC-1798509600000": {
+        "asOf": 1798506000000,
+        "at": 1798506261641,
+        "buyShare": 0.4846801,
+        "close": 48917.9,
+        "direction": "LONG",
+        "hits": 167,
+        "n": 336,
+        "quoteUsdt": 332113929.1435,
+        "takerBuyUsdt": 160968996.7706,
+        "takerSellUsdt": 171144932.37289998
+      },
       "ETH-1798498800000": {
         "asOf": 1798495200000,
         "at": 1798497132141,
@@ -1064,6 +1358,18 @@
         "quoteUsdt": 330745986.07883,
         "takerBuyUsdt": 164864986.45596,
         "takerSellUsdt": 165880999.62287
+      },
+      "ETH-1798509600000": {
+        "asOf": 1798506000000,
+        "at": 1798506261641,
+        "buyShare": 0.4705929,
+        "close": 1568.62,
+        "direction": "LONG",
+        "hits": 180,
+        "n": 336,
+        "quoteUsdt": 229079951.26532,
+        "takerBuyUsdt": 107803402.86844,
+        "takerSellUsdt": 121276548.39688
       },
       "SOL-1798498800000": {
         "asOf": 1798495200000,
@@ -1101,6 +1407,18 @@
         "takerBuyUsdt": 21106061.3851,
         "takerSellUsdt": 21565763.4871
       },
+      "SOL-1798509600000": {
+        "asOf": 1798506000000,
+        "at": 1798506261641,
+        "buyShare": 0.5044092,
+        "close": 59.72,
+        "direction": "SHORT",
+        "hits": 159,
+        "n": 336,
+        "quoteUsdt": 31708022.6445,
+        "takerBuyUsdt": 15993819.1633,
+        "takerSellUsdt": 15714203.4812
+      },
       "ZEC-1798498800000": {
         "asOf": 1798495200000,
         "at": 1798497132141,
@@ -1136,6 +1454,18 @@
         "quoteUsdt": 76250039.96156,
         "takerBuyUsdt": 40007784.25577,
         "takerSellUsdt": 36242255.70579
+      },
+      "ZEC-1798509600000": {
+        "asOf": 1798506000000,
+        "at": 1798506261641,
+        "buyShare": 0.4490166,
+        "close": 813.26,
+        "direction": "SHORT",
+        "hits": 151,
+        "n": 336,
+        "quoteUsdt": 32365897.0539,
+        "takerBuyUsdt": 14532826.10238,
+        "takerSellUsdt": 17833070.95152
       }
     },
     "checks": {
@@ -1187,6 +1517,26 @@
         "previous": 1798498800000,
         "triggers": []
       },
+      "BTC-1798509600000": {
+        "at": 1798506261641,
+        "book": {
+          "ask": 48836.2,
+          "askUsdt": 55196663.17,
+          "bid": 48836.1,
+          "bidUsdt": 68622367.24,
+          "spreadBps": 0.020477,
+          "time": 1798506254598
+        },
+        "decision": "skip",
+        "flags": [
+          "volume"
+        ],
+        "mode": "strict",
+        "previous": 1798502400000,
+        "triggers": [
+          "miss"
+        ]
+      },
       "ETH-1798498800000": {
         "at": 1798497056804,
         "book": {
@@ -1234,6 +1584,26 @@
         "mode": "base",
         "previous": 1798498800000,
         "triggers": []
+      },
+      "ETH-1798509600000": {
+        "at": 1798506261641,
+        "book": {
+          "ask": 1567.96,
+          "askUsdt": 21491633.14,
+          "bid": 1567.95,
+          "bidUsdt": 25381936.33,
+          "spreadBps": 0.063777,
+          "time": 1798506254601
+        },
+        "decision": "skip",
+        "flags": [
+          "volume"
+        ],
+        "mode": "strict",
+        "previous": 1798502400000,
+        "triggers": [
+          "miss"
+        ]
       },
       "SOL-1798498800000": {
         "at": 1798497056804,
@@ -1283,6 +1653,24 @@
         "flags": [],
         "mode": "strict",
         "previous": 1798498800000,
+        "triggers": [
+          "miss"
+        ]
+      },
+      "SOL-1798509600000": {
+        "at": 1798506261641,
+        "book": {
+          "ask": 59.642,
+          "askUsdt": 3024470.08,
+          "bid": 59.641,
+          "bidUsdt": 4982456.76,
+          "spreadBps": 0.167668,
+          "time": 1798506254547
+        },
+        "decision": "keep",
+        "flags": [],
+        "mode": "strict",
+        "previous": 1798502400000,
         "triggers": [
           "miss"
         ]
@@ -1339,6 +1727,22 @@
           "miss",
           "loss"
         ]
+      },
+      "ZEC-1798509600000": {
+        "at": 1798506261641,
+        "book": {
+          "ask": 812.2,
+          "askUsdt": 1445742.51,
+          "bid": 812.19,
+          "bidUsdt": 1038723.58,
+          "spreadBps": 0.123123,
+          "time": 1798506254589
+        },
+        "decision": "keep",
+        "flags": [],
+        "mode": "base",
+        "previous": 1798502400000,
+        "triggers": []
       }
     },
     "reviews": {
@@ -1350,6 +1754,14 @@
         "miss": false,
         "outcome": "target"
       },
+      "BTC-1798502400000": {
+        "checkedAt": 1798506246641,
+        "closedAt": 1798506000000,
+        "feeOnly": false,
+        "loss": false,
+        "miss": true,
+        "outcome": "expired"
+      },
       "ETH-1798498800000": {
         "checkedAt": 1798502637351,
         "closedAt": 1798502400000,
@@ -1358,9 +1770,25 @@
         "miss": false,
         "outcome": "expired"
       },
+      "ETH-1798502400000": {
+        "checkedAt": 1798506246641,
+        "closedAt": 1798506000000,
+        "feeOnly": false,
+        "loss": false,
+        "miss": true,
+        "outcome": "outside"
+      },
       "SOL-1798498800000": {
         "checkedAt": 1798502637351,
         "closedAt": 1798502400000,
+        "feeOnly": false,
+        "loss": false,
+        "miss": true,
+        "outcome": "outside"
+      },
+      "SOL-1798502400000": {
+        "checkedAt": 1798506246641,
+        "closedAt": 1798506000000,
         "feeOnly": false,
         "loss": false,
         "miss": true,
@@ -1373,22 +1801,30 @@
         "loss": true,
         "miss": true,
         "outcome": "stop"
+      },
+      "ZEC-1798502400000": {
+        "checkedAt": 1798506246641,
+        "closedAt": 1798506000000,
+        "feeOnly": false,
+        "loss": false,
+        "miss": false,
+        "outcome": "outside"
       }
     },
     "summary": {
-      "alternativeHits": 1,
+      "alternativeHits": 2,
       "avoidedLosses": 0,
-      "baselineHits": 2,
-      "baselinePerPlan": 0.0002533004,
+      "baselineHits": 3,
+      "baselinePerPlan": 0.0001266502,
       "baselineTrades": 2,
-      "comparable": 4,
-      "filteredPerPlan": 0.0002533004,
+      "comparable": 8,
+      "filteredPerPlan": 0.0001266502,
       "keptTrades": 2,
       "missedWins": 0,
       "missing": 0,
-      "paired": 4,
-      "skipped": 0,
-      "strict": 2
+      "paired": 8,
+      "skipped": 2,
+      "strict": 5
     },
     "version": "depth-1"
   },
@@ -1405,6 +1841,18 @@
       "start": 1798498800000,
       "verified15m": 4
     },
+    "BTC-1798502400000": {
+      "actual": "SHORT",
+      "checkedAt": 1798506235566,
+      "close": 48916.5,
+      "coin": "BTC",
+      "high": 49127.9,
+      "hit": false,
+      "low": 48887.2,
+      "open": 48996.0,
+      "start": 1798502400000,
+      "verified15m": 4
+    },
     "ETH-1798498800000": {
       "actual": "LONG",
       "checkedAt": 1798502626559,
@@ -1415,6 +1863,18 @@
       "low": 1554.61,
       "open": 1559.01,
       "start": 1798498800000,
+      "verified15m": 4
+    },
+    "ETH-1798502400000": {
+      "actual": "SHORT",
+      "checkedAt": 1798506235566,
+      "close": 1568.53,
+      "coin": "ETH",
+      "high": 1578.19,
+      "hit": false,
+      "low": 1568.04,
+      "open": 1573.74,
+      "start": 1798502400000,
       "verified15m": 4
     },
     "SOL-1798498800000": {
@@ -1429,6 +1889,18 @@
       "start": 1798498800000,
       "verified15m": 4
     },
+    "SOL-1798502400000": {
+      "actual": "SHORT",
+      "checkedAt": 1798506235566,
+      "close": 59.723,
+      "coin": "SOL",
+      "high": 60.189,
+      "hit": false,
+      "low": 59.711,
+      "open": 60.078,
+      "start": 1798502400000,
+      "verified15m": 4
+    },
     "ZEC-1798498800000": {
       "actual": "LONG",
       "checkedAt": 1798502626559,
@@ -1440,6 +1912,18 @@
       "open": 804.82,
       "start": 1798498800000,
       "verified15m": 4
+    },
+    "ZEC-1798502400000": {
+      "actual": "SHORT",
+      "checkedAt": 1798506235566,
+      "close": 813.11,
+      "coin": "ZEC",
+      "high": 820.36,
+      "hit": true,
+      "low": 811.85,
+      "open": 817.81,
+      "start": 1798502400000,
+      "verified15m": 4
     }
   },
   "start": 1798498800000,
@@ -1447,80 +1931,80 @@
   "summary": {
     "groups": {
       "BTC": {
-        "down": 0,
+        "down": 1,
         "flat": 0,
         "hits": 1,
-        "issued": 3,
-        "originalHits": 0,
-        "originalN": 1,
+        "issued": 4,
+        "originalHits": 1,
+        "originalN": 2,
         "pairedHits": 1,
-        "scored": 1,
+        "scored": 2,
         "up": 1
       },
       "ETH": {
-        "down": 0,
+        "down": 1,
         "flat": 0,
         "hits": 1,
-        "issued": 3,
+        "issued": 4,
         "originalHits": 0,
         "originalN": 0,
         "pairedHits": 0,
-        "scored": 1,
+        "scored": 2,
         "up": 1
       },
       "LONG": {
-        "down": 0,
+        "down": 3,
         "flat": 0,
         "hits": 2,
-        "issued": 6,
-        "originalHits": 0,
-        "originalN": 1,
+        "issued": 8,
+        "originalHits": 1,
+        "originalN": 2,
         "pairedHits": 1,
-        "scored": 2,
+        "scored": 5,
         "up": 2
       },
       "SHORT": {
-        "down": 0,
+        "down": 1,
+        "flat": 0,
+        "hits": 1,
+        "issued": 8,
+        "originalHits": 0,
+        "originalN": 1,
+        "pairedHits": 0,
+        "scored": 3,
+        "up": 2
+      },
+      "SOL": {
+        "down": 1,
         "flat": 0,
         "hits": 0,
-        "issued": 6,
+        "issued": 4,
         "originalHits": 0,
         "originalN": 1,
         "pairedHits": 0,
         "scored": 2,
-        "up": 2
-      },
-      "SOL": {
-        "down": 0,
-        "flat": 0,
-        "hits": 0,
-        "issued": 3,
-        "originalHits": 0,
-        "originalN": 1,
-        "pairedHits": 0,
-        "scored": 1,
         "up": 1
       },
       "ZEC": {
-        "down": 0,
+        "down": 1,
         "flat": 0,
-        "hits": 0,
-        "issued": 3,
+        "hits": 1,
+        "issued": 4,
         "originalHits": 0,
         "originalN": 0,
         "pairedHits": 0,
-        "scored": 1,
+        "scored": 2,
         "up": 1
       },
       "all": {
-        "down": 0,
+        "down": 4,
         "flat": 0,
-        "hits": 2,
-        "issued": 12,
-        "originalHits": 0,
-        "originalN": 2,
+        "hits": 3,
+        "issued": 16,
+        "originalHits": 1,
+        "originalN": 3,
         "pairedHits": 1,
-        "scored": 4,
+        "scored": 8,
         "up": 4
       }
     },
@@ -1534,7 +2018,7 @@
     "ZEC",
     "SOL"
   ],
-  "updatedAt": 1798502653887,
+  "updatedAt": 1798506261641,
   "venue": "BingX",
   "version": 1
 }
