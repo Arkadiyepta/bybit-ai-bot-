@@ -150,3 +150,45 @@ separately. No authenticated market endpoints or orders are used by v2.
   the historical test. The existing scheduled data workflow publishes the new
   journal using a compare-before-write guard and publication lead check. All
   readers can audit the first publication via GitHub commits.
+
+## Strategy v3.1 — new prospective H1 test
+
+The night journal and v2 journal remain separate and append-only. At deployment
+the v2 first hour (11:00–12:00 MSK) was still open and its four plans were WAIT;
+there was no completed live evidence to claim a v2 failure or success.
+
+- v3.1 fixes its H1 prediction cutoff at T−45 minutes, using the first closed
+  15m bar of the preceding hour plus 200 completed H1 bars, BTC correlation and
+  partial move, and synchronous Binance H1 taker-volume features. Each score is
+  trained on 432 previously resolved H1 labels. Direction is recorded even if
+  trading filters refuse entry. A missing input is retried before the deadline;
+  a started hour is never backfilled. Exact source data and late publication
+  checks remain required.
+- Before a simulated entry, the previous 96 resolved model predictions must
+  exceed both always-LONG and always-SHORT and reach >=55%. This is a conservative
+  screening rule, not a significance claim. The tested directional score is
+  not a calibrated probability. The unfiltered v3 position is recorded as a
+  hypothetical comparison, independently of live depth, CoinGlass, funding,
+  OI and macro gates.
+- Fixed pre-hour breakout level, entry range, SL and TP. A completed M5
+  directional body must break the level, and a later completed M5 must retest
+  and close through it. The entry is simulated at M1 open one full minute
+  after retest confirmation, subject to the published range, hold and net
+  reward/risk >=1.5, estimated target net >=0.2%. Entry disallowed if SL is
+  reached before confirmation. No wick-only entry. Minute covering TP+SL is
+  ambiguous. Final OHLC independently reconciled H1/M15/M5/M1. Preliminary
+  status may be updated on each data collection; only closed-hour verified
+  results are final. Fee and slippage assumptions match v2.
+- Historical comparison December 2–10 UTC, 768 observations and 46,080
+  minutes: raw directional hits 379/768, always-LONG 372, always-SHORT 395.
+  v2 mean +0.014917% per common plan (12 entries); unfiltered v3 −0.001639%
+  (30 entries); v3.1 quality-filtered +0.001093% (4 entries). The quality
+  filter was added after the initial v3 comparison, so the repeat is
+  exploratory. Four entries cannot establish an edge; v2 outperformed v3.1
+  on this sample. Live order book, funding, OI, CoinGlass and news were not
+  reconstructed. See the separate report and reproducible script.
+- Existing workflow starts a fixed 168-hour v3.1 paper experiment, at most
+  672 advance calls. It continues v2 as a comparator. Direction accuracy,
+  eligible plans, execution, missed hours, and cost-adjusted per-plan results
+  are stored separately. GitHub schedules may be delayed; missed predictions
+  remain missing. No order placement or credentials in v3.

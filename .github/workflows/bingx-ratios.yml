@@ -19,6 +19,8 @@ on:
       - 'scripts/paper.py'
       - 'scripts/liquidity.py'
       - 'scripts/strategy_v2*.py'
+      - 'scripts/strategy_v3*.py'
+      - 'tests/test_strategy_v3.py'
       - 'tests/test_strategy_v2.py'
       - 'tests/test_liquidity.py'
       - 'tests/test_paper.py'
@@ -35,7 +37,7 @@ jobs:
   snapshot:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
       - name: Collect synchronized market data
@@ -80,6 +82,19 @@ jobs:
           if [ -s "$RUNNER_TEMP/events.tmp" ]; then
             mv "$RUNNER_TEMP/events.tmp" "$RUNNER_TEMP/events.json"
           fi
+      - name: Prospective v3 public experiment
+        id: strategy3
+        continue-on-error: true
+        shell: bash
+        run: |
+          set -euo pipefail
+          previous=-
+          if git cat-file -e FETCH_HEAD:strategy-v3.json 2>/dev/null; then
+            previous="$RUNNER_TEMP/previous-strategy3.json"
+            git show FETCH_HEAD:strategy-v3.json > "$previous"
+          fi
+          python3 -B scripts/strategy_v3_run.py "$previous" "$RUNNER_TEMP/strategy-v3.tmp" --market "$RUNNER_TEMP/market.json"
+          mv "$RUNNER_TEMP/strategy-v3.tmp" "$RUNNER_TEMP/strategy-v3.json"
       - name: Prospective v2 public experiment
         id: strategy
         continue-on-error: true
@@ -94,6 +109,7 @@ jobs:
           python3 -B scripts/strategy_v2_run.py "$previous" "$RUNNER_TEMP/strategy-v2.tmp" --market "$RUNNER_TEMP/market.json"
           mv "$RUNNER_TEMP/strategy-v2.tmp" "$RUNNER_TEMP/strategy-v2.json"
       - name: Fetch BingX account statistics
+        continue-on-error: true
         env:
           BINGX_API_KEY: ${{ secrets.BINGX_API_KEY }}
           BINGX_API_SECRET: ${{ secrets.BINGX_API_SECRET }}
@@ -111,8 +127,10 @@ jobs:
             if [ "$status" -ne 2 ]; then exit "$status"; fi
             git switch --orphan bingx-data
           fi
-          cp "$RUNNER_TEMP/ratios.json" ratios.json
-          git add -- ratios.json
+          if [ -s "$RUNNER_TEMP/ratios.json" ]; then
+            cp "$RUNNER_TEMP/ratios.json" ratios.json
+            git add -- ratios.json
+          fi
           if [ -s "$RUNNER_TEMP/market.json" ]; then
             cp "$RUNNER_TEMP/market.json" market.json
             git add -- market.json
@@ -160,11 +178,33 @@ jobs:
               echo "::notice::Strategy journal advanced concurrently. Recheck next run."
             fi
           fi
+          if [ -s "$RUNNER_TEMP/strategy-v3.json" ]; then
+            if { [ ! -e strategy-v3.json ] && [ ! -e "$RUNNER_TEMP/previous-strategy3.json" ]; } ||
+                cmp -s strategy-v3.json "$RUNNER_TEMP/previous-strategy3.json"; then
+              if python3 -B - "$RUNNER_TEMP/previous-strategy3.json" "$RUNNER_TEMP/strategy-v3.json" <<'PYCODE'
+          import json, pathlib, sys, time
+          previous=pathlib.Path(sys.argv[1])
+          before=json.loads(previous.read_text()) if previous.exists() else {"calls":{},"results":{}}
+          after=json.loads(pathlib.Path(sys.argv[2]).read_text())
+          for field in ("calls","results"):
+              if any(after[field].get(k)!=v for k,v in before[field].items()):
+                  raise SystemExit("Previous records changed")
+          if any(v["start"]<=time.time()*1000+90_000 for k,v in after["calls"].items() if k not in before["calls"]):
+              raise SystemExit("Too late to publish; retry next full hour")
+          PYCODE
+              then
+                cp "$RUNNER_TEMP/strategy-v3.json" strategy-v3.json
+                git add -- strategy-v3.json
+              fi
+            else
+              echo "::notice::Strategy v3 journal advanced concurrently. Recheck next run."
+            fi
+          fi
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'Refresh CoinGlass, exchange statistics and hourly forecasts'
           git push origin "HEAD:$ref"
       - name: Report unavailable data or forecast failure
-        if: steps.market.outcome == 'failure' || steps.hourly.outcome == 'failure' || steps.events.outcome == 'failure' || steps.strategy.outcome == 'failure'
+        if: steps.market.outcome == 'failure' || steps.hourly.outcome == 'failure' || steps.events.outcome == 'failure' || steps.strategy.outcome == 'failure' || steps.strategy3.outcome == 'failure'
         run: exit 1
