@@ -1,0 +1,510 @@
+{
+  "calls": {
+    "BTC-1798531200000": {
+      "asOf": 1798527600000,
+      "atr": 304.064286,
+      "btcTrend": "SHORT",
+      "candidate": "SHORT",
+      "coin": "BTC",
+      "correlation": 1.0,
+      "direction": "WAIT",
+      "features": {
+        "atr": 304.064286,
+        "change6h": -3.48e-05,
+        "close": 48914.8,
+        "ema20": 48833.72565,
+        "ema50": 48914.389129,
+        "pattern": "range",
+        "priorHigh": 49280.5,
+        "priorLow": 48226.4,
+        "relativeVolume": 0.411,
+        "rsi": 52.34
+      },
+      "issuedAt": 1798530891448,
+      "marketEvidence": {
+        "book": {
+          "ask": 48607.9,
+          "askUsdt": 70006177.2,
+          "bid": 48607.8,
+          "bidUsdt": 72113724.82,
+          "spreadBps": 0.020573,
+          "time": 1798530886592
+        },
+        "coinglass": {
+          "change24h": 0.0051,
+          "liquidated24hUsd": 57660000.0,
+          "liquidatedLongUsd": 19100000.0,
+          "liquidatedShortUsd": 38560000.0,
+          "openInterestUsd": 35030000000.0,
+          "time": 1798530240000,
+          "volume24hUsd": 48250000000.0,
+          "weightedFunding": 2.6e-05
+        },
+        "crypto": [
+          {
+            "coins": [
+              "BTC"
+            ],
+            "source": "GitHub",
+            "time": 1798527158000,
+            "title": "BTC · bitcoin/bitcoin v32.2",
+            "url": "https://github.com/bitcoin/bitcoin/releases/tag/v32.2"
+          }
+        ],
+        "fundingBingx": {
+          "rate": 5.9e-05,
+          "time": 1798502400000
+        },
+        "macro": {
+          "checkedAt": 1798530883454,
+          "events": [],
+          "failed": [],
+          "headlines": [
+            {
+              "firstSeen": 1798530876669,
+              "kind": "media",
+              "published": 1798529821000,
+              "source": "CNBC · мир",
+              "title": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
+              "topic": "Рынки",
+              "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+            },
+            {
+              "firstSeen": 1798530879167,
+              "kind": "media",
+              "published": 1798527912000,
+              "source": "Al Jazeera",
+              "title": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
+              "topic": "Политика и конфликты",
+              "url": "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba"
+            },
+            {
+              "firstSeen": 1798530879167,
+              "kind": "media",
+              "published": 1798526278000,
+              "source": "Al Jazeera",
+              "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
+              "topic": "Энергия и поставки",
+              "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz"
+            },
+            {
+              "firstSeen": 1798530879167,
+              "kind": "media",
+              "published": 1798525885000,
+              "source": "Al Jazeera",
+              "title": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
+              "topic": "Политика и конфликты",
+              "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties"
+            },
+            {
+              "firstSeen": 1798530876669,
+              "kind": "media",
+              "published": 1798525247000,
+              "source": "CNBC · мир",
+              "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+              "topic": "Рынки",
+              "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html"
+            }
+          ],
+          "newsFailed": [],
+          "recentOfficial": []
+        },
+        "oiBinance": {
+          "change1h": -0.0054703281314507635,
+          "time": 1798530300000,
+          "usd": 5767958827.063069
+        }
+      },
+      "previousRule": "WAIT",
+      "reasons": [
+        "ema_rsi",
+        "volume",
+        "cost"
+      ],
+      "reference": {
+        "entry": 48914.8,
+        "netRR": 1.1819,
+        "stop": 49097.3,
+        "target": 48549.8,
+        "targetNet": 0.006068392
+      },
+      "relativeTurnover": 0.5177600578356485,
+      "start": 1798531200000,
+      "takerBuyShare": 0.41970594509683673
+    },
+    "ETH-1798531200000": {
+      "asOf": 1798527600000,
+      "atr": 11.617857,
+      "btcTrend": "SHORT",
+      "candidate": "WAIT",
+      "coin": "ETH",
+      "correlation": 0.9114189177027653,
+      "direction": "WAIT",
+      "features": {
+        "atr": 11.617857,
+        "change6h": 0.0017022,
+        "close": 1571.2,
+        "ema20": 1564.438808,
+        "ema50": 1564.931917,
+        "pattern": "range",
+        "priorHigh": 1586.48,
+        "priorLow": 1532.29,
+        "relativeVolume": 0.394,
+        "rsi": 55.65
+      },
+      "issuedAt": 1798530891448,
+      "marketEvidence": {
+        "book": {
+          "ask": 1558.9,
+          "askUsdt": 29294112.64,
+          "bid": 1558.89,
+          "bidUsdt": 27958271.54,
+          "spreadBps": 0.064148,
+          "time": 1798530886581
+        },
+        "coinglass": {
+          "change24h": 0.011399999999999999,
+          "liquidated24hUsd": 41660000.0,
+          "liquidatedLongUsd": 15590000.0,
+          "liquidatedShortUsd": 26070000.0,
+          "openInterestUsd": 19460000000.0,
+          "time": 1798530240000,
+          "volume24hUsd": 22860000000.0,
+          "weightedFunding": 3.6e-05
+        },
+        "crypto": [],
+        "fundingBingx": {
+          "rate": 5e-05,
+          "time": 1798502400000
+        },
+        "macro": {
+          "checkedAt": 1798530883454,
+          "events": [],
+          "failed": [],
+          "headlines": [
+            {
+              "firstSeen": 1798530876669,
+              "kind": "media",
+              "published": 1798529821000,
+              "source": "CNBC · мир",
+              "title": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
+              "topic": "Рынки",
+              "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+            },
+            {
+              "firstSeen": 1798530879167,
+              "kind": "media",
+              "published": 1798527912000,
+              "source": "Al Jazeera",
+              "title": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
+              "topic": "Политика и конфликты",
+              "url": "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba"
+            },
+            {
+              "firstSeen": 1798530879167,
+              "kind": "media",
+              "published": 1798526278000,
+              "source": "Al Jazeera",
+              "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
+              "topic": "Энергия и поставки",
+              "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz"
+            },
+            {
+              "firstSeen": 1798530879167,
+              "kind": "media",
+              "published": 1798525885000,
+              "source": "Al Jazeera",
+              "title": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
+              "topic": "Политика и конфликты",
+              "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties"
+            },
+            {
+              "firstSeen": 1798530876669,
+              "kind": "media",
+              "published": 1798525247000,
+              "source": "CNBC · мир",
+              "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+              "topic": "Рынки",
+              "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html"
+            }
+          ],
+          "newsFailed": [],
+          "recentOfficial": []
+        },
+        "oiBinance": {
+          "change1h": -0.0010211018642846126,
+          "time": 1798530300000,
+          "usd": 4383523015.641719
+        }
+      },
+      "previousRule": "WAIT",
+      "reasons": [
+        "trend",
+        "volume"
+      ],
+      "reference": null,
+      "relativeTurnover": 0.764770615925351,
+      "start": 1798531200000,
+      "takerBuyShare": 0.37504014480373027
+    },
+    "SOL-1798531200000": {
+      "asOf": 1798527600000,
+      "atr": 0.4365,
+      "btcTrend": "SHORT",
+      "candidate": "WAIT",
+      "coin": "SOL",
+      "correlation": 0.877282488535863,
+      "direction": "WAIT",
+      "features": {
+        "atr": 0.4365,
+        "change6h": 0.0059441,
+        "close": 60.078,
+        "ema20": 59.673258,
+        "ema50": 59.690167,
+        "pattern": "range",
+        "priorHigh": 60.444,
+        "priorLow": 58.53,
+        "relativeVolume": 1.531,
+        "rsi": 59.77
+      },
+      "issuedAt": 1798530891448,
+      "marketEvidence": {
+        "book": {
+          "ask": 59.768,
+          "askUsdt": 3478204.26,
+          "bid": 59.767,
+          "bidUsdt": 3727636.96,
+          "spreadBps": 0.167315,
+          "time": 1798530886548
+        },
+        "coinglass": {
+          "change24h": 0.042300000000000004,
+          "liquidated24hUsd": 2610000.0,
+          "liquidatedLongUsd": 758160.0,
+          "liquidatedShortUsd": 1850000.0,
+          "openInterestUsd": 3570000000.0,
+          "time": 1798530420000,
+          "volume24hUsd": 4019999999.9999995,
+          "weightedFunding": 7.900000000000001e-05
+        },
+        "crypto": [],
+        "fundingBingx": {
+          "rate": 9.7e-05,
+          "time": 1798502400000
+        },
+        "macro": {
+          "checkedAt": 1798530883454,
+          "events": [],
+          "failed": [],
+          "headlines": [
+            {
+              "firstSeen": 1798530876669,
+              "kind": "media",
+              "published": 1798529821000,
+              "source": "CNBC · мир",
+              "title": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
+              "topic": "Рынки",
+              "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+            },
+            {
+              "firstSeen": 1798530879167,
+              "kind": "media",
+              "published": 1798527912000,
+              "source": "Al Jazeera",
+              "title": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
+              "topic": "Политика и конфликты",
+              "url": "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba"
+            },
+            {
+              "firstSeen": 1798530879167,
+              "kind": "media",
+              "published": 1798526278000,
+              "source": "Al Jazeera",
+              "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
+              "topic": "Энергия и поставки",
+              "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz"
+            },
+            {
+              "firstSeen": 1798530879167,
+              "kind": "media",
+              "published": 1798525885000,
+              "source": "Al Jazeera",
+              "title": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
+              "topic": "Политика и конфликты",
+              "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties"
+            },
+            {
+              "firstSeen": 1798530876669,
+              "kind": "media",
+              "published": 1798525247000,
+              "source": "CNBC · мир",
+              "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+              "topic": "Рынки",
+              "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html"
+            }
+          ],
+          "newsFailed": [],
+          "recentOfficial": []
+        },
+        "oiBinance": {
+          "change1h": -0.0016700554594896166,
+          "time": 1798530300000,
+          "usd": 588771638.1425
+        }
+      },
+      "previousRule": "WAIT",
+      "reasons": [
+        "trend"
+      ],
+      "reference": null,
+      "relativeTurnover": 0.5501531084491987,
+      "start": 1798531200000,
+      "takerBuyShare": 0.422490454657402
+    },
+    "ZEC-1798531200000": {
+      "asOf": 1798527600000,
+      "atr": 10.46,
+      "btcTrend": "SHORT",
+      "candidate": "LONG",
+      "coin": "ZEC",
+      "correlation": 0.7136688916573465,
+      "direction": "WAIT",
+      "features": {
+        "atr": 10.46,
+        "change6h": 0.0113515,
+        "close": 822.34,
+        "ema20": 809.504032,
+        "ema50": 802.671958,
+        "pattern": "range",
+        "priorHigh": 832.42,
+        "priorLow": 781.04,
+        "relativeVolume": 0.25,
+        "rsi": 62.48
+      },
+      "issuedAt": 1798530891448,
+      "marketEvidence": {
+        "book": {
+          "ask": 815.97,
+          "askUsdt": 3109398.36,
+          "bid": 815.96,
+          "bidUsdt": 972479.27,
+          "spreadBps": 0.122554,
+          "time": 1798530886545
+        },
+        "coinglass": {
+          "change24h": 0.11259999999999999,
+          "liquidated24hUsd": 5460000.0,
+          "liquidatedLongUsd": 1250000.0,
+          "liquidatedShortUsd": 4210000.0,
+          "openInterestUsd": 1820000000.0,
+          "time": 1798530360000,
+          "volume24hUsd": 4290000000.0,
+          "weightedFunding": 8e-05
+        },
+        "crypto": [],
+        "fundingBingx": {
+          "rate": 0.0001,
+          "time": 1798502400000
+        },
+        "macro": {
+          "checkedAt": 1798530883454,
+          "events": [],
+          "failed": [],
+          "headlines": [
+            {
+              "firstSeen": 1798530876669,
+              "kind": "media",
+              "published": 1798529821000,
+              "source": "CNBC · мир",
+              "title": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
+              "topic": "Рынки",
+              "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+            },
+            {
+              "firstSeen": 1798530879167,
+              "kind": "media",
+              "published": 1798527912000,
+              "source": "Al Jazeera",
+              "title": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
+              "topic": "Политика и конфликты",
+              "url": "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba"
+            },
+            {
+              "firstSeen": 1798530879167,
+              "kind": "media",
+              "published": 1798526278000,
+              "source": "Al Jazeera",
+              "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
+              "topic": "Энергия и поставки",
+              "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz"
+            },
+            {
+              "firstSeen": 1798530879167,
+              "kind": "media",
+              "published": 1798525885000,
+              "source": "Al Jazeera",
+              "title": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
+              "topic": "Политика и конфликты",
+              "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties"
+            },
+            {
+              "firstSeen": 1798530876669,
+              "kind": "media",
+              "published": 1798525247000,
+              "source": "CNBC · мир",
+              "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+              "topic": "Рынки",
+              "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html"
+            }
+          ],
+          "newsFailed": [],
+          "recentOfficial": []
+        },
+        "oiBinance": {
+          "change1h": -0.01634892657485032,
+          "time": 1798530300000,
+          "usd": 424659223.8241278
+        }
+      },
+      "previousRule": "LONG",
+      "reasons": [
+        "btc_conflict",
+        "volume",
+        "flow"
+      ],
+      "reference": {
+        "entry": 822.34,
+        "netRR": 1.535,
+        "stop": 816.06,
+        "target": 834.9,
+        "targetNet": 0.0138600259
+      },
+      "relativeTurnover": 0.6079460064477519,
+      "start": 1798531200000,
+      "takerBuyShare": 0.44713397334574434
+    }
+  },
+  "end": 1799136000000,
+  "results": {},
+  "start": 1798531200000,
+  "summary": {
+    "alwaysLong": 0,
+    "alwaysLongOnSignals": 0,
+    "alwaysShort": 0,
+    "alwaysShortOnSignals": 0,
+    "ambiguous": 0,
+    "closed": 0,
+    "directional": 0,
+    "hits": 0,
+    "issued": 4,
+    "meanPerPlanPct": null,
+    "missing": 0,
+    "noEntry": 0,
+    "pending": 0,
+    "verified": 0,
+    "wait": 4,
+    "wins": 0
+  },
+  "updatedAt": 1798530895341,
+  "version": "trend-confirm-v2.0"
+}
