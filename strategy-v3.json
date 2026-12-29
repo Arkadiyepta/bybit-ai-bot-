@@ -871,6 +871,185 @@
       "start": 1798549200000,
       "takerBuyShare": 0.5553191433288072
     },
+    "BTC-1798552800000": {
+      "asOf": 1798550100000,
+      "atr": 356.542857,
+      "btcMoveATR": -0.17136789813741393,
+      "btcPartial": {
+        "close": 48285.5,
+        "high": 48367.0,
+        "low": 48231.4,
+        "open": 48346.6,
+        "time": 1798549200000,
+        "volume": 147.0086
+      },
+      "btcTrend": "SHORT",
+      "candidate": "LONG",
+      "coin": "BTC",
+      "correlation": 1.0,
+      "direction": "WAIT",
+      "features": {
+        "atr": 356.542857,
+        "change6h": -0.0116161,
+        "close": 48346.6,
+        "ema20": 48651.626514,
+        "ema50": 48813.033239,
+        "pattern": "range",
+        "priorHigh": 49280.5,
+        "priorLow": 48151.8,
+        "relativeVolume": 0.865,
+        "rsi": 40.62
+      },
+      "forecast": "LONG",
+      "issuedAt": 1798551386659,
+      "marketEvidence": {
+        "book": {
+          "ask": 48234.5,
+          "askUsdt": 79118892.33,
+          "bid": 48234.4,
+          "bidUsdt": 66797205.0,
+          "spreadBps": 0.020732,
+          "time": 1798551384499
+        },
+        "coinglass": {
+          "change24h": -0.02,
+          "liquidated24hUsd": 61440000.0,
+          "liquidatedLongUsd": 32820000.0,
+          "liquidatedShortUsd": 28630000.0,
+          "openInterestUsd": 34890000000.0,
+          "time": 1798550880000,
+          "volume24hUsd": 46860000000.0,
+          "weightedFunding": 5.999999999999999e-06
+        },
+        "crypto": [
+          {
+            "coins": [
+              "BTC"
+            ],
+            "source": "CoinDesk",
+            "time": 1798549132000,
+            "title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
+            "url": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve"
+          },
+          {
+            "coins": [
+              "BTC"
+            ],
+            "source": "Cointelegraph",
+            "time": 1798546314000,
+            "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+            "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+          }
+        ],
+        "fundingBingx": {
+          "rate": 3.42e-05,
+          "time": 1798531200000
+        },
+        "macro": {
+          "checkedAt": 1798551378999,
+          "events": [],
+          "failed": [],
+          "headlines": [
+            {
+              "firstSeen": 1798551375842,
+              "kind": "media",
+              "published": 1798550147000,
+              "source": "CNBC · мир",
+              "title": "S&P 500 futures are lower after major averages kick off final trading week of 2026 on a losing note: Live updates",
+              "topic": "Рынки",
+              "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+            },
+            {
+              "firstSeen": 1798551375842,
+              "kind": "media",
+              "published": 1798549910000,
+              "source": "CNBC · мир",
+              "title": "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
+              "topic": "Политика и конфликты",
+              "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+            },
+            {
+              "firstSeen": 1798551375891,
+              "kind": "media",
+              "published": 1798549910000,
+              "source": "CNBC · политика",
+              "title": "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
+              "topic": "Политика и конфликты",
+              "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+            },
+            {
+              "firstSeen": 1798551375842,
+              "kind": "media",
+              "published": 1798549211000,
+              "source": "CNBC · мир",
+              "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+              "topic": "Энергия и поставки",
+              "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+            },
+            {
+              "firstSeen": 1798551375891,
+              "kind": "media",
+              "published": 1798549211000,
+              "source": "CNBC · политика",
+              "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+              "topic": "Энергия и поставки",
+              "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+            },
+            {
+              "firstSeen": 1798551376379,
+              "kind": "media",
+              "published": 1798548957000,
+              "source": "Financial Times",
+              "title": "World leaders intensify condemnation of US strikes on Cuba",
+              "topic": "Политика и конфликты",
+              "url": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd"
+            }
+          ],
+          "newsFailed": [],
+          "recentOfficial": []
+        },
+        "oiBinance": {
+          "change1h": 0.0005933139758136363,
+          "time": 1798551000000,
+          "usd": 5771008596.076312
+        }
+      },
+      "modelScore": 0.01140842,
+      "partial": {
+        "close": 48285.5,
+        "high": 48367.0,
+        "low": 48231.4,
+        "open": 48346.6,
+        "time": 1798549200000,
+        "volume": 147.0086
+      },
+      "partialMoveATR": -0.17136789813741393,
+      "previousRule": "SHORT",
+      "reasons": [
+        "weak_score",
+        "weak_skill"
+      ],
+      "reference": {
+        "entry": 48367.0,
+        "entryLimit": 48491.7,
+        "netRR": 1.915931,
+        "stop": 48135.2,
+        "target": 49008.7,
+        "targetNet": 0.0118556534,
+        "trigger": 48367.0
+      },
+      "relativeTurnover": 0.5735672596289074,
+      "shadowDirection": "WAIT",
+      "skill": {
+        "alwaysLong": 44,
+        "alwaysShort": 52,
+        "hits": 45,
+        "n": 96,
+        "passGate": false
+      },
+      "start": 1798552800000,
+      "takerBuyShare": 0.5345312488750743
+    },
     "ETH-1798534800000": {
       "asOf": 1798532100000,
       "atr": 12.525,
@@ -1666,6 +1845,165 @@
       },
       "start": 1798549200000,
       "takerBuyShare": 0.4871037360926423
+    },
+    "ETH-1798552800000": {
+      "asOf": 1798550100000,
+      "atr": 12.845714,
+      "btcMoveATR": -0.17136789813741393,
+      "btcPartial": {
+        "close": 48285.5,
+        "high": 48367.0,
+        "low": 48231.4,
+        "open": 48346.6,
+        "time": 1798549200000,
+        "volume": 147.0086
+      },
+      "btcTrend": "SHORT",
+      "candidate": "LONG",
+      "coin": "ETH",
+      "correlation": 0.9215548697030362,
+      "direction": "WAIT",
+      "features": {
+        "atr": 12.845714,
+        "change6h": -0.0139384,
+        "close": 1549.3,
+        "ema20": 1559.019228,
+        "ema50": 1562.331146,
+        "pattern": "range",
+        "priorHigh": 1586.48,
+        "priorLow": 1544.44,
+        "relativeVolume": 0.59,
+        "rsi": 42.23
+      },
+      "forecast": "LONG",
+      "issuedAt": 1798551386659,
+      "marketEvidence": {
+        "book": {
+          "ask": 1548.44,
+          "askUsdt": 30362798.22,
+          "bid": 1548.43,
+          "bidUsdt": 24592438.55,
+          "spreadBps": 0.064581,
+          "time": 1798551384478
+        },
+        "coinglass": {
+          "change24h": -0.0125,
+          "liquidated24hUsd": 39640000.0,
+          "liquidatedLongUsd": 15420000.0,
+          "liquidatedShortUsd": 24220000.0,
+          "openInterestUsd": 19310000000.0,
+          "time": 1798551120000,
+          "volume24hUsd": 22600000000.0,
+          "weightedFunding": 4.4000000000000006e-05
+        },
+        "crypto": [],
+        "fundingBingx": {
+          "rate": 5e-05,
+          "time": 1798531200000
+        },
+        "macro": {
+          "checkedAt": 1798551378999,
+          "events": [],
+          "failed": [],
+          "headlines": [
+            {
+              "firstSeen": 1798551375842,
+              "kind": "media",
+              "published": 1798550147000,
+              "source": "CNBC · мир",
+              "title": "S&P 500 futures are lower after major averages kick off final trading week of 2026 on a losing note: Live updates",
+              "topic": "Рынки",
+              "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+            },
+            {
+              "firstSeen": 1798551375842,
+              "kind": "media",
+              "published": 1798549910000,
+              "source": "CNBC · мир",
+              "title": "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
+              "topic": "Политика и конфликты",
+              "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+            },
+            {
+              "firstSeen": 1798551375891,
+              "kind": "media",
+              "published": 1798549910000,
+              "source": "CNBC · политика",
+              "title": "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
+              "topic": "Политика и конфликты",
+              "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+            },
+            {
+              "firstSeen": 1798551375842,
+              "kind": "media",
+              "published": 1798549211000,
+              "source": "CNBC · мир",
+              "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+              "topic": "Энергия и поставки",
+              "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+            },
+            {
+              "firstSeen": 1798551375891,
+              "kind": "media",
+              "published": 1798549211000,
+              "source": "CNBC · политика",
+              "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+              "topic": "Энергия и поставки",
+              "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+            },
+            {
+              "firstSeen": 1798551376379,
+              "kind": "media",
+              "published": 1798548957000,
+              "source": "Financial Times",
+              "title": "World leaders intensify condemnation of US strikes on Cuba",
+              "topic": "Политика и конфликты",
+              "url": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd"
+            }
+          ],
+          "newsFailed": [],
+          "recentOfficial": []
+        },
+        "oiBinance": {
+          "change1h": 0.0015662962472422493,
+          "time": 1798551000000,
+          "usd": 4375973133.062
+        }
+      },
+      "modelScore": 0.10836806,
+      "partial": {
+        "close": 1548.3,
+        "high": 1551.4,
+        "low": 1545.63,
+        "open": 1549.3,
+        "time": 1798549200000,
+        "volume": 698.2
+      },
+      "partialMoveATR": -0.07784697682043988,
+      "previousRule": "SHORT",
+      "reasons": [
+        "weak_skill"
+      ],
+      "reference": {
+        "entry": 1551.4,
+        "entryLimit": 1555.89,
+        "netRR": 1.990455,
+        "stop": 1543.05,
+        "target": 1574.52,
+        "targetNet": 0.0134895403,
+        "trigger": 1551.4
+      },
+      "relativeTurnover": 0.6664035516925498,
+      "shadowDirection": "LONG",
+      "skill": {
+        "alwaysLong": 44,
+        "alwaysShort": 52,
+        "hits": 49,
+        "n": 96,
+        "passGate": false
+      },
+      "start": 1798552800000,
+      "takerBuyShare": 0.528419105433951
     },
     "SOL-1798534800000": {
       "asOf": 1798532100000,
@@ -2463,6 +2801,167 @@
       "start": 1798549200000,
       "takerBuyShare": 0.5368229904151597
     },
+    "SOL-1798552800000": {
+      "asOf": 1798550100000,
+      "atr": 0.440286,
+      "btcMoveATR": -0.17136789813741393,
+      "btcPartial": {
+        "close": 48285.5,
+        "high": 48367.0,
+        "low": 48231.4,
+        "open": 48346.6,
+        "time": 1798549200000,
+        "volume": 147.0086
+      },
+      "btcTrend": "SHORT",
+      "candidate": "LONG",
+      "coin": "SOL",
+      "correlation": 0.8970613592590099,
+      "direction": "WAIT",
+      "features": {
+        "atr": 0.440286,
+        "change6h": -0.0083891,
+        "close": 59.574,
+        "ema20": 59.651376,
+        "ema50": 59.677816,
+        "pattern": "range",
+        "priorHigh": 60.444,
+        "priorLow": 59.041,
+        "relativeVolume": 0.291,
+        "rsi": 48.84
+      },
+      "forecast": "LONG",
+      "issuedAt": 1798551386659,
+      "marketEvidence": {
+        "book": {
+          "ask": 59.513,
+          "askUsdt": 2994845.92,
+          "bid": 59.512,
+          "bidUsdt": 4004120.08,
+          "spreadBps": 0.168032,
+          "time": 1798551384432
+        },
+        "coinglass": {
+          "change24h": -0.0089,
+          "liquidated24hUsd": 2620000.0,
+          "liquidatedLongUsd": 983930.0,
+          "liquidatedShortUsd": 1640000.0,
+          "openInterestUsd": 3510000000.0,
+          "time": 1798551060000,
+          "volume24hUsd": 3960000000.0,
+          "weightedFunding": 8.5e-05
+        },
+        "crypto": [],
+        "fundingBingx": {
+          "rate": 0.0001,
+          "time": 1798531200000
+        },
+        "macro": {
+          "checkedAt": 1798551378999,
+          "events": [],
+          "failed": [],
+          "headlines": [
+            {
+              "firstSeen": 1798551375842,
+              "kind": "media",
+              "published": 1798550147000,
+              "source": "CNBC · мир",
+              "title": "S&P 500 futures are lower after major averages kick off final trading week of 2026 on a losing note: Live updates",
+              "topic": "Рынки",
+              "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+            },
+            {
+              "firstSeen": 1798551375842,
+              "kind": "media",
+              "published": 1798549910000,
+              "source": "CNBC · мир",
+              "title": "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
+              "topic": "Политика и конфликты",
+              "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+            },
+            {
+              "firstSeen": 1798551375891,
+              "kind": "media",
+              "published": 1798549910000,
+              "source": "CNBC · политика",
+              "title": "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
+              "topic": "Политика и конфликты",
+              "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+            },
+            {
+              "firstSeen": 1798551375842,
+              "kind": "media",
+              "published": 1798549211000,
+              "source": "CNBC · мир",
+              "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+              "topic": "Энергия и поставки",
+              "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+            },
+            {
+              "firstSeen": 1798551375891,
+              "kind": "media",
+              "published": 1798549211000,
+              "source": "CNBC · политика",
+              "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+              "topic": "Энергия и поставки",
+              "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+            },
+            {
+              "firstSeen": 1798551376379,
+              "kind": "media",
+              "published": 1798548957000,
+              "source": "Financial Times",
+              "title": "World leaders intensify condemnation of US strikes on Cuba",
+              "topic": "Политика и конфликты",
+              "url": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd"
+            }
+          ],
+          "newsFailed": [],
+          "recentOfficial": []
+        },
+        "oiBinance": {
+          "change1h": -0.0011196139522520188,
+          "time": 1798551000000,
+          "usd": 583692488.3572875
+        }
+      },
+      "modelScore": 0.04761689,
+      "partial": {
+        "close": 59.511,
+        "high": 59.615,
+        "low": 59.455,
+        "open": 59.574,
+        "time": 1798549200000,
+        "volume": 5393.35
+      },
+      "partialMoveATR": -0.1430888104550117,
+      "previousRule": "SHORT",
+      "reasons": [
+        "weak_score",
+        "volume",
+        "weak_skill"
+      ],
+      "reference": {
+        "entry": 59.615,
+        "entryLimit": 59.769,
+        "netRR": 1.912128,
+        "stop": 59.328,
+        "target": 60.407,
+        "targetNet": 0.0118735739,
+        "trigger": 59.615
+      },
+      "relativeTurnover": 0.4964626361130258,
+      "shadowDirection": "WAIT",
+      "skill": {
+        "alwaysLong": 43,
+        "alwaysShort": 53,
+        "hits": 40,
+        "n": 96,
+        "passGate": false
+      },
+      "start": 1798552800000,
+      "takerBuyShare": 0.5250520995156001
+    },
     "ZEC-1798534800000": {
       "asOf": 1798532100000,
       "atr": 10.743571,
@@ -3257,27 +3756,188 @@
       },
       "start": 1798549200000,
       "takerBuyShare": 0.5436472256893423
+    },
+    "ZEC-1798552800000": {
+      "asOf": 1798550100000,
+      "atr": 9.444286,
+      "btcMoveATR": -0.17136789813741393,
+      "btcPartial": {
+        "close": 48285.5,
+        "high": 48367.0,
+        "low": 48231.4,
+        "open": 48346.6,
+        "time": 1798549200000,
+        "volume": 147.0086
+      },
+      "btcTrend": "SHORT",
+      "candidate": "SHORT",
+      "coin": "ZEC",
+      "correlation": 0.7514104340567608,
+      "direction": "WAIT",
+      "features": {
+        "atr": 9.444286,
+        "change6h": -0.0014349,
+        "close": 821.16,
+        "ema20": 812.767978,
+        "ema50": 805.6265,
+        "pattern": "range",
+        "priorHigh": 832.42,
+        "priorLow": 796.74,
+        "relativeVolume": 1.038,
+        "rsi": 58.71
+      },
+      "forecast": "SHORT",
+      "issuedAt": 1798551386659,
+      "marketEvidence": {
+        "book": {
+          "ask": 822.56,
+          "askUsdt": 1708536.89,
+          "bid": 822.55,
+          "bidUsdt": 1231861.38,
+          "spreadBps": 0.121572,
+          "time": 1798551384484
+        },
+        "coinglass": {
+          "change24h": 0.1193,
+          "liquidated24hUsd": 5500000.0,
+          "liquidatedLongUsd": 1370000.0,
+          "liquidatedShortUsd": 4130000.0,
+          "openInterestUsd": 1860000000.0,
+          "time": 1798551240000,
+          "volume24hUsd": 4139999999.9999995,
+          "weightedFunding": 7.5e-05
+        },
+        "crypto": [],
+        "fundingBingx": {
+          "rate": 8e-05,
+          "time": 1798531200000
+        },
+        "macro": {
+          "checkedAt": 1798551378999,
+          "events": [],
+          "failed": [],
+          "headlines": [
+            {
+              "firstSeen": 1798551375842,
+              "kind": "media",
+              "published": 1798550147000,
+              "source": "CNBC · мир",
+              "title": "S&P 500 futures are lower after major averages kick off final trading week of 2026 on a losing note: Live updates",
+              "topic": "Рынки",
+              "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+            },
+            {
+              "firstSeen": 1798551375842,
+              "kind": "media",
+              "published": 1798549910000,
+              "source": "CNBC · мир",
+              "title": "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
+              "topic": "Политика и конфликты",
+              "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+            },
+            {
+              "firstSeen": 1798551375891,
+              "kind": "media",
+              "published": 1798549910000,
+              "source": "CNBC · политика",
+              "title": "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
+              "topic": "Политика и конфликты",
+              "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+            },
+            {
+              "firstSeen": 1798551375842,
+              "kind": "media",
+              "published": 1798549211000,
+              "source": "CNBC · мир",
+              "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+              "topic": "Энергия и поставки",
+              "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+            },
+            {
+              "firstSeen": 1798551375891,
+              "kind": "media",
+              "published": 1798549211000,
+              "source": "CNBC · политика",
+              "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+              "topic": "Энергия и поставки",
+              "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+            },
+            {
+              "firstSeen": 1798551376379,
+              "kind": "media",
+              "published": 1798548957000,
+              "source": "Financial Times",
+              "title": "World leaders intensify condemnation of US strikes on Cuba",
+              "topic": "Политика и конфликты",
+              "url": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd"
+            }
+          ],
+          "newsFailed": [],
+          "recentOfficial": []
+        },
+        "oiBinance": {
+          "change1h": 0.004028457763447291,
+          "time": 1798551000000,
+          "usd": 428590259.73326147
+        }
+      },
+      "modelScore": -0.00188225,
+      "partial": {
+        "close": 820.12,
+        "high": 822.61,
+        "low": 818.67,
+        "open": 821.16,
+        "time": 1798549200000,
+        "volume": 738.027
+      },
+      "partialMoveATR": -0.11011949447527994,
+      "previousRule": "LONG",
+      "reasons": [
+        "weak_score",
+        "flow_conflict",
+        "weak_skill"
+      ],
+      "reference": {
+        "entry": 818.67,
+        "entryLimit": 815.37,
+        "netRR": 2.174871,
+        "stop": 824.81,
+        "target": 801.68,
+        "targetNet": 0.0193715764,
+        "trigger": 818.67
+      },
+      "relativeTurnover": 1.0056919030269076,
+      "shadowDirection": "WAIT",
+      "skill": {
+        "alwaysLong": 45,
+        "alwaysShort": 51,
+        "hits": 37,
+        "n": 96,
+        "passGate": false
+      },
+      "start": 1798552800000,
+      "takerBuyShare": 0.5666463981504407
     }
   },
   "end": 1798556400000,
   "progress": {
-    "BTC-1798545600000": {
-      "observedThrough": 1798545600000,
+    "BTC-1798549200000": {
+      "observedThrough": 1798549200000,
       "reason": "filters",
       "status": "skip"
     },
-    "ETH-1798545600000": {
-      "observedThrough": 1798545600000,
+    "ETH-1798549200000": {
+      "observedThrough": 1798549200000,
       "reason": "filters",
       "status": "skip"
     },
-    "SOL-1798545600000": {
-      "observedThrough": 1798545600000,
+    "SOL-1798549200000": {
+      "observedThrough": 1798549200000,
       "reason": "filters",
       "status": "skip"
     },
-    "ZEC-1798545600000": {
-      "observedThrough": 1798545600000,
+    "ZEC-1798549200000": {
+      "observedThrough": 1798549200000,
       "reason": "filters",
       "status": "skip"
     }
@@ -3352,6 +4012,29 @@
       "verifiedAt": 1798547995339,
       "verifiedMinutes": 60
     },
+    "BTC-1798545600000": {
+      "actual": "LONG",
+      "close": 48346.6,
+      "eligibleHit": null,
+      "high": 48423.8,
+      "hit": true,
+      "low": 48196.1,
+      "open": 48262.9,
+      "position": {
+        "net": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "shadowPosition": {
+        "net": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "verified15m": 4,
+      "verified5m": 12,
+      "verifiedAt": 1798551376757,
+      "verifiedMinutes": 60
+    },
     "ETH-1798534800000": {
       "actual": "SHORT",
       "close": 1557.71,
@@ -3418,6 +4101,29 @@
       "verified15m": 4,
       "verified5m": 12,
       "verifiedAt": 1798547995295,
+      "verifiedMinutes": 60
+    },
+    "ETH-1798545600000": {
+      "actual": "LONG",
+      "close": 1549.3,
+      "eligibleHit": null,
+      "high": 1552.21,
+      "hit": true,
+      "low": 1545.66,
+      "open": 1547.98,
+      "position": {
+        "net": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "shadowPosition": {
+        "net": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "verified15m": 4,
+      "verified5m": 12,
+      "verifiedAt": 1798551376760,
       "verifiedMinutes": 60
     },
     "SOL-1798534800000": {
@@ -3488,6 +4194,29 @@
       "verifiedAt": 1798547995328,
       "verifiedMinutes": 60
     },
+    "SOL-1798545600000": {
+      "actual": "LONG",
+      "close": 59.574,
+      "eligibleHit": null,
+      "high": 59.596,
+      "hit": true,
+      "low": 59.377,
+      "open": 59.503,
+      "position": {
+        "net": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "shadowPosition": {
+        "net": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "verified15m": 4,
+      "verified5m": 12,
+      "verifiedAt": 1798551376795,
+      "verifiedMinutes": 60
+    },
     "ZEC-1798534800000": {
       "actual": "SHORT",
       "close": 817.97,
@@ -3556,116 +4285,139 @@
       "verified5m": 12,
       "verifiedAt": 1798547995336,
       "verifiedMinutes": 60
+    },
+    "ZEC-1798545600000": {
+      "actual": "LONG",
+      "close": 821.16,
+      "eligibleHit": null,
+      "high": 823.44,
+      "hit": false,
+      "low": 811.96,
+      "open": 813.36,
+      "position": {
+        "net": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "shadowPosition": {
+        "net": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "verified15m": 4,
+      "verified5m": 12,
+      "verifiedAt": 1798551376802,
+      "verifiedMinutes": 60
     }
   },
   "start": 1798534800000,
   "summary": {
     "BTC": {
-      "alwaysLong": 0,
-      "alwaysShort": 3,
-      "ambiguous": 0,
-      "closed": 0,
-      "comparisonN": 3,
-      "directional": 3,
-      "eligible": 0,
-      "eligibleHits": 0,
-      "hits": 0,
-      "issued": 5,
-      "meanPerPlanPct": 0.0,
-      "missing": 0,
-      "noEntry": 0,
-      "pending": 0,
-      "shadowClosed": 0,
-      "shadowMeanPerPlanPct": 0.0,
-      "verified": 3,
-      "wait": 5,
-      "wins": 0
-    },
-    "ETH": {
-      "alwaysLong": 0,
-      "alwaysShort": 3,
-      "ambiguous": 0,
-      "closed": 0,
-      "comparisonN": 3,
-      "directional": 3,
-      "eligible": 0,
-      "eligibleHits": 0,
-      "hits": 0,
-      "issued": 5,
-      "meanPerPlanPct": 0.0,
-      "missing": 0,
-      "noEntry": 0,
-      "pending": 0,
-      "shadowClosed": 0,
-      "shadowMeanPerPlanPct": 0.0,
-      "verified": 3,
-      "wait": 5,
-      "wins": 0
-    },
-    "SOL": {
       "alwaysLong": 1,
-      "alwaysShort": 2,
+      "alwaysShort": 3,
       "ambiguous": 0,
       "closed": 0,
-      "comparisonN": 3,
-      "directional": 3,
+      "comparisonN": 4,
+      "directional": 4,
       "eligible": 0,
       "eligibleHits": 0,
       "hits": 1,
-      "issued": 5,
+      "issued": 6,
       "meanPerPlanPct": 0.0,
       "missing": 0,
       "noEntry": 0,
       "pending": 0,
       "shadowClosed": 0,
       "shadowMeanPerPlanPct": 0.0,
-      "verified": 3,
-      "wait": 5,
+      "verified": 4,
+      "wait": 6,
       "wins": 0
     },
-    "ZEC": {
-      "alwaysLong": 0,
+    "ETH": {
+      "alwaysLong": 1,
       "alwaysShort": 3,
       "ambiguous": 0,
       "closed": 0,
-      "comparisonN": 3,
-      "directional": 3,
+      "comparisonN": 4,
+      "directional": 4,
+      "eligible": 0,
+      "eligibleHits": 0,
+      "hits": 1,
+      "issued": 6,
+      "meanPerPlanPct": 0.0,
+      "missing": 0,
+      "noEntry": 0,
+      "pending": 0,
+      "shadowClosed": 0,
+      "shadowMeanPerPlanPct": 0.0,
+      "verified": 4,
+      "wait": 6,
+      "wins": 0
+    },
+    "SOL": {
+      "alwaysLong": 2,
+      "alwaysShort": 2,
+      "ambiguous": 0,
+      "closed": 0,
+      "comparisonN": 4,
+      "directional": 4,
       "eligible": 0,
       "eligibleHits": 0,
       "hits": 2,
-      "issued": 5,
+      "issued": 6,
       "meanPerPlanPct": 0.0,
       "missing": 0,
       "noEntry": 0,
       "pending": 0,
       "shadowClosed": 0,
       "shadowMeanPerPlanPct": 0.0,
-      "verified": 3,
-      "wait": 5,
+      "verified": 4,
+      "wait": 6,
+      "wins": 0
+    },
+    "ZEC": {
+      "alwaysLong": 1,
+      "alwaysShort": 3,
+      "ambiguous": 0,
+      "closed": 0,
+      "comparisonN": 4,
+      "directional": 4,
+      "eligible": 0,
+      "eligibleHits": 0,
+      "hits": 2,
+      "issued": 6,
+      "meanPerPlanPct": 0.0,
+      "missing": 0,
+      "noEntry": 0,
+      "pending": 0,
+      "shadowClosed": 0,
+      "shadowMeanPerPlanPct": 0.0,
+      "verified": 4,
+      "wait": 6,
       "wins": 0
     },
     "all": {
-      "alwaysLong": 1,
+      "alwaysLong": 5,
       "alwaysShort": 11,
       "ambiguous": 0,
       "closed": 0,
-      "comparisonN": 12,
-      "directional": 12,
+      "comparisonN": 16,
+      "directional": 16,
       "eligible": 0,
       "eligibleHits": 0,
-      "hits": 3,
-      "issued": 20,
+      "hits": 6,
+      "issued": 24,
       "meanPerPlanPct": 0.0,
       "missing": 0,
       "noEntry": 0,
       "pending": 0,
       "shadowClosed": 0,
       "shadowMeanPerPlanPct": 0.0,
-      "verified": 12,
-      "wait": 20,
+      "verified": 16,
+      "wait": 24,
       "wins": 0
     }
   },
-  "updatedAt": 1798548008507,
+  "updatedAt": 1798551388784,
   "version": "h1-retest-v3.1"
 }
