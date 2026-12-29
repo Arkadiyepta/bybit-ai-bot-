@@ -159,6 +159,27 @@
       "cryptoSnapshot": true,
       "failed": [],
       "sources": 22
+    },
+    {
+      "at": 1798520506286,
+      "cryptoSnapshot": false,
+      "failed": [],
+      "sources": 22
+    },
+    {
+      "at": 1798520534678,
+      "cryptoSnapshot": true,
+      "failed": [
+        "BBC · русский",
+        "BBC · экономика"
+      ],
+      "sources": 22
+    },
+    {
+      "at": 1798520548957,
+      "cryptoSnapshot": true,
+      "failed": [],
+      "sources": 22
     }
   ],
   "end": 1798524000000,
@@ -685,8 +706,20 @@
       "title": "US strikes Cuba as it happened: President leads anti-US rallies in Havana",
       "topic": "Политика и конфликты",
       "url": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5"
+    },
+    {
+      "coins": [
+        "BTC"
+      ],
+      "firstSeen": 1798520534678,
+      "kind": "crypto",
+      "published": 1798519920000,
+      "source": "CoinDesk",
+      "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
+      "topic": "Крипто",
+      "url": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft"
     }
   ],
-  "updatedAt": 1798516973628,
+  "updatedAt": 1798520548957,
   "version": 1
 }
