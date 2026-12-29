@@ -67,6 +67,28 @@
       "sourceSha256": "eb386d5dd50b6712c07143c62454ef39dd66656aad24e37f5df9024c82733d05",
       "start": 1798545600000
     },
+    "BTC-1798549200000": {
+      "atr": 365.05,
+      "coin": "BTC",
+      "filtered": "WAIT",
+      "forecast": "LONG",
+      "issuedAt": 1798548055268,
+      "reasons": [
+        "weak_score",
+        "weak_skill"
+      ],
+      "reference": {
+        "entryLimit": 48484.2,
+        "stop": 48119.2,
+        "target": 49418.0,
+        "trigger": 48356.5,
+        "worstNetRR": 2.000054813422787
+      },
+      "research": "LONG",
+      "sourceIssuedAt": 1798548006515,
+      "sourceSha256": "4ba6756af472c1748a3dc6d3c16fd20621dd57d749ec6d13075fb8526d9d2897",
+      "start": 1798549200000
+    },
     "ETH-1798538400000": {
       "atr": 13.5,
       "coin": "ETH",
@@ -135,6 +157,27 @@
       "sourceSha256": "7d292b4f49e6e8f9ec4fa83b0ae6a3a2596370f0a90c51d292c3dc300a76630d",
       "start": 1798545600000
     },
+    "ETH-1798549200000": {
+      "atr": 13.193571,
+      "coin": "ETH",
+      "filtered": "WAIT",
+      "forecast": "LONG",
+      "issuedAt": 1798548055268,
+      "reasons": [
+        "weak_skill"
+      ],
+      "reference": {
+        "entryLimit": 1554.67,
+        "stop": 1541.48,
+        "target": 1587.59,
+        "trigger": 1550.06,
+        "worstNetRR": 2.0003782425558456
+      },
+      "research": "LONG",
+      "sourceIssuedAt": 1798548006515,
+      "sourceSha256": "df9dded0208c1787015d62b0a32e0f6b2587e73d5a71592463a46a6b86c022d2",
+      "start": 1798549200000
+    },
     "SOL-1798538400000": {
       "atr": 0.478,
       "coin": "SOL",
@@ -202,6 +245,28 @@
       "sourceSha256": "35a1f68290e76f8ed073dddb2faf111591ca3c51288e4e35f19fb7b5bfdfe93a",
       "start": 1798545600000
     },
+    "SOL-1798549200000": {
+      "atr": 0.459143,
+      "coin": "SOL",
+      "filtered": "WAIT",
+      "forecast": "LONG",
+      "issuedAt": 1798548055268,
+      "reasons": [
+        "weak_score",
+        "weak_skill"
+      ],
+      "reference": {
+        "entryLimit": 59.69,
+        "stop": 59.231,
+        "target": 60.859,
+        "trigger": 59.53,
+        "worstNetRR": 2.000232974689205
+      },
+      "research": "LONG",
+      "sourceIssuedAt": 1798548006515,
+      "sourceSha256": "09e587ee87eb5eb749a935e075330a94f328737e63193f23e11db7bcd1973eeb",
+      "start": 1798549200000
+    },
     "ZEC-1798538400000": {
       "atr": 10.972143,
       "coin": "ZEC",
@@ -268,6 +333,28 @@
       "sourceIssuedAt": 1798544907242,
       "sourceSha256": "733b402ca96915a551a94266688339ff213f555e1a4d9f393cc40a6d11416a03",
       "start": 1798545600000
+    },
+    "ZEC-1798549200000": {
+      "atr": 9.327143,
+      "coin": "ZEC",
+      "filtered": "WAIT",
+      "forecast": "LONG",
+      "issuedAt": 1798548055268,
+      "reasons": [
+        "weak_score",
+        "weak_skill"
+      ],
+      "reference": {
+        "entryLimit": 820.13,
+        "stop": 810.8,
+        "target": 842.24,
+        "trigger": 816.87,
+        "worstNetRR": 2.0002902536759004
+      },
+      "research": "LONG",
+      "sourceIssuedAt": 1798548006515,
+      "sourceSha256": "b41c4efdf6876f6828d6afd0d1ef715d6743b9f3e8126a6bc52dc9fde1094834",
+      "start": 1798549200000
     }
   },
   "end": 1798556400000,
@@ -293,6 +380,23 @@
       "verifiedAt": 1798544559442,
       "verifiedMinutes": 60
     },
+    "BTC-1798542000000": {
+      "actual": "SHORT",
+      "filtered": {
+        "netUsd": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "research": {
+        "netUsd": 0,
+        "reason": "invalidated_before_entry",
+        "status": "noEntry"
+      },
+      "verified15m": 4,
+      "verified5m": 12,
+      "verifiedAt": 1798548067354,
+      "verifiedMinutes": 60
+    },
     "ETH-1798538400000": {
       "actual": "SHORT",
       "filtered": {
@@ -308,6 +412,23 @@
       "verified15m": 4,
       "verified5m": 12,
       "verifiedAt": 1798544579154,
+      "verifiedMinutes": 60
+    },
+    "ETH-1798542000000": {
+      "actual": "SHORT",
+      "filtered": {
+        "netUsd": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "research": {
+        "netUsd": 0,
+        "reason": "invalidated_before_entry",
+        "status": "noEntry"
+      },
+      "verified15m": 4,
+      "verified5m": 12,
+      "verifiedAt": 1798548077097,
       "verifiedMinutes": 60
     },
     "SOL-1798538400000": {
@@ -327,6 +448,23 @@
       "verifiedAt": 1798544598738,
       "verifiedMinutes": 60
     },
+    "SOL-1798542000000": {
+      "actual": "LONG",
+      "filtered": {
+        "netUsd": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "research": {
+        "netUsd": 0,
+        "reason": "invalidated_before_entry",
+        "status": "noEntry"
+      },
+      "verified15m": 4,
+      "verified5m": 12,
+      "verifiedAt": 1798548087398,
+      "verifiedMinutes": 60
+    },
     "ZEC-1798538400000": {
       "actual": "SHORT",
       "filtered": {
@@ -342,6 +480,23 @@
       "verified15m": 4,
       "verified5m": 12,
       "verifiedAt": 1798544616278,
+      "verifiedMinutes": 60
+    },
+    "ZEC-1798542000000": {
+      "actual": "SHORT",
+      "filtered": {
+        "netUsd": 0,
+        "reason": "filters",
+        "status": "skip"
+      },
+      "research": {
+        "netUsd": 0,
+        "reason": "noConfirmation",
+        "status": "noEntry"
+      },
+      "verified15m": 4,
+      "verified5m": 12,
+      "verifiedAt": 1798548097564,
       "verifiedMinutes": 60
     }
   },
@@ -360,12 +515,12 @@
       "missing": 0,
       "noEntry": 0,
       "pending": 0,
-      "published": 12,
-      "skips": 4,
+      "published": 16,
+      "skips": 8,
       "targets": 0,
       "totalFees": 0.0,
       "trades": 0,
-      "verified": 4,
+      "verified": 8,
       "wins": 0
     },
     "research": {
@@ -377,17 +532,17 @@
       "losses": 0,
       "meanR": null,
       "missing": 0,
-      "noEntry": 4,
+      "noEntry": 8,
       "pending": 0,
-      "published": 12,
+      "published": 16,
       "skips": 0,
       "targets": 0,
       "totalFees": 0.0,
       "trades": 0,
-      "verified": 4,
+      "verified": 8,
       "wins": 0
     }
   },
-  "updatedAt": 1798544984402,
+  "updatedAt": 1798548100124,
   "version": "rr2-100-10x-v1"
 }
