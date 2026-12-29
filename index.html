@@ -49,10 +49,26 @@
 @media(max-width:360px){main{padding-left:9px;padding-right:9px}.card{padding:11px}.bingx-table td,.bingx-table th{font-size:11px}.cg-grid>div{padding:10px 7px}.cg-grid strong{font-size:15px}.cg-grid small{font-size:10px}.bingx-table .reading-time{font-size:11px}.bingx-heading{gap:6px}}
 #share-table th:first-child{width:48%}#share-table th:last-child{width:26%}
 #share-table tbody th{font-weight:500;line-height:1.35;font-size:12px}
-</style><link rel="stylesheet" href="./hourly.css?v=17"><script src="./events.js?v=17" defer></script><script src="./hourly.js?v=17" defer></script></head><body><main><div class="top"><div><div class="brand">Криптосканер <span class="muted small">v1.7</span></div><div class="muted small">Бессрочные контракты · время МСК</div></div><div class="pill" id="status" role="status">● Ожидание</div></div>
+</style><link rel="stylesheet" href="./hourly.css?v=17"><script src="./events.js?v=17" defer></script><script src="./hourly.js?v=17" defer></script><script src="./strategy-v2.js?v=18" defer></script></head><body><main><div class="top"><div><div class="brand">Криптосканер <span class="muted small">v1.8</span></div><div class="muted small">Бессрочные контракты · время МСК</div></div><div class="pill" id="status" role="status">● Ожидание</div></div>
+<section class="card hourly" id="strategy-v2" aria-labelledby="v2-heading">
+  <div class="bingx-heading"><h2 id="v2-heading">BingX · стратегия v2</h2><button id="v2-refresh" type="button">Обновить</button></div>
+  <div class="h-caption">Эксперимент · H1 + подтверждение M5 · МСК</div>
+  <p class="bingx-note" id="v2-status" role="status">Загружаем журнал…</p>
+  <p class="h-caution">Проверка на бумаге. Доходность не доказана. Торговые ордера не выставляются.</p>
+  <div class="h-row"><label for="v2-hour">Час</label><select id="v2-hour" aria-label="Час начала свечи" disabled></select></div>
+  <div id="v2-plans"></div>
+  <p class="bingx-note" id="v2-stats"></p>
+  <details class="method"><summary>Исторический тест и условия входа</summary>
+    <p id="v2-history">Загружаем результаты.</p>
+    <p>Направление H1 выбирается заранее из тренда, RSI, структуры, корреляции BTC и агрессивного оборота Binance. Стакан BingX, CoinGlass, OI, фандинг и макрокалендарь могут исключить вход. При нехватке обязательных данных — ВНЕ РЫНКА.</p>
+    <p>В первые 15 минут ждём закрытия M5 за диапазоном трёх предыдущих M5 свечей. Уровень определяется по закрытым свечам, вход — на открытии следующей минуты при соблюдении чистого R/R ≥ 1,5. Стоп = 0,6 ATR, цель = 1,2 ATR от расчётной цены входа, выход к концу часа. Комиссия 0,05% и допущение проскальзывания 0,02% на каждую сторону. Неизвестный порядок TP/SL в одной минуте исключается.</p>
+    <p>На истории нет архивного стакана, CoinGlass, OI, фандинга и новостей. Поэтому исторический тест проверяет только ядро; результат онлайн-версии измеряется отдельно.</p>
+    <p><a href="https://github.com/Arkadiyepta/bybit-ai-bot-/blob/main/tests/strategy-v2-history.json">Исторический тест ↗</a> · <a href="https://github.com/Arkadiyepta/bybit-ai-bot-/commits/bingx-data/strategy-v2.json">Время публикаций ↗</a></p>
+  </details>
+</section>
 <section class="card hourly" id="hourly" aria-labelledby="hourly-heading">
   <div class="bingx-heading">
-    <h2 id="hourly-heading">Прогноз на час</h2>
+    <h2 id="hourly-heading">Архив ночной проверки v1</h2>
     <button id="h-refresh" type="button">Обновить</button>
   </div>
   <div class="h-caption">BingX · USDT · 29 декабря 2026 · МСК</div>

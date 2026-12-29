@@ -18,6 +18,8 @@ on:
       - 'scripts/hourly_model.py'
       - 'scripts/paper.py'
       - 'scripts/liquidity.py'
+      - 'scripts/strategy_v2*.py'
+      - 'tests/test_strategy_v2.py'
       - 'tests/test_liquidity.py'
       - 'tests/test_paper.py'
       - 'tests/test_hourly.py'
@@ -78,6 +80,19 @@ jobs:
           if [ -s "$RUNNER_TEMP/events.tmp" ]; then
             mv "$RUNNER_TEMP/events.tmp" "$RUNNER_TEMP/events.json"
           fi
+      - name: Prospective v2 public experiment
+        id: strategy
+        continue-on-error: true
+        shell: bash
+        run: |
+          set -euo pipefail
+          previous=-
+          if git cat-file -e FETCH_HEAD:strategy-v2.json 2>/dev/null; then
+            previous="$RUNNER_TEMP/previous-strategy.json"
+            git show FETCH_HEAD:strategy-v2.json > "$previous"
+          fi
+          python3 -B scripts/strategy_v2_run.py "$previous" "$RUNNER_TEMP/strategy-v2.tmp" --market "$RUNNER_TEMP/market.json"
+          mv "$RUNNER_TEMP/strategy-v2.tmp" "$RUNNER_TEMP/strategy-v2.json"
       - name: Fetch BingX account statistics
         env:
           BINGX_API_KEY: ${{ secrets.BINGX_API_KEY }}
@@ -122,11 +137,34 @@ jobs:
               echo "::notice::News already updated by another check. Preserve it."
             fi
           fi
+          if [ -s "$RUNNER_TEMP/strategy-v2.json" ]; then
+            if { [ ! -e strategy-v2.json ] && [ ! -e "$RUNNER_TEMP/previous-strategy.json" ]; } ||
+                cmp -s strategy-v2.json "$RUNNER_TEMP/previous-strategy.json"; then
+              # Validate the append-only candidate and require publication lead time.
+              if python3 -B - "$RUNNER_TEMP/previous-strategy.json" "$RUNNER_TEMP/strategy-v2.json" <<'PYCODE'
+          import json, pathlib, sys, time
+          previous = pathlib.Path(sys.argv[1])
+          before = json.loads(previous.read_text()) if previous.exists() else {"calls": {}, "results": {}}
+          after = json.loads(pathlib.Path(sys.argv[2]).read_text())
+          for field in ("calls", "results"):
+              if any(after[field].get(k) != v for k, v in before[field].items()):
+                  raise SystemExit("Previous records changed")
+          if any(v["start"] <= time.time()*1000 + 90_000 for k, v in after["calls"].items() if k not in before["calls"]):
+              raise SystemExit("Too late to publish; retry next full hour")
+          PYCODE
+              then
+                cp "$RUNNER_TEMP/strategy-v2.json" strategy-v2.json
+                git add -- strategy-v2.json
+              fi
+            else
+              echo "::notice::Strategy journal advanced concurrently. Recheck next run."
+            fi
+          fi
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'Refresh CoinGlass, exchange statistics and hourly forecasts'
           git push origin "HEAD:$ref"
       - name: Report unavailable data or forecast failure
-        if: steps.market.outcome == 'failure' || steps.hourly.outcome == 'failure' || steps.events.outcome == 'failure'
+        if: steps.market.outcome == 'failure' || steps.hourly.outcome == 'failure' || steps.events.outcome == 'failure' || steps.strategy.outcome == 'failure'
         run: exit 1

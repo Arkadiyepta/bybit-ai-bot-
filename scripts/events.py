@@ -187,7 +187,7 @@ def schedule(name, body):
             yield dict(scheduled=t, title=label, original=clean(title), source=name, url=CAL[name][1])
 
 
-def feed(name, body, now):
+def feed(name, body, now, start=START-12*HOUR, end=END):
     root = ET.fromstring(body)
     atom = root.tag == ATOM+'feed'
     items = root.findall(ATOM+'entry') if atom else root.findall('.//item')
@@ -207,7 +207,7 @@ def feed(name, body, now):
         except (ValueError,TypeError,AttributeError,OverflowError,IndexError):
             continue
         parsed += 1
-        if not title or not START-12*HOUR <= when <= min(now, END-1):
+        if not title or not start <= when <= min(now, end-1):
             continue
         topic = 'Официально' if official else next((tag for tag,pat in TOPICS if re.search(pat,title,re.I)),None)
         if topic:

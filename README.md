@@ -104,3 +104,49 @@ GitHub Actions запрашивает сводку каждые 15 минут. �
 Для [Long Short Ratio History](https://github.com/BingX-API/api-ai-skills/blob/main/skills/swap-account/api-reference.md) нужны два [секрета Actions](https://github.com/Arkadiyepta/bybit-ai-bot-/settings/secrets/actions) с именами `BINGX_API_KEY` и `BINGX_API_SECRET`. Достаточно ключа BingX с правом чтения. После добавления можно открыть [BingX account ratios](https://github.com/Arkadiyepta/bybit-ai-bot-/actions/workflows/bingx-ratios.yml) и выбрать **Run workflow**. Публичные карточки работают без этого ключа.
 
 Показывается последняя точка серии ACCOUNT за 12 часов с явным указанием BingX как площадки. Доля лонгов равна R / (1 + R), где R — отношение числа лонг-счетов к числу шорт-счетов. [BingX описывает агрегированную статистику топ-трейдеров](https://bingx.com/en/learn/article/what-is-bingx-liquidation-map-and-trading-data-how-to-use). При отсутствии отдельной выборки BingX появится пометка «Биржа не выделена».
+
+## Strategy v2 — independent forward experiment
+
+The completed 29 December 02:00–09:00 MSK journal stays in `hourly.json`; its
+calls, trades and results are unchanged. Page v1.8 shows the new experiment
+separately. No authenticated market endpoints or orders are used by v2.
+
+- Fixed time cutoff: for target hour T, H1 features from closed candles up to
+  T−1h only. Pre-record four plans before T; missing/late records are never
+  reconstructed. The prospective window is 168 hours from the first scheduled
+  full target hour (maximum 672 plans). Results after close use exact BingX
+  H1, four 15m, twelve 5m and sixty 1m candles. Each 5m OHLC is checked directly.
+- Trend from EMA20/50 and six-hour return; RSI/EMA agreement, opposing sweeps
+  or breaks, and 24-hour relative volume >= 0.5. Alts with absolute 48-hour
+  return correlation >= 0.35 must agree with the corresponding BTC trend.
+  Synchronous Binance USDT-M last closed hour taker buy share and relative
+  quote turnover provide a separate flow filter.
+- Live gates: fresh CoinGlass overview (aggregate OI, weighted funding, 24h
+  liquidation sides and futures volume), Binance one-hour OI change, latest
+  BingX funding, and depth within ten basis points. Missing/stale mandatory
+  inputs mean WAIT. 24h liquidations are context; they do not represent current
+  position sizes or liquidation-map prices. Scheduled high-impact macro releases
+  near the target and recent official risk headlines pause entry. World/political
+  RSS headlines are displayed as context, not a directional news model. Some
+  calendars/feeds may be incomplete.
+- First three completed M5 candles only: a body in the direction of the plan
+  must close beyond the high/low of the three preceding completed M5 bars.
+  Enter on the following M1 open only if the level holds and price is within
+  one pre-observed ATR of the reference. Stop 0.6 ATR, target 1.2 ATR, rounded
+  contract ticks; minimum net reward/risk 1.5 and target net return 0.2%. Exit
+  on TP/SL/end of hour. Unknown order within a minute is ambiguous. Fee 0.05%
+  per side and assumed adverse slippage 0.02% per side, no funding or leverage.
+  Observed OHLC is not proof of actual execution.
+- Fixed historical test 2026-12-10 through 2026-12-20 UTC, before the prior
+  21–29 December evaluation. 960 H1 observations, 57,600 matching minutes.
+  Tests use price/volume and Binance flow only; no historic depth/CoinGlass/OI/
+  funding/news data. 35 directional plans, 11 simulated entries, 5 positive,
+  17/35 correct directions; +0.001876% per plan vs −0.070584% for the original
+  ridge + limit plan on the same observations and cost assumptions. Only 11
+  entries, so no established edge. See `tests/strategy-v2-history.json`.
+- Reproduce: `python3 -B scripts/check_strategy_v2.py report.json`. All results
+  derived from public APIs. The forward test reports WAIT, missing, ambiguous,
+  scored directions and net returns separately. No parameters retuned against
+  the historical test. The existing scheduled data workflow publishes the new
+  journal using a compare-before-write guard and publication lead check. All
+  readers can audit the first publication via GitHub commits.
