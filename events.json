@@ -105,6 +105,18 @@
       "cryptoSnapshot": true,
       "failed": [],
       "sources": 22
+    },
+    {
+      "at": 1798506243713,
+      "cryptoSnapshot": false,
+      "failed": [],
+      "sources": 22
+    },
+    {
+      "at": 1798506271089,
+      "cryptoSnapshot": true,
+      "failed": [],
+      "sources": 22
     }
   ],
   "end": 1798524000000,
@@ -493,8 +505,65 @@
       "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
       "topic": "Политика и конфликты",
       "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally"
+    },
+    {
+      "firstSeen": 1798506242009,
+      "kind": "media",
+      "published": 1798503674000,
+      "source": "CNBC · мир",
+      "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+      "topic": "Политика и конфликты",
+      "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html"
+    },
+    {
+      "firstSeen": 1798506242009,
+      "kind": "media",
+      "published": 1798505322000,
+      "source": "CNBC · мир",
+      "title": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
+      "topic": "Рынки",
+      "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+    },
+    {
+      "firstSeen": 1798506242989,
+      "kind": "media",
+      "published": 1798503074000,
+      "source": "Al Jazeera",
+      "title": "Morocco’s Israel ties face public opposition over Gaza war",
+      "topic": "Политика и конфликты",
+      "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war"
+    },
+    {
+      "firstSeen": 1798506242989,
+      "kind": "media",
+      "published": 1798502968000,
+      "source": "Al Jazeera",
+      "title": "Why did the US attack Cuba?",
+      "topic": "Политика и конфликты",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba"
+    },
+    {
+      "firstSeen": 1798506242989,
+      "kind": "media",
+      "published": 1798502400000,
+      "source": "Al Jazeera",
+      "title": "US strikes Cuba live: Havana slams ‘imperial aggression’, vows to prevail",
+      "topic": "Политика и конфликты",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail"
+    },
+    {
+      "coins": [
+        "ETH"
+      ],
+      "firstSeen": 1798506271089,
+      "kind": "crypto",
+      "published": 1798503645000,
+      "source": "Cointelegraph",
+      "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+      "topic": "Крипто",
+      "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind"
     }
   ],
-  "updatedAt": 1798502673362,
+  "updatedAt": 1798506271089,
   "version": 1
 }
