@@ -86,15 +86,36 @@ def verified(data,coin,t):
             if actual!=expected:raise ValueError(f'OHLC mismatch {coin} {t} {delta} {i}')
     return rows
 
+def reconcile(data,start,end):
+    """Retry inconsistent slots. Replace only whole, independently reconciled hours."""
+    attempts=[]
+    for t in range(start,end,v.H):
+        for coin in v.COINS:
+            try:verified(data,coin,t)
+            except (ValueError,KeyError) as original:
+                try:
+                    fresh={coin:{d:download(coin,d,t,t+v.H) for d in DELTAS}}
+                    verified(fresh,coin,t)
+                    for d in DELTAS:data[coin][d].update(fresh[coin][d])
+                    attempts.append(dict(coin=coin,start=t,status='recovered',original=str(original)))
+                except (ValueError,KeyError,RuntimeError,OSError) as exc:
+                    attempts.append(dict(coin=coin,start=t,status='unresolved',original=str(original),retry=str(exc)))
+    return attempts
+
 def backtest(data,start,split,end):
     if not (split-start>=MIN_TRAIN and end-split>=MIN_TEST and all(t%v.H==0 for t in (start,split,end))):
         raise ValueError('require at least 28d training + 14d holdout')
-    training=[]
+    training=[]; train_missing=[]; holdout_missing=[]
     # Only training outcomes are retained as model labels.
     for t in range(start,split,v.H):
         for c in v.COINS:
-            rows=verified(data,c,t)
-            for p in features(data,c,t):
+            try:
+                rows=verified(data,c,t)
+                ps=features(data,c,t)
+            except (ValueError,KeyError) as exc:
+                train_missing.append(dict(coin=c,start=t,reason=str(exc)))
+                continue
+            for p in ps:
                 r=v.replay(p,rows)
                 ex=v.example(p,r)
                 if ex:training.append(ex)
@@ -104,8 +125,12 @@ def backtest(data,start,split,end):
     # Frozen training set; no tuning, updating, or selection using holdout labels.
     for t in range(split,end,v.H):
         for c in v.COINS:
-            rows=verified(data,c,t)
-            ps=features(data,c,t)
+            try:
+                rows=verified(data,c,t)
+                ps=features(data,c,t)
+            except (ValueError,KeyError) as exc:
+                holdout_missing.append(dict(coin=c,start=t,reason=str(exc)))
+                continue
             # Hypothetical independent candidate outcomes, not a simultaneous account.
             for candidate in ps:
                 r=v.replay(candidate,rows)
@@ -123,7 +148,14 @@ def backtest(data,start,split,end):
     slots=(end-split)//v.H
     summary=v.metrics(results,slots*len(v.COINS))
     summary['blocked']=sum(r['status']=='blocked' for r in results)
+    summary['missing']=len(holdout_missing)
+    summary['wait']-=summary['missing']
+    summary['verifiedSlots']=summary['hours']-summary['missing']
     percoin={c:v.metrics(rs,slots) for c,rs in bycoin.items()}
+    for c,m in percoin.items():
+        m['missing']=sum(r['coin']==c for r in holdout_missing)
+        m['wait']-=m['missing']
+        m['verifiedSlots']=slots-m['missing']
     perside={s:v.metrics([r for r in results if r['side']==s],slots*len(v.COINS)) for s in v.SIDES}
     for s in perside:
         # directional slices are not separate opportunities; avoid mislabeled WAIT rates
@@ -151,7 +183,8 @@ def backtest(data,start,split,end):
                 source='BingX USDT perp H1/M15/M5/M1',mode='historical_only',
                 training=training,trainingSha256=digest(training),
                 holdout=summary,perCoin=percoin,perSide=perside,perSetup=persetup,trainingCohorts=cohorts,ungatedHypothetical=baseline,holdoutResults=results,
-                holdoutSha256=digest(results),passed=v.validated(summary) and not blocked,
+                holdoutSha256=digest(results),trainingMissing=train_missing,holdoutMissing=holdout_missing,
+                passed=v.validated(summary) and not blocked and not holdout_missing,
                 coinPassed={c:v.validated(percoin[c],v.MIN_COIN_ENTRIES) for c in v.COINS},
                 balances={c:None if c in blocked else eq for c,eq in equity.items()})
 
@@ -175,7 +208,9 @@ def run_history(args):
         return result
     with ThreadPoolExecutor(max_workers=4) as pool:
         data=dict(zip(v.COINS,pool.map(collect,v.COINS)))
+    recovery=reconcile(data,a,e)
     report=backtest(data,a,b,e)
+    report['dataRecovery']=recovery
     write(args.output,report)
     print(json.dumps(dict(passed=report['passed'],holdout=report['holdout'],perCoin=report['perCoin']),indent=2))
 
@@ -191,7 +226,7 @@ def scan(report, now, clock=market.clock, fetch=download):
         not 0<=target-v.Q-report.get('end',target)<=7*24*v.H or
         report.get('end',0)-report.get('split',0)<MIN_TEST or
         report.get('split',0)-report.get('trainStart',0)<MIN_TRAIN or
-        report.get('passed') is not True):
+        report.get('passed') is not True or report.get('holdoutMissing')!=[]):
         return waits('validation_not_passed')
     summary=v.metrics(report['holdoutResults'],(report['end']-report['split'])//v.H*len(v.COINS))
     if summary['wait']<0 or any(r['status']=='blocked' for r in report['holdoutResults']) or not v.validated(summary):
