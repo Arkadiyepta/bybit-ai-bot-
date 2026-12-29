@@ -49,7 +49,7 @@
 @media(max-width:360px){main{padding-left:9px;padding-right:9px}.card{padding:11px}.bingx-table td,.bingx-table th{font-size:11px}.cg-grid>div{padding:10px 7px}.cg-grid strong{font-size:15px}.cg-grid small{font-size:10px}.bingx-table .reading-time{font-size:11px}.bingx-heading{gap:6px}}
 #share-table th:first-child{width:48%}#share-table th:last-child{width:26%}
 #share-table tbody th{font-weight:500;line-height:1.35;font-size:12px}
-</style><link rel="stylesheet" href="./hourly.css?v=17"><script src="./events.js?v=17" defer></script><script src="./hourly.js?v=17" defer></script><script src="./strategy-v2.js?v=18" defer></script><script src="./strategy-v3.js?v=19" defer></script></head><body><main><div class="top"><div><div class="brand">Криптосканер <span class="muted small">v1.9</span></div><div class="muted small">Бессрочные контракты · время МСК</div></div><div class="pill" id="status" role="status">● Ожидание</div></div>
+</style><link rel="stylesheet" href="./hourly.css?v=17"><script src="./events.js?v=17" defer></script><script src="./hourly.js?v=17" defer></script><script src="./strategy-v2.js?v=18" defer></script><script src="./strategy-v3.js?v=19" defer></script><script src="./strategy-rr.js?v=20" defer></script></head><body><main><div class="top"><div><div class="brand">Криптосканер <span class="muted small">v1.10</span></div><div class="muted small">Бессрочные контракты · время МСК</div></div><div class="pill" id="status" role="status">● Ожидание</div></div>
 <section class="card hourly" id="strategy-v3" aria-labelledby="v3-heading">
   <div class="bingx-heading"><h2 id="v3-heading">BingX · часовой тест v3.1</h2><button id="v3-refresh" type="button">Обновить</button></div>
   <div class="h-caption">BTC · ETH · ZEC · SOL · учебная проверка · МСК</div>
@@ -64,6 +64,19 @@
     <p>Для входа нужен пробой телом M5 и последующий ретест с удержанием уровня. Расчётный вход — на открытии минуты спустя минуту после подтверждения. Проверяются чистый R/R, комиссия 0,05% и допущение проскальзывания 0,02% на каждую сторону. Без реального исполнения, фандинга и плеча.</p>
     <p>Промежуточный статус основан на закрытых минутах. Итог после часа сверяется по H1, 15m, 5m и 1m. Прогноз направления оценивается и при «ВНЕ РЫНКА». Сравниваем с гипотетическим планом без фильтра качества и живых данных. Правила зафиксированы на период теста до 18:00 МСК 29 декабря.</p>
     <p><a href="https://github.com/Arkadiyepta/bybit-ai-bot-/blob/main/tests/strategy-v3-history.json">Исторический тест ↗</a> · <a href="https://github.com/Arkadiyepta/bybit-ai-bot-/commits/bingx-data/strategy-v3.json">История публикаций ↗</a></p>
+  </details>
+</section>
+<section class="card hourly" id="strategy-rr" aria-labelledby="rr-heading">
+  <h2 id="rr-heading">Учебный счёт: 100 USDT · 10× · 2R</h2>
+  <p id="rr-status" class="bingx-note" role="status">Загрузка журнала…</p>
+  <p class="bingx-note">29 декабря 13:00–18:00 МСК. Цель не менее 2R после комиссии 0,05% и проскальзывания 0,02% на сторону. Четыре независимые доли по 25 USDT на монету; плановый риск до 1 USDT на позицию, маржа до 80% доли.</p>
+  <div id="rr-stats"></div>
+  <div class="h-controls"><label for="rr-hour">Час МСК</label> <select id="rr-hour"></select> <button type="button" class="h-btn" id="rr-refresh">Обновить</button></div>
+  <div id="rr-plans"></div>
+  <details class="method"><summary>Правила расчётного теста</summary>
+    <p>Планы фиксируются до начала свечи. Вход только после пробоя и удержанного ретеста M5, с задержкой в минуту. TP рассчитан по худшей допустимой цене входа, чтобы чистое отношение цели к стопу было не ниже 2:1. Завершение по SL, TP или концу часа. Гэп может превысить плановый риск. Неоднозначные минуты не считаем прибылью.</p>
+    <p>Основной счёт сохраняет все фильтры v3.1. Второй, независимый исследовательский счёт на 100 USDT показывает гипотетический результат исходного направления без фильтров допуска; это не рекомендация к входу. Фандинг, ликвидация по mark price и биржевые минимальные объёмы не моделируются.</p>
+    <p><a href="https://github.com/Arkadiyepta/bybit-ai-bot-/blob/bingx-data/strategy-rr.json">Журнал 2R ↗</a></p>
   </details>
 </section>
 <section class="card hourly" id="strategy-v2" aria-labelledby="v2-heading">

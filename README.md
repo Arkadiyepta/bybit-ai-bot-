@@ -195,3 +195,21 @@ there was no completed live evidence to claim a v2 failure or success.
   eligible plans, execution, missed hours, and cost-adjusted per-plan results
   are stored separately. GitHub schedules may be delayed; missed predictions
   remain missing. No order placement or credentials in v3.
+
+### Independent forward-only 2R paper test (29 December, 13:00–18:00 MSK)
+
+- Starting after the 12:00 hour has opened, so there is no retrospective
+  enrollment. Uses original v3.1 forecasts, immutable source hashes and
+  separately prepublished levels. Target is rounded outward to at least 2:1
+  net reward/risk at the worst allowed entry, with 0.05% fee and 0.02% adverse
+  slippage each side. Same closed M5 breakout/retest and one-minute delay.
+- One 100 USDT research account divided into four 25 USDT sleeves, 10x,
+  risk at most 1 USDT or 4% of sleeve equity (whichever is smaller), margin
+  at most 80% of sleeve equity. Size determined at hypothetical entry;
+  no fills before confirmation, no overlapping hourly positions per coin.
+  An independently funded comparison account uses the raw directional
+  forecast rather than the live eligibility gate, not a trading signal.
+  Ambiguous or liquidation-uncertain outcomes block further entries in that
+  sleeve; pending prior hours are settled first. Gaps can exceed stated risk.
+- Excludes funding, order-size restrictions and actual mark-price liquidation.
+  Notional and P&L are estimates, not real exchange-account operations.
