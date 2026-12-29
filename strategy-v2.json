@@ -966,7 +966,7 @@
       "takerBuyShare": null
     }
   },
-  "end": 1799136000000,
+  "end": 1798556400000,
   "results": {},
   "start": 1798531200000,
   "summary": {
@@ -987,6 +987,6 @@
     "wait": 8,
     "wins": 0
   },
-  "updatedAt": 1798532522916,
+  "updatedAt": 1798533083386,
   "version": "trend-confirm-v2.0"
 }
