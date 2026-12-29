@@ -93,7 +93,7 @@ jobs:
             previous="$RUNNER_TEMP/previous-strategy3.json"
             git show FETCH_HEAD:strategy-v3.json > "$previous"
           fi
-          python3 -B scripts/strategy_v3_run.py "$previous" "$RUNNER_TEMP/strategy-v3.tmp" --market "$RUNNER_TEMP/market.json"
+          python3 -B scripts/strategy_v3_run.py "$previous" "$RUNNER_TEMP/strategy-v3.tmp" --market "$RUNNER_TEMP/market.json" --end-ms 1798556400000
           mv "$RUNNER_TEMP/strategy-v3.tmp" "$RUNNER_TEMP/strategy-v3.json"
       - name: Prospective v2 public experiment
         id: strategy
@@ -106,7 +106,7 @@ jobs:
             previous="$RUNNER_TEMP/previous-strategy.json"
             git show FETCH_HEAD:strategy-v2.json > "$previous"
           fi
-          python3 -B scripts/strategy_v2_run.py "$previous" "$RUNNER_TEMP/strategy-v2.tmp" --market "$RUNNER_TEMP/market.json"
+          python3 -B scripts/strategy_v2_run.py "$previous" "$RUNNER_TEMP/strategy-v2.tmp" --market "$RUNNER_TEMP/market.json" --end-ms 1798556400000
           mv "$RUNNER_TEMP/strategy-v2.tmp" "$RUNNER_TEMP/strategy-v2.json"
       - name: Fetch BingX account statistics
         continue-on-error: true

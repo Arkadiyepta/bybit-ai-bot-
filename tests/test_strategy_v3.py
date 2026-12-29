@@ -71,4 +71,19 @@ class Retest(unittest.TestCase):
         with patch.object(live,'make_plans') as f,patch.object(live.market,'clock',return_value=T-50*M):
             live.advance(s,{},T-50*M)
         f.assert_not_called()
+    def test_shortened_window_is_terminal(self):
+        state=live.empty(T)
+        state['calls']['ETH-'+str(T)]=plan()
+        end=T+6*H
+        with patch.object(live.market,'clock',return_value=end-30*M),patch.object(live,'make_plans') as new,patch.object(live.market,'optional',return_value=None):
+            got=live.advance(state,{},end-30*M,end)
+            new.assert_not_called()
+        self.assertEqual(got['end'],end)
+        self.assertEqual(got['calls'],state['calls'])
+        with patch.object(live.market,'clock',return_value=end+M),patch.object(live,'make_plans') as new,patch.object(live.market,'optional',return_value=None):
+            got=live.advance(got,{},end+M,end+H)
+            new.assert_not_called()
+        self.assertEqual(got['end'],end)
+        self.assertEqual(got['summary']['all']['missing'],23)
+
 if __name__=='__main__':unittest.main()

@@ -187,8 +187,11 @@ there was no completed live evidence to claim a v2 failure or success.
   exploratory. Four entries cannot establish an edge; v2 outperformed v3.1
   on this sample. Live order book, funding, OI, CoinGlass and news were not
   reconstructed. See the separate report and reproducible script.
-- Existing workflow starts a fixed 168-hour v3.1 paper experiment, at most
-  672 advance calls. It continues v2 as a comparator. Direction accuracy,
+- The v3.1 paper experiment runs 29 December 2026, 12:00–18:00 MSK
+  (six hours, at most 24 advance calls). The existing v2 comparator also
+  stops at 18:00 MSK. The end was shortened before the first v3.1 hour;
+  previously published plans and results remain unchanged. After the cutoff,
+  the runners only settle existing plans. Direction accuracy,
   eligible plans, execution, missed hours, and cost-adjusted per-plan results
   are stored separately. GitHub schedules may be delayed; missed predictions
   remain missing. No order placement or credentials in v3.

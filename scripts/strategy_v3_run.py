@@ -1,4 +1,4 @@
-"""Append-only prospective v3. Public market data; 168 hours from first target."""
+"""Append-only prospective v3. Public market data; Bounded test window (up to 168 hours)."""
 import argparse,copy,json
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
@@ -15,7 +15,7 @@ key=oldrun.key
 def empty(target):return dict(version=v.VERSION,start=target,end=target+DURATION,calls={},results={},progress={})
 
 def validate(s):
-    if s['version']!=v.VERSION or s['end']-s['start']!=DURATION or s['start']%H:raise ValueError('window')
+    if s['version']!=v.VERSION or not 0<s['end']-s['start']<=DURATION or s['start']%H or s['end']%H:raise ValueError('window')
     for k,p in s['calls'].items():
         if (p['coin'] not in SYMBOLS or k!=key(p['coin'],p['start']) or p['start']%H or not s['start']<=p['start']<s['end']
             or p['asOf']!=p['start']-45*M or not p['asOf']<=p['issuedAt']<p['start']-LEAD
@@ -94,7 +94,7 @@ def summary(s,now):
         rows=[s['results'][k] for k in ks if k in s['results']]
         sig=[r for r in rows if r['hit'] is not None]; elig=[r for r in rows if r['eligibleHit'] is not None]
         valid=[r for r in rows if r['position']['status']!='ambiguous']; paired=[r for r in valid if r['shadowPosition']['status']!='ambiguous']; trades=[r['position'] for r in valid if r['position']['status']=='closed']
-        expected=(4 if c=='all' else 1)*max(0,min((now//H*H-s['start'])//H,DURATION//H))
+        expected=(4 if c=='all' else 1)*max(0,min((now//H*H-s['start'])//H,(s['end']-s['start'])//H))
         by[c]=dict(issued=len(ks),verified=len(rows),missing=max(0,expected-sum(s['calls'][k]['start']<now//H*H for k in ks)),
             pending=sum(s['calls'][k]['start']+H+5000<=now and k not in s['results'] for k in ks),
             directional=len(sig),hits=sum(r['hit'] for r in sig),eligible=len(elig),eligibleHits=sum(r['eligibleHit'] for r in elig),
@@ -106,9 +106,11 @@ def summary(s,now):
             shadowMeanPerPlanPct=round(100*sum(r['shadowPosition'].get('net',0) for r in paired)/len(paired),6) if paired else None)
     return by
 
-def advance(previous,snapshot,now):
+def advance(previous,snapshot,now,end=None):
     target=(now//H+1)*H
     s=copy.deepcopy(previous) if previous else empty(target)
+    if end is not None:
+        s['end']=min(s['end'],end)
     validate(s)
     due=[(k,p) for k,p in s['calls'].items() if k not in s['results'] and p['start']+H+5000<=now]
     active=[(k,p) for k,p in s['calls'].items() if p['start']<=now<p['start']+H and k not in s['results']]
@@ -129,10 +131,11 @@ def advance(previous,snapshot,now):
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('previous');parser.add_argument('output');parser.add_argument('--market',required=True)
+    parser.add_argument('--end-ms',type=int,help='Shorten the journal end; never extend it')
     args=parser.parse_args()
     prior=None if args.previous=='-' else json.loads(Path(args.previous).read_text())
     snapshot=json.loads(Path(args.market).read_text()) if Path(args.market).exists() else {}
-    new=advance(prior,snapshot,market.clock('bingx'))
+    new=advance(prior,snapshot,market.clock('bingx'),args.end_ms)
     Path(args.output).write_text(json.dumps(new,ensure_ascii=False,allow_nan=False,indent=2,sort_keys=True)+'\n')
     print(new['summary']['all'])
 if __name__=='__main__':main()

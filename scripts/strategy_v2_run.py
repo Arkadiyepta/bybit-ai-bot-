@@ -1,4 +1,4 @@
-"""Prospective 168-hour experiment. No backfill, account access, or order placement."""
+"""Prospective experiment (up to 168 hours). No backfill, account access, or order placement."""
 import argparse, copy, json, time
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
@@ -18,7 +18,7 @@ def empty(target):
 
 
 def validate(state):
-    if state['version']!=v.VERSION or state['end']-state['start']!=DURATION or state['start']%H:
+    if state['version']!=v.VERSION or not 0<state['end']-state['start']<=DURATION or state['start']%H or state['end']%H:
         raise ValueError('Journal version or window')
     for k,p in state['calls'].items():
         if (p['coin'] not in SYMBOLS or k!=key(p['coin'],p['start']) or p['start']%H
@@ -96,9 +96,11 @@ def summary(state,now):
                 meanPerPlanPct=round(100*sum(p['net'] for p in trades)/len(valid),6) if valid else None)
 
 
-def advance(previous,snapshot,now):
+def advance(previous,snapshot,now,end=None):
     target=(now//H+1)*H
     state=copy.deepcopy(previous) if previous else empty(target)
+    if end is not None:
+        state['end']=min(state['end'],end)
     validate(state)
     due=[(k,p) for k,p in state['calls'].items() if k not in state['results'] and p['start']+H+5000<=now]
     with ThreadPoolExecutor(max_workers=4) as pool:
@@ -125,10 +127,11 @@ def advance(previous,snapshot,now):
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('previous');parser.add_argument('output');parser.add_argument('--market',required=True)
+    parser.add_argument('--end-ms',type=int,help='Shorten the journal end; never extend it')
     args=parser.parse_args()
     prior=None if args.previous=='-' else json.loads(Path(args.previous).read_text())
     snapshot=json.loads(Path(args.market).read_text()) if Path(args.market).exists() else {}
-    new=advance(prior,snapshot,market.clock('bingx'))
+    new=advance(prior,snapshot,market.clock('bingx'),args.end_ms)
     Path(args.output).write_text(json.dumps(new,ensure_ascii=False,allow_nan=False,indent=2,sort_keys=True)+'\n')
     print(new['summary'])
 if __name__=='__main__':main()
