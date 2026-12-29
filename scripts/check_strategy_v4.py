@@ -100,12 +100,17 @@ def backtest(data,start,split,end):
                 if ex:training.append(ex)
     results=[]; bycoin={c:[] for c in v.COINS}
     equity={c:v.SLEEVE for c in v.COINS}
-    blocked=set()
+    blocked=set(); diagnostic=[]
     # Frozen training set; no tuning, updating, or selection using holdout labels.
     for t in range(split,end,v.H):
         for c in v.COINS:
             rows=verified(data,c,t)
-            plan,_=v.choose(features(data,c,t),training,min(split,t-v.Q))
+            ps=features(data,c,t)
+            # Hypothetical independent candidate outcomes, not a simultaneous account.
+            for candidate in ps:
+                r=v.replay(candidate,rows)
+                diagnostic.append(dict(r,coin=c,start=t,side=candidate['side'],setup=candidate['setup']))
+            plan,_=v.choose(ps,training,min(split,t-v.Q))
             if plan is None:continue
             if c in blocked:
                 r=dict(status='blocked',reason='uncertain_prior')
@@ -126,6 +131,14 @@ def backtest(data,start,split,end):
     persetup={s:v.metrics([r for r in results if r['setup']==s],slots*len(v.COINS)) for s in v.SETUPS}
     for s in persetup:
         for k in ('wait','hours'):persetup[s].pop(k)
+    def raw_metrics(rows):
+        m=v.metrics(rows,len(rows))
+        for k in ('hours','wait','netUsd'):m.pop(k)  # overlapping hypotheticals, not portfolio P&L
+        return m
+    baseline=dict(all=raw_metrics(diagnostic),
+                  byCoin={c:raw_metrics([r for r in diagnostic if r['coin']==c]) for c in v.COINS},
+                  bySide={side:raw_metrics([r for r in diagnostic if r['side']==side]) for side in v.SIDES},
+                  bySetup={setup:raw_metrics([r for r in diagnostic if r['setup']==setup]) for setup in v.SETUPS})
     # Training diagnostics, not validation results.
     cohorts={}
     for c in v.COINS:
@@ -137,7 +150,7 @@ def backtest(data,start,split,end):
     return dict(version=v.VERSION,parameters=v.PARAMETERS,trainStart=start,split=split,end=end,
                 source='BingX USDT perp H1/M15/M5/M1',mode='historical_only',
                 training=training,trainingSha256=digest(training),
-                holdout=summary,perCoin=percoin,perSide=perside,perSetup=persetup,trainingCohorts=cohorts,holdoutResults=results,
+                holdout=summary,perCoin=percoin,perSide=perside,perSetup=persetup,trainingCohorts=cohorts,ungatedHypothetical=baseline,holdoutResults=results,
                 holdoutSha256=digest(results),passed=v.validated(summary) and not blocked,
                 coinPassed={c:v.validated(percoin[c],v.MIN_COIN_ENTRIES) for c in v.COINS},
                 balances={c:None if c in blocked else eq for c,eq in equity.items()})
