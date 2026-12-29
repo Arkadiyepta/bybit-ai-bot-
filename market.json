@@ -1,29 +1,30 @@
 {
   "version": 1,
-  "closeTime": 1798533000000,
+  "closeTime": 1798536600000,
   "symbols": {
     "BTC": {
       "coinglass": {
-        "time": 1798532940000,
-        "openInterestUsd": 35120000000.0,
-        "change24h": 0.0032,
-        "volume24hUsd": 48860000000.0,
-        "weightedFunding": 5e-06,
-        "liquidatedLongUsd": 29690000.0,
-        "liquidatedShortUsd": 38720000.0,
-        "liquidated24hUsd": 68410000.0
+        "time": 1798536420000,
+        "openInterestUsd": 35350000000.0,
+        "change24h": 0.0003,
+        "volume24hUsd": 47760000000.0,
+        "weightedFunding": -1e-05,
+        "liquidatedLongUsd": 29800000.0,
+        "liquidatedShortUsd": 35480000.0,
+        "liquidated24hUsd": 65280000.0
       },
       "bingx": {
-        "close": 48604.4,
-        "high": 48655.7,
-        "low": 48426.7,
-        "priorHigh": 49280.5,
+        "close": 48761.5,
+        "high": 48787.5,
+        "low": 48701.9,
+        "priorHigh": 49267.1,
         "priorLow": 48268.0,
-        "pivotHigh": 49267.1
+        "pivotHigh": 48831.5,
+        "pivotLow": 48268.0
       },
       "oiBingx": {
-        "usdt": 480020931.4,
-        "time": 1798533079724
+        "usdt": 479518241.5,
+        "time": 1798536672785
       },
       "fundingBingx": {
         "rate": 3.42e-05,
@@ -32,26 +33,27 @@
     },
     "ETH": {
       "coinglass": {
-        "time": 1798532760000,
-        "openInterestUsd": 19420000000.0,
-        "change24h": 0.006999999999999999,
-        "volume24hUsd": 23440000000.0,
-        "weightedFunding": 4.9e-05,
-        "liquidatedLongUsd": 14580000.0,
-        "liquidatedShortUsd": 26160000.0,
-        "liquidated24hUsd": 40740000.0
+        "time": 1798536660000,
+        "openInterestUsd": 19520000000.0,
+        "change24h": 0.0040999999999999995,
+        "volume24hUsd": 23280000000.0,
+        "weightedFunding": 4.7000000000000004e-05,
+        "liquidatedLongUsd": 13760000.0,
+        "liquidatedShortUsd": 25910000.0,
+        "liquidated24hUsd": 39680000.0
       },
       "bingx": {
-        "close": 1557.76,
-        "high": 1558.99,
-        "low": 1550.7,
+        "close": 1561.88,
+        "high": 1562.45,
+        "low": 1559.3,
         "priorHigh": 1585.77,
         "priorLow": 1545.11,
-        "pivotHigh": 1585.77
+        "pivotHigh": 1565.68,
+        "pivotLow": 1545.11
       },
       "oiBingx": {
-        "usdt": 162801211.69,
-        "time": 1798533080018
+        "usdt": 172353505.96,
+        "time": 1798536673021
       },
       "fundingBingx": {
         "rate": 5e-05,
@@ -60,26 +62,27 @@
     },
     "ZEC": {
       "coinglass": {
-        "time": 1798532580000,
-        "openInterestUsd": 1820000000.0,
-        "change24h": 0.11259999999999999,
-        "volume24hUsd": 4250000000.0,
-        "weightedFunding": 7.8e-05,
-        "liquidatedLongUsd": 1450000.0,
-        "liquidatedShortUsd": 4170000.0,
-        "liquidated24hUsd": 5620000.0
+        "time": 1798536600000,
+        "openInterestUsd": 1830000000.0,
+        "change24h": 0.1079,
+        "volume24hUsd": 4150000000.0000005,
+        "weightedFunding": 7.3e-05,
+        "liquidatedLongUsd": 1410000.0,
+        "liquidatedShortUsd": 3930000.0,
+        "liquidated24hUsd": 5340000.0
       },
       "bingx": {
-        "close": 816.78,
-        "high": 818.93,
-        "low": 814.34,
-        "priorHigh": 830.55,
+        "close": 818.77,
+        "high": 819.56,
+        "low": 817.1,
+        "priorHigh": 829.64,
         "priorLow": 808.72,
-        "pivotLow": 813.0
+        "pivotHigh": 821.5,
+        "pivotLow": 808.72
       },
       "oiBingx": {
-        "usdt": 42291457.17,
-        "time": 1798533080144
+        "usdt": 41485063.06,
+        "time": 1798536673252
       },
       "fundingBingx": {
         "rate": 8e-05,
@@ -88,26 +91,26 @@
     },
     "SOL": {
       "coinglass": {
-        "time": 1798532640000,
-        "openInterestUsd": 3560000000.0,
-        "change24h": 0.0325,
-        "volume24hUsd": 4059999999.9999995,
-        "weightedFunding": 8.2e-05,
-        "liquidatedLongUsd": 910080.0,
-        "liquidatedShortUsd": 1830000.0,
-        "liquidated24hUsd": 2740000.0
+        "time": 1798536420000,
+        "openInterestUsd": 3590000000.0,
+        "change24h": 0.0308,
+        "volume24hUsd": 4000000000.0,
+        "weightedFunding": 8.999999999999999e-05,
+        "liquidatedLongUsd": 904690.0,
+        "liquidatedShortUsd": 1790000.0,
+        "liquidated24hUsd": 2700000.0
       },
       "bingx": {
-        "close": 59.778,
-        "high": 59.825,
-        "low": 59.552,
+        "close": 59.949,
+        "high": 59.979,
+        "low": 59.887,
         "priorHigh": 60.375,
         "priorLow": 59.39,
-        "pivotHigh": 60.375
+        "pivotLow": 59.39
       },
       "oiBingx": {
-        "usdt": 72044686.158,
-        "time": 1798533080482
+        "usdt": 71904827.035,
+        "time": 1798536673527
       },
       "fundingBingx": {
         "rate": 0.0001,
@@ -116,6 +119,15 @@
     }
   },
   "news": [
+    {
+      "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+      "url": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": 1798532949000,
+      "source": "Cointelegraph",
+      "coins": [
+        "BTC"
+      ]
+    },
     {
       "title": "BTC \u00b7 bitcoin/bitcoin v31.4",
       "url": "https://github.com/bitcoin/bitcoin/releases/tag/v31.4",

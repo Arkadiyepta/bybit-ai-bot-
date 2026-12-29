@@ -627,7 +627,28 @@
     }
   },
   "end": 1798556400000,
-  "progress": {},
+  "progress": {
+    "BTC-1798534800000": {
+      "observedThrough": 1798534800000,
+      "reason": "filters",
+      "status": "skip"
+    },
+    "ETH-1798534800000": {
+      "observedThrough": 1798534800000,
+      "reason": "filters",
+      "status": "skip"
+    },
+    "SOL-1798534800000": {
+      "observedThrough": 1798534800000,
+      "reason": "filters",
+      "status": "skip"
+    },
+    "ZEC-1798534800000": {
+      "observedThrough": 1798534800000,
+      "reason": "filters",
+      "status": "skip"
+    }
+  },
   "results": {},
   "start": 1798534800000,
   "summary": {
@@ -737,6 +758,6 @@
       "wins": 0
     }
   },
-  "updatedAt": 1798533082399,
+  "updatedAt": 1798536679479,
   "version": "h1-retest-v3.1"
 }
