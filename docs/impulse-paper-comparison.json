@@ -1,0 +1,126 @@
+{
+  "universe": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "MAGMAUSDT",
+    "ZECUSDT",
+    "SOLUSDT",
+    "HOMEUSDT",
+    "HYPEUSDT",
+    "SKYAIUSDT",
+    "XRPUSDT",
+    "BANKUSDT",
+    "ICNTUSDT",
+    "BTWUSDT",
+    "CLOUSDT",
+    "FRAXUSDT",
+    "NEARUSDT",
+    "DOGEUSDT",
+    "PUMPUSDT",
+    "STRKUSDT",
+    "VVVUSDT",
+    "BNBUSDT",
+    "UNIUSDT",
+    "ENAUSDT",
+    "1000PEPEUSDT",
+    "FIGHTUSDT",
+    "RIVERUSDT",
+    "LINKUSDT",
+    "BANANAUSDT",
+    "TAOUSDT",
+    "SUIUSDT",
+    "ADAUSDT"
+  ],
+  "warning": "current liquid universe; backtest exploratory, not live calls; fixed rules; no funding or liquidation; one-minute OHLC may not establish fill order",
+  "cost_per_side_pct": 0.07,
+  "windows": {
+    "dev": {
+      "start": "2026-12-28T00:00:00+00:00",
+      "end": "2026-12-28T12:00:00+00:00",
+      "symbols_processed": 30,
+      "errors": {},
+      "results": {
+        "base5": {
+          "trades": 103,
+          "scored": 102,
+          "win": 27,
+          "winrate": 26.47,
+          "mean_r": -0.2431,
+          "sum_r": -24.7961,
+          "tp": 24,
+          "sl": 75,
+          "time": 3,
+          "ambiguous": 1
+        },
+        "early1": {
+          "trades": 176,
+          "scored": 172,
+          "win": 44,
+          "winrate": 25.58,
+          "mean_r": -0.2678,
+          "sum_r": -46.0565,
+          "tp": 34,
+          "sl": 115,
+          "time": 23,
+          "ambiguous": 4
+        },
+        "early_retest": {
+          "trades": 38,
+          "scored": 38,
+          "win": 12,
+          "winrate": 31.58,
+          "mean_r": -0.0988,
+          "sum_r": -3.7526,
+          "tp": 10,
+          "sl": 23,
+          "time": 5,
+          "ambiguous": 0
+        }
+      }
+    },
+    "holdout": {
+      "start": "2026-12-29T00:00:00+00:00",
+      "end": "2026-12-29T12:00:00+00:00",
+      "symbols_processed": 30,
+      "errors": {},
+      "results": {
+        "base5": {
+          "trades": 217,
+          "scored": 195,
+          "win": 60,
+          "winrate": 30.77,
+          "mean_r": -0.0851,
+          "sum_r": -16.6011,
+          "tp": 58,
+          "sl": 134,
+          "time": 3,
+          "ambiguous": 22
+        },
+        "early1": {
+          "trades": 372,
+          "scored": 362,
+          "win": 100,
+          "winrate": 27.62,
+          "mean_r": -0.1982,
+          "sum_r": -71.7417,
+          "tp": 89,
+          "sl": 253,
+          "time": 20,
+          "ambiguous": 10
+        },
+        "early_retest": {
+          "trades": 53,
+          "scored": 52,
+          "win": 21,
+          "winrate": 40.38,
+          "mean_r": 0.1928,
+          "sum_r": 10.0236,
+          "tp": 19,
+          "sl": 28,
+          "time": 5,
+          "ambiguous": 1
+        }
+      }
+    }
+  }
+}
