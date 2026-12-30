@@ -1,125 +1,149 @@
 {
   "version": 1,
-  "closeTime": 1798592400000,
+  "closeTime": 1798617600000,
   "symbols": {
     "BTC": {
       "coinglass": {
-        "time": 1798592580000,
-        "openInterestUsd": 34520000000.0,
-        "change24h": -0.0132,
-        "volume24hUsd": 46530000000.0,
-        "weightedFunding": 2.5e-05,
-        "liquidatedLongUsd": 49480000.0,
-        "liquidatedShortUsd": 16750000.0,
-        "liquidated24hUsd": 66230000.00000001
+        "time": 1798617480000,
+        "openInterestUsd": 34860000000.0,
+        "change24h": -0.0059,
+        "volume24hUsd": 51040000000.0,
+        "weightedFunding": 4.6e-05,
+        "liquidatedLongUsd": 48120000.0,
+        "liquidatedShortUsd": 28970000.0,
+        "liquidated24hUsd": 77090000.0
       },
       "bingx": {
-        "close": 48168.6,
-        "high": 48177.6,
-        "low": 48088.5,
-        "priorHigh": 48250.7,
-        "priorLow": 47899.5,
-        "pivotHigh": 48206.4,
-        "pivotLow": 48025.4
+        "close": 48600.5,
+        "high": 48679.8,
+        "low": 48546.1,
+        "priorHigh": 48853.3,
+        "priorLow": 47675.2,
+        "pivotHigh": 48853.3
       },
       "oiBingx": {
-        "usdt": 418460210.7,
-        "time": 1798592994266
+        "usdt": 456821358.7,
+        "time": 1798617804021
       },
       "fundingBingx": {
-        "rate": 6.2e-05,
-        "time": 1798588800000
+        "rate": 0.0001,
+        "time": 1798617600000
       }
     },
     "ETH": {
       "coinglass": {
-        "time": 1798592880000,
-        "openInterestUsd": 19000000000.0,
-        "change24h": -0.0208,
-        "volume24hUsd": 23290000000.0,
-        "weightedFunding": -3.6e-05,
-        "liquidatedLongUsd": 23890000.0,
-        "liquidatedShortUsd": 10560000.0,
-        "liquidated24hUsd": 34450000.0
+        "time": 1798617600000,
+        "openInterestUsd": 19370000000.0,
+        "change24h": -0.0033,
+        "volume24hUsd": 25530000000.0,
+        "weightedFunding": 6.1000000000000005e-05,
+        "liquidatedLongUsd": 22110000.0,
+        "liquidatedShortUsd": 18380000.0,
+        "liquidated24hUsd": 40490000.0
       },
       "bingx": {
-        "close": 1540.46,
-        "high": 1542.13,
-        "low": 1539.46,
-        "priorHigh": 1543.7,
-        "priorLow": 1532.42,
-        "pivotHigh": 1543.7,
-        "pivotLow": 1532.42
+        "close": 1574.19,
+        "high": 1576.5,
+        "low": 1572.06,
+        "priorHigh": 1580.45,
+        "priorLow": 1533.28,
+        "pivotHigh": 1580.45
       },
       "oiBingx": {
-        "usdt": 128906259.69,
-        "time": 1798592994477
+        "usdt": 124302067.71,
+        "time": 1798617804269
       },
       "fundingBingx": {
-        "rate": 6.4e-05,
-        "time": 1798588800000
+        "rate": 0.0001,
+        "time": 1798617600000
       }
     },
     "ZEC": {
       "coinglass": {
-        "time": 1798592760000,
-        "openInterestUsd": 1930000000.0,
-        "change24h": 0.11779999999999999,
-        "volume24hUsd": 6440000000.0,
-        "weightedFunding": 6.1000000000000005e-05,
-        "liquidatedLongUsd": 2810000.0,
-        "liquidatedShortUsd": 13180000.0,
-        "liquidated24hUsd": 15990000.0
+        "time": 1798617540000,
+        "openInterestUsd": 2250000000.0,
+        "change24h": 0.2407,
+        "volume24hUsd": 8650000000.0,
+        "weightedFunding": 4.7000000000000004e-05,
+        "liquidatedLongUsd": 2640000.0,
+        "liquidatedShortUsd": 28170000.0,
+        "liquidated24hUsd": 30810000.0
       },
       "bingx": {
-        "close": 871.28,
-        "high": 872.04,
-        "low": 867.33,
-        "priorHigh": 884.48,
-        "priorLow": 850.26,
-        "pivotHigh": 872.44,
-        "pivotLow": 860.77
+        "close": 947.61,
+        "high": 951.43,
+        "low": 944.01,
+        "priorHigh": 957.38,
+        "priorLow": 866.38,
+        "pivotLow": 931.56
       },
       "oiBingx": {
-        "usdt": 36459703.5,
-        "time": 1798592994628
+        "usdt": 46711735.01,
+        "time": 1798617804535
       },
       "fundingBingx": {
-        "rate": 0.0001,
-        "time": 1798588800000
+        "rate": 8e-05,
+        "time": 1798617600000
       }
     },
     "SOL": {
       "coinglass": {
-        "time": 1798592640000,
-        "openInterestUsd": 3440000000.0,
-        "change24h": -0.0318,
-        "volume24hUsd": 3990000000.0,
-        "weightedFunding": 7.8e-05,
-        "liquidatedLongUsd": 2220000.0,
-        "liquidatedShortUsd": 851180.0,
-        "liquidated24hUsd": 3070000.0
+        "time": 1798617600000,
+        "openInterestUsd": 3480000000.0,
+        "change24h": -0.0225,
+        "volume24hUsd": 4300000000.0,
+        "weightedFunding": 8.999999999999999e-05,
+        "liquidatedLongUsd": 2560000.0,
+        "liquidatedShortUsd": 1610000.0,
+        "liquidated24hUsd": 4170000.0
       },
       "bingx": {
-        "close": 59.504,
-        "high": 59.519,
-        "low": 59.442,
-        "priorHigh": 59.67,
-        "priorLow": 58.942,
-        "pivotHigh": 59.55,
-        "pivotLow": 59.269
+        "close": 60.026,
+        "high": 60.149,
+        "low": 59.985,
+        "priorHigh": 60.374,
+        "priorLow": 58.846,
+        "pivotHigh": 60.374
       },
       "oiBingx": {
-        "usdt": 86491530.442,
-        "time": 1798592994858
+        "usdt": 88724269.161,
+        "time": 1798617804780
       },
       "fundingBingx": {
         "rate": 0.0001,
-        "time": 1798588800000
+        "time": 1798617600000
       }
     }
   },
   "news": [
+    {
+      "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
+      "url": "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse",
+      "time": 1798609636000,
+      "source": "CoinDesk",
+      "coins": [
+        "BTC"
+      ]
+    },
+    {
+      "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
+      "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
+      "time": 1798607077000,
+      "source": "CoinDesk",
+      "coins": [
+        "SOL"
+      ]
+    },
+    {
+      "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
+      "url": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
+      "time": 1798606201000,
+      "source": "CoinDesk",
+      "coins": [
+        "BTC",
+        "ZEC"
+      ]
+    },
     {
       "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
       "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -333,24 +357,6 @@
       "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
       "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
       "time": 1798446930000,
-      "source": "CoinDesk",
-      "coins": [
-        "BTC"
-      ]
-    },
-    {
-      "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
-      "url": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
-      "time": 1798444470000,
-      "source": "CoinDesk",
-      "coins": [
-        "BTC"
-      ]
-    },
-    {
-      "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
-      "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
-      "time": 1798434530000,
       "source": "CoinDesk",
       "coins": [
         "BTC"
