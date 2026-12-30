@@ -1,29 +1,30 @@
 {
   "version": 1,
-  "closeTime": 1798617600000,
+  "closeTime": 1798645500000,
   "symbols": {
     "BTC": {
       "coinglass": {
-        "time": 1798617480000,
-        "openInterestUsd": 34860000000.0,
-        "change24h": -0.0059,
-        "volume24hUsd": 51040000000.0,
-        "weightedFunding": 4.6e-05,
-        "liquidatedLongUsd": 48120000.0,
-        "liquidatedShortUsd": 28970000.0,
-        "liquidated24hUsd": 77090000.0
+        "time": 1798646160000,
+        "openInterestUsd": 35130000000.0,
+        "change24h": 0.0126,
+        "volume24hUsd": 48170000000.0,
+        "weightedFunding": 7.3e-05,
+        "liquidatedLongUsd": 21570000.0,
+        "liquidatedShortUsd": 40790000.0,
+        "liquidated24hUsd": 62370000.0
       },
       "bingx": {
-        "close": 48600.5,
-        "high": 48679.8,
-        "low": 48546.1,
-        "priorHigh": 48853.3,
-        "priorLow": 47675.2,
-        "pivotHigh": 48853.3
+        "close": 48691.0,
+        "high": 48943.5,
+        "low": 48647.0,
+        "priorHigh": 49223.5,
+        "priorLow": 48527.8,
+        "pivotHigh": 49223.5,
+        "pivotLow": 48572.7
       },
       "oiBingx": {
-        "usdt": 456821358.7,
-        "time": 1798617804021
+        "usdt": 426132715.7,
+        "time": 1798646388327
       },
       "fundingBingx": {
         "rate": 0.0001,
@@ -32,26 +33,27 @@
     },
     "ETH": {
       "coinglass": {
-        "time": 1798617600000,
-        "openInterestUsd": 19370000000.0,
-        "change24h": -0.0033,
-        "volume24hUsd": 25530000000.0,
-        "weightedFunding": 6.1000000000000005e-05,
-        "liquidatedLongUsd": 22110000.0,
-        "liquidatedShortUsd": 18380000.0,
-        "liquidated24hUsd": 40490000.0
+        "time": 1798646160000,
+        "openInterestUsd": 19690000000.0,
+        "change24h": 0.028900000000000002,
+        "volume24hUsd": 26300000000.0,
+        "weightedFunding": 7.3e-05,
+        "liquidatedLongUsd": 13710000.0,
+        "liquidatedShortUsd": 33140000.0,
+        "liquidated24hUsd": 46850000.0
       },
       "bingx": {
-        "close": 1574.19,
-        "high": 1576.5,
-        "low": 1572.06,
-        "priorHigh": 1580.45,
-        "priorLow": 1533.28,
-        "pivotHigh": 1580.45
+        "close": 1570.86,
+        "high": 1583.48,
+        "low": 1568.24,
+        "priorHigh": 1597.89,
+        "priorLow": 1572.18,
+        "pivotHigh": 1597.89,
+        "pivotLow": 1574.44
       },
       "oiBingx": {
-        "usdt": 124302067.71,
-        "time": 1798617804269
+        "usdt": 128872304.46,
+        "time": 1798646388588
       },
       "fundingBingx": {
         "rate": 0.0001,
@@ -60,26 +62,27 @@
     },
     "ZEC": {
       "coinglass": {
-        "time": 1798617540000,
-        "openInterestUsd": 2250000000.0,
-        "change24h": 0.2407,
-        "volume24hUsd": 8650000000.0,
-        "weightedFunding": 4.7000000000000004e-05,
-        "liquidatedLongUsd": 2640000.0,
-        "liquidatedShortUsd": 28170000.0,
-        "liquidated24hUsd": 30810000.0
+        "time": 1798646340000,
+        "openInterestUsd": 2330000000.0,
+        "change24h": 0.22190000000000001,
+        "volume24hUsd": 10150000000.0,
+        "weightedFunding": 6.3e-05,
+        "liquidatedLongUsd": 3560000.0,
+        "liquidatedShortUsd": 26590000.0,
+        "liquidated24hUsd": 30140000.0
       },
       "bingx": {
-        "close": 947.61,
-        "high": 951.43,
-        "low": 944.01,
-        "priorHigh": 957.38,
-        "priorLow": 866.38,
-        "pivotLow": 931.56
+        "close": 938.63,
+        "high": 959.6,
+        "low": 936.32,
+        "priorHigh": 978.0,
+        "priorLow": 943.6,
+        "pivotHigh": 978.0,
+        "pivotLow": 951.17
       },
       "oiBingx": {
-        "usdt": 46711735.01,
-        "time": 1798617804535
+        "usdt": 49818833.32,
+        "time": 1798646388876
       },
       "fundingBingx": {
         "rate": 8e-05,
@@ -88,26 +91,27 @@
     },
     "SOL": {
       "coinglass": {
-        "time": 1798617600000,
-        "openInterestUsd": 3480000000.0,
-        "change24h": -0.0225,
-        "volume24hUsd": 4300000000.0,
-        "weightedFunding": 8.999999999999999e-05,
-        "liquidatedLongUsd": 2560000.0,
-        "liquidatedShortUsd": 1610000.0,
-        "liquidated24hUsd": 4170000.0
+        "time": 1798646100000,
+        "openInterestUsd": 3490000000.0,
+        "change24h": 0.0034999999999999996,
+        "volume24hUsd": 4510000000.0,
+        "weightedFunding": 9.1e-05,
+        "liquidatedLongUsd": 2390000.0,
+        "liquidatedShortUsd": 2420000.0,
+        "liquidated24hUsd": 4810000.0
       },
       "bingx": {
-        "close": 60.026,
-        "high": 60.149,
-        "low": 59.985,
-        "priorHigh": 60.374,
-        "priorLow": 58.846,
-        "pivotHigh": 60.374
+        "close": 59.732,
+        "high": 60.171,
+        "low": 59.686,
+        "priorHigh": 60.865,
+        "priorLow": 60.059,
+        "pivotHigh": 60.865,
+        "pivotLow": 60.119
       },
       "oiBingx": {
-        "usdt": 88724269.161,
-        "time": 1798617804780
+        "usdt": 87545832.452,
+        "time": 1798646389196
       },
       "fundingBingx": {
         "rate": 0.0001,
@@ -116,6 +120,51 @@
     }
   },
   "news": [
+    {
+      "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
+      "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
+      "time": 1798643500000,
+      "source": "CoinDesk",
+      "coins": [
+        "SOL"
+      ]
+    },
+    {
+      "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
+      "url": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": 1798638537000,
+      "source": "Cointelegraph",
+      "coins": [
+        "ZEC"
+      ]
+    },
+    {
+      "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
+      "url": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": 1798635780000,
+      "source": "Cointelegraph",
+      "coins": [
+        "BTC"
+      ]
+    },
+    {
+      "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+      "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": 1798631063000,
+      "source": "Cointelegraph",
+      "coins": [
+        "BTC"
+      ]
+    },
+    {
+      "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
+      "url": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": 1798626356000,
+      "source": "Cointelegraph",
+      "coins": [
+        "BTC"
+      ]
+    },
     {
       "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
       "url": "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse",
@@ -275,89 +324,6 @@
       "url": "https://github.com/bitcoin/bitcoin/releases/tag/v32.2",
       "time": 1798527158000,
       "source": "GitHub",
-      "coins": [
-        "BTC"
-      ]
-    },
-    {
-      "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
-      "url": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
-      "time": 1798521002000,
-      "source": "CoinDesk",
-      "coins": [
-        "BTC",
-        "SOL",
-        "ZEC"
-      ]
-    },
-    {
-      "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
-      "url": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft",
-      "time": 1798519920000,
-      "source": "CoinDesk",
-      "coins": [
-        "BTC"
-      ]
-    },
-    {
-      "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
-      "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "time": 1798503645000,
-      "source": "Cointelegraph",
-      "coins": [
-        "ETH"
-      ]
-    },
-    {
-      "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-      "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "time": 1798491372000,
-      "source": "Cointelegraph",
-      "coins": [
-        "ETH"
-      ]
-    },
-    {
-      "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
-      "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "time": 1798486806000,
-      "source": "Cointelegraph",
-      "coins": [
-        "ETH"
-      ]
-    },
-    {
-      "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
-      "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "time": 1798485430000,
-      "source": "Cointelegraph",
-      "coins": [
-        "BTC"
-      ]
-    },
-    {
-      "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
-      "url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "time": 1798476209000,
-      "source": "Cointelegraph",
-      "coins": [
-        "BTC"
-      ]
-    },
-    {
-      "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
-      "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "time": 1798467423000,
-      "source": "Cointelegraph",
-      "coins": [
-        "BTC"
-      ]
-    },
-    {
-      "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
-      "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
-      "time": 1798446930000,
-      "source": "CoinDesk",
       "coins": [
         "BTC"
       ]
