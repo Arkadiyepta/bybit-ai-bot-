@@ -1,125 +1,152 @@
 {
   "version": 1,
-  "closeTime": 1798573500000,
+  "closeTime": 1798592400000,
   "symbols": {
     "BTC": {
       "coinglass": {
-        "time": 1798573500000,
-        "openInterestUsd": 34410000000.0,
-        "change24h": -0.012199999999999999,
-        "volume24hUsd": 49740000000.0,
-        "weightedFunding": 5.7999999999999994e-05,
-        "liquidatedLongUsd": 47270000.0,
-        "liquidatedShortUsd": 25370000.0,
-        "liquidated24hUsd": 72640000.0
+        "time": 1798592580000,
+        "openInterestUsd": 34520000000.0,
+        "change24h": -0.0132,
+        "volume24hUsd": 46530000000.0,
+        "weightedFunding": 2.5e-05,
+        "liquidatedLongUsd": 49480000.0,
+        "liquidatedShortUsd": 16750000.0,
+        "liquidated24hUsd": 66230000.00000001
       },
       "bingx": {
-        "close": 47748.9,
-        "high": 47842.8,
-        "low": 47740.4,
-        "priorHigh": 48383.5,
-        "priorLow": 47712.3,
-        "pivotHigh": 47981.2,
-        "pivotLow": 47770.9
+        "close": 48168.6,
+        "high": 48177.6,
+        "low": 48088.5,
+        "priorHigh": 48250.7,
+        "priorLow": 47899.5,
+        "pivotHigh": 48206.4,
+        "pivotLow": 48025.4
       },
       "oiBingx": {
-        "usdt": 450768308.6,
-        "time": 1798573977413
+        "usdt": 418460210.7,
+        "time": 1798592994266
       },
       "fundingBingx": {
-        "rate": 7.9e-05,
-        "time": 1798560000000
+        "rate": 6.2e-05,
+        "time": 1798588800000
       }
     },
     "ETH": {
       "coinglass": {
-        "time": 1798573560000,
-        "openInterestUsd": 18950000000.0,
-        "change24h": -0.0147,
-        "volume24hUsd": 25340000000.0,
-        "weightedFunding": 1.5e-05,
-        "liquidatedLongUsd": 26510000.0,
-        "liquidatedShortUsd": 24890000.0,
-        "liquidated24hUsd": 51400000.0
+        "time": 1798592880000,
+        "openInterestUsd": 19000000000.0,
+        "change24h": -0.0208,
+        "volume24hUsd": 23290000000.0,
+        "weightedFunding": -3.6e-05,
+        "liquidatedLongUsd": 23890000.0,
+        "liquidatedShortUsd": 10560000.0,
+        "liquidated24hUsd": 34450000.0
       },
       "bingx": {
-        "close": 1524.66,
-        "high": 1528.24,
-        "low": 1523.58,
-        "priorHigh": 1549.75,
-        "priorLow": 1525.54,
-        "pivotHigh": 1534.66,
-        "pivotLow": 1527.45
+        "close": 1540.46,
+        "high": 1542.13,
+        "low": 1539.46,
+        "priorHigh": 1543.7,
+        "priorLow": 1532.42,
+        "pivotHigh": 1543.7,
+        "pivotLow": 1532.42
       },
       "oiBingx": {
-        "usdt": 168476045.95,
-        "time": 1798573977695
+        "usdt": 128906259.69,
+        "time": 1798592994477
       },
       "fundingBingx": {
-        "rate": 7.1e-05,
-        "time": 1798560000000
+        "rate": 6.4e-05,
+        "time": 1798588800000
       }
     },
     "ZEC": {
       "coinglass": {
-        "time": 1798573800000,
-        "openInterestUsd": 1880000000.0,
-        "change24h": 0.1219,
-        "volume24hUsd": 6550000000.0,
-        "weightedFunding": 6.9e-05,
-        "liquidatedLongUsd": 2780000.0,
-        "liquidatedShortUsd": 14440000.0,
-        "liquidated24hUsd": 17220000.0
+        "time": 1798592760000,
+        "openInterestUsd": 1930000000.0,
+        "change24h": 0.11779999999999999,
+        "volume24hUsd": 6440000000.0,
+        "weightedFunding": 6.1000000000000005e-05,
+        "liquidatedLongUsd": 2810000.0,
+        "liquidatedShortUsd": 13180000.0,
+        "liquidated24hUsd": 15990000.0
       },
       "bingx": {
-        "close": 843.18,
-        "high": 846.2,
-        "low": 842.34,
-        "priorHigh": 889.54,
-        "priorLow": 831.8,
-        "pivotHigh": 889.54,
-        "pivotLow": 838.02
+        "close": 871.28,
+        "high": 872.04,
+        "low": 867.33,
+        "priorHigh": 884.48,
+        "priorLow": 850.26,
+        "pivotHigh": 872.44,
+        "pivotLow": 860.77
       },
       "oiBingx": {
-        "usdt": 37868607.92,
-        "time": 1798573977865
+        "usdt": 36459703.5,
+        "time": 1798592994628
       },
       "fundingBingx": {
-        "rate": 8e-05,
-        "time": 1798560000000
+        "rate": 0.0001,
+        "time": 1798588800000
       }
     },
     "SOL": {
       "coinglass": {
-        "time": 1798573560000,
-        "openInterestUsd": 3420000000.0,
-        "change24h": -0.0351,
-        "volume24hUsd": 4269999999.9999995,
-        "weightedFunding": 4.4999999999999996e-05,
-        "liquidatedLongUsd": 2210000.0,
-        "liquidatedShortUsd": 1710000.0,
-        "liquidated24hUsd": 3920000.0
+        "time": 1798592640000,
+        "openInterestUsd": 3440000000.0,
+        "change24h": -0.0318,
+        "volume24hUsd": 3990000000.0,
+        "weightedFunding": 7.8e-05,
+        "liquidatedLongUsd": 2220000.0,
+        "liquidatedShortUsd": 851180.0,
+        "liquidated24hUsd": 3070000.0
       },
       "bingx": {
-        "close": 58.742,
-        "high": 58.792,
-        "low": 58.656,
-        "priorHigh": 59.808,
-        "priorLow": 58.702,
-        "pivotHigh": 59.206,
-        "pivotLow": 58.71
+        "close": 59.504,
+        "high": 59.519,
+        "low": 59.442,
+        "priorHigh": 59.67,
+        "priorLow": 58.942,
+        "pivotHigh": 59.55,
+        "pivotLow": 59.269
       },
       "oiBingx": {
-        "usdt": 83527585.714,
-        "time": 1798573978113
+        "usdt": 86491530.442,
+        "time": 1798592994858
       },
       "fundingBingx": {
         "rate": 0.0001,
-        "time": 1798560000000
+        "time": 1798588800000
       }
     }
   },
   "news": [
+    {
+      "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+      "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": 1798582363000,
+      "source": "Cointelegraph",
+      "coins": [
+        "BTC"
+      ]
+    },
+    {
+      "title": "Solana lender Save to shut down after exploit, citing AI security risks",
+      "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": 1798581585000,
+      "source": "Cointelegraph",
+      "coins": [
+        "SOL"
+      ]
+    },
+    {
+      "title": "Ethereum to pause attester slashing amid AI security concerns",
+      "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": 1798576554000,
+      "source": "Cointelegraph",
+      "coins": [
+        "ETH"
+      ]
+    },
     {
       "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
       "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -297,15 +324,6 @@
       "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
       "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "time": 1798467423000,
-      "source": "Cointelegraph",
-      "coins": [
-        "BTC"
-      ]
-    },
-    {
-      "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
-      "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "time": 1798454195000,
       "source": "Cointelegraph",
       "coins": [
         "BTC"
