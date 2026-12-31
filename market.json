@@ -1,124 +1,149 @@
 {
   "version": 1,
-  "closeTime": 1798684200000,
+  "closeTime": 1798710300000,
   "symbols": {
     "BTC": {
       "coinglass": {
-        "time": 1798684200000,
-        "openInterestUsd": 35930000000.0,
-        "change24h": 0.0373,
-        "volume24hUsd": 71690000000.0,
-        "weightedFunding": 8e-05,
-        "liquidatedLongUsd": 74900000.0,
-        "liquidatedShortUsd": 351490000.0,
-        "liquidated24hUsd": 426390000.0
+        "time": 1798710120000,
+        "openInterestUsd": 36350000000.0,
+        "change24h": 0.0369,
+        "volume24hUsd": 70370000000.0,
+        "weightedFunding": 7.6e-05,
+        "liquidatedLongUsd": 75550000.0,
+        "liquidatedShortUsd": 337900000.0,
+        "liquidated24hUsd": 413450000.0
       },
       "bingx": {
-        "close": 50999.4,
-        "high": 51014.3,
-        "low": 50868.9,
-        "priorHigh": 51710.8,
-        "priorLow": 49486.8,
-        "pivotHigh": 51710.8
+        "close": 50860.8,
+        "high": 50943.8,
+        "low": 50665.9,
+        "priorHigh": 51441.2,
+        "priorLow": 50676.0,
+        "pivotHigh": 51335.2
       },
       "oiBingx": {
-        "usdt": 480134661.4,
-        "time": 1798684389294
+        "usdt": 461763193.9,
+        "time": 1798710609343
       },
       "fundingBingx": {
-        "rate": 7.4e-05,
-        "time": 1798675200000
+        "rate": 0.0001,
+        "time": 1798704000000
       }
     },
     "ETH": {
       "coinglass": {
-        "time": 1798684260000,
-        "openInterestUsd": 20530000000.0,
-        "change24h": 0.0737,
-        "volume24hUsd": 37760000000.0,
-        "weightedFunding": 8.6e-05,
-        "liquidatedLongUsd": 21330000.0,
-        "liquidatedShortUsd": 163150000.0,
-        "liquidated24hUsd": 184480000.0
+        "time": 1798710540000,
+        "openInterestUsd": 20620000000.0,
+        "change24h": 0.061,
+        "volume24hUsd": 36040000000.0,
+        "weightedFunding": 8.4e-05,
+        "liquidatedLongUsd": 20570000.0,
+        "liquidatedShortUsd": 155930000.0,
+        "liquidated24hUsd": 176500000.0
       },
       "bingx": {
-        "close": 1646.04,
-        "high": 1647.52,
-        "low": 1643.29,
-        "priorHigh": 1659.57,
-        "priorLow": 1578.65,
-        "pivotHigh": 1659.57,
-        "pivotLow": 1633.06
+        "close": 1633.36,
+        "high": 1634.82,
+        "low": 1627.6,
+        "priorHigh": 1654.97,
+        "priorLow": 1628.05,
+        "pivotHigh": 1651.2
       },
       "oiBingx": {
-        "usdt": 184144611.1,
-        "time": 1798684389493
+        "usdt": 203435762.15,
+        "time": 1798710609579
       },
       "fundingBingx": {
         "rate": 0.0001,
-        "time": 1798675200000
+        "time": 1798704000000
       }
     },
     "ZEC": {
       "coinglass": {
-        "time": 1798684200000,
-        "openInterestUsd": 2400000000.0,
-        "change24h": 0.2278,
-        "volume24hUsd": 10860000000.0,
-        "weightedFunding": 5.1000000000000006e-05,
-        "liquidatedLongUsd": 3400000.0,
-        "liquidatedShortUsd": 29860000.0,
-        "liquidated24hUsd": 33259999.999999996
+        "time": 1798710540000,
+        "openInterestUsd": 2540000000.0,
+        "change24h": 0.11800000000000001,
+        "volume24hUsd": 10290000000.0,
+        "weightedFunding": -4e-05,
+        "liquidatedLongUsd": 3110000.0,
+        "liquidatedShortUsd": 39880000.0,
+        "liquidated24hUsd": 42990000.0
       },
       "bingx": {
-        "close": 1003.65,
-        "high": 1003.65,
-        "low": 991.82,
-        "priorHigh": 1017.15,
-        "priorLow": 965.88,
-        "pivotHigh": 1017.15,
-        "pivotLow": 965.88
+        "close": 1046.83,
+        "high": 1049.9,
+        "low": 1037.47,
+        "priorHigh": 1066.82,
+        "priorLow": 1035.07,
+        "pivotHigh": 1058.75
       },
       "oiBingx": {
-        "usdt": 53972003.07,
-        "time": 1798684389695
+        "usdt": 55309734.05,
+        "time": 1798710609823
       },
       "fundingBingx": {
-        "rate": 8e-05,
-        "time": 1798675200000
+        "rate": -7.4e-05,
+        "time": 1798704000000
       }
     },
     "SOL": {
       "coinglass": {
-        "time": 1798684380000,
-        "openInterestUsd": 3540000000.0,
-        "change24h": 0.0207,
-        "volume24hUsd": 6050000000.0,
-        "weightedFunding": 9.1e-05,
-        "liquidatedLongUsd": 4740000.0,
-        "liquidatedShortUsd": 6780000.0,
-        "liquidated24hUsd": 11520000.0
+        "time": 1798710360000,
+        "openInterestUsd": 3550000000.0,
+        "change24h": 0.0111,
+        "volume24hUsd": 5900000000.0,
+        "weightedFunding": 8.6e-05,
+        "liquidatedLongUsd": 5350000.0,
+        "liquidatedShortUsd": 5080000.0,
+        "liquidated24hUsd": 10430000.0
       },
       "bingx": {
-        "close": 61.325,
-        "high": 61.325,
-        "low": 61.153,
-        "priorHigh": 62.085,
-        "priorLow": 59.801,
-        "pivotHigh": 62.085,
-        "pivotLow": 59.801
+        "close": 60.503,
+        "high": 60.542,
+        "low": 60.303,
+        "priorHigh": 61.438,
+        "priorLow": 60.336,
+        "pivotHigh": 61.305
       },
       "oiBingx": {
-        "usdt": 70208985.174,
-        "time": 1798684390070
+        "usdt": 79018596.533,
+        "time": 1798710610114
       },
       "fundingBingx": {
         "rate": 0.0001,
-        "time": 1798675200000
+        "time": 1798704000000
       }
     }
   },
   "news": [
+    {
+      "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": 1798706309000,
+      "source": "Cointelegraph",
+      "coins": [
+        "BTC"
+      ]
+    },
+    {
+      "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+      "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": 1798693747000,
+      "source": "Cointelegraph",
+      "coins": [
+        "BTC"
+      ]
+    },
+    {
+      "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
+      "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
+      "time": 1798691991000,
+      "source": "CoinDesk",
+      "coins": [
+        "BTC",
+        "ZEC"
+      ]
+    },
     {
       "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
       "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -237,16 +262,6 @@
       ]
     },
     {
-      "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
-      "url": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
-      "time": 1798606201000,
-      "source": "CoinDesk",
-      "coins": [
-        "BTC",
-        "ZEC"
-      ]
-    },
-    {
       "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
       "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "time": 1798582363000,
@@ -274,36 +289,9 @@
       ]
     },
     {
-      "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-      "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "time": 1798566109000,
-      "source": "Cointelegraph",
-      "coins": [
-        "BTC"
-      ]
-    },
-    {
       "title": "BTC \u00b7 bitcoin/bitcoin v30.6",
       "url": "https://github.com/bitcoin/bitcoin/releases/tag/v30.6",
       "time": 1798557553000,
-      "source": "GitHub",
-      "coins": [
-        "BTC"
-      ]
-    },
-    {
-      "title": "BTC \u00b7 bitcoin/bitcoin v31.4",
-      "url": "https://github.com/bitcoin/bitcoin/releases/tag/v31.4",
-      "time": 1798531899000,
-      "source": "GitHub",
-      "coins": [
-        "BTC"
-      ]
-    },
-    {
-      "title": "BTC \u00b7 bitcoin/bitcoin v32.2",
-      "url": "https://github.com/bitcoin/bitcoin/releases/tag/v32.2",
-      "time": 1798527158000,
       "source": "GitHub",
       "coins": [
         "BTC"
