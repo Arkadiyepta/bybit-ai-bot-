@@ -1,121 +1,158 @@
 {
   "version": 1,
-  "closeTime": 1798710300000,
+  "closeTime": 1798738200000,
   "symbols": {
     "BTC": {
       "coinglass": {
-        "time": 1798710120000,
-        "openInterestUsd": 36350000000.0,
-        "change24h": 0.0369,
-        "volume24hUsd": 70370000000.0,
-        "weightedFunding": 7.6e-05,
-        "liquidatedLongUsd": 75550000.0,
-        "liquidatedShortUsd": 337900000.0,
-        "liquidated24hUsd": 413450000.0
+        "time": 1798738320000,
+        "openInterestUsd": 35090000000.0,
+        "change24h": 0.0072,
+        "volume24hUsd": 78990000000.0,
+        "weightedFunding": 7.7e-05,
+        "liquidatedLongUsd": 150650000.0,
+        "liquidatedShortUsd": 329640000.0,
+        "liquidated24hUsd": 480290000.0
       },
       "bingx": {
-        "close": 50860.8,
-        "high": 50943.8,
-        "low": 50665.9,
-        "priorHigh": 51441.2,
-        "priorLow": 50676.0,
-        "pivotHigh": 51335.2
+        "close": 49220.0,
+        "high": 49283.3,
+        "low": 49076.1,
+        "priorHigh": 51233.4,
+        "priorLow": 48809.9,
+        "pivotHigh": 51233.4
       },
       "oiBingx": {
-        "usdt": 461763193.9,
-        "time": 1798710609343
+        "usdt": 497182627.5,
+        "time": 1798738564020
       },
       "fundingBingx": {
         "rate": 0.0001,
-        "time": 1798704000000
+        "time": 1798732800000
       }
     },
     "ETH": {
       "coinglass": {
-        "time": 1798710540000,
-        "openInterestUsd": 20620000000.0,
-        "change24h": 0.061,
-        "volume24hUsd": 36040000000.0,
-        "weightedFunding": 8.4e-05,
-        "liquidatedLongUsd": 20570000.0,
-        "liquidatedShortUsd": 155930000.0,
-        "liquidated24hUsd": 176500000.0
+        "time": 1798738380000,
+        "openInterestUsd": 19410000000.0,
+        "change24h": -0.009899999999999999,
+        "volume24hUsd": 38410000000.0,
+        "weightedFunding": 2.6e-05,
+        "liquidatedLongUsd": 33730000.0,
+        "liquidatedShortUsd": 142010000.0,
+        "liquidated24hUsd": 175740000.0
       },
       "bingx": {
-        "close": 1633.36,
-        "high": 1634.82,
-        "low": 1627.6,
-        "priorHigh": 1654.97,
-        "priorLow": 1628.05,
-        "pivotHigh": 1651.2
+        "close": 1584.57,
+        "high": 1588.0,
+        "low": 1580.88,
+        "priorHigh": 1651.12,
+        "priorLow": 1580.42,
+        "pivotHigh": 1651.12
       },
       "oiBingx": {
-        "usdt": 203435762.15,
-        "time": 1798710609579
+        "usdt": 197903306.96,
+        "time": 1798738564198
       },
       "fundingBingx": {
-        "rate": 0.0001,
-        "time": 1798704000000
+        "rate": 7.8e-05,
+        "time": 1798732800000
       }
     },
     "ZEC": {
       "coinglass": {
-        "time": 1798710540000,
-        "openInterestUsd": 2540000000.0,
-        "change24h": 0.11800000000000001,
-        "volume24hUsd": 10290000000.0,
-        "weightedFunding": -4e-05,
-        "liquidatedLongUsd": 3110000.0,
-        "liquidatedShortUsd": 39880000.0,
-        "liquidated24hUsd": 42990000.0
+        "time": 1798738560000,
+        "openInterestUsd": 2430000000.0,
+        "change24h": 0.0362,
+        "volume24hUsd": 10470000000.0,
+        "weightedFunding": -3.8e-05,
+        "liquidatedLongUsd": 6800000.0,
+        "liquidatedShortUsd": 40100000.0,
+        "liquidated24hUsd": 46910000.0
       },
       "bingx": {
-        "close": 1046.83,
-        "high": 1049.9,
-        "low": 1037.47,
-        "priorHigh": 1066.82,
-        "priorLow": 1035.07,
-        "pivotHigh": 1058.75
+        "close": 1023.48,
+        "high": 1028.31,
+        "low": 1008.74,
+        "priorHigh": 1067.98,
+        "priorLow": 1002.0,
+        "pivotLow": 1002.0
       },
       "oiBingx": {
-        "usdt": 55309734.05,
-        "time": 1798710609823
+        "usdt": 43981523.84,
+        "time": 1798738564398
       },
       "fundingBingx": {
-        "rate": -7.4e-05,
-        "time": 1798704000000
+        "rate": 8e-05,
+        "time": 1798732800000
       }
     },
     "SOL": {
       "coinglass": {
-        "time": 1798710360000,
-        "openInterestUsd": 3550000000.0,
-        "change24h": 0.0111,
-        "volume24hUsd": 5900000000.0,
-        "weightedFunding": 8.6e-05,
-        "liquidatedLongUsd": 5350000.0,
-        "liquidatedShortUsd": 5080000.0,
-        "liquidated24hUsd": 10430000.0
+        "time": 1798738260000,
+        "openInterestUsd": 3590000000.0,
+        "change24h": 0.0281,
+        "volume24hUsd": 7850000000.0,
+        "weightedFunding": 3.3e-05,
+        "liquidatedLongUsd": 10770000.0,
+        "liquidatedShortUsd": 6990000.0,
+        "liquidated24hUsd": 17760000.0
       },
       "bingx": {
-        "close": 60.503,
-        "high": 60.542,
-        "low": 60.303,
-        "priorHigh": 61.438,
-        "priorLow": 60.336,
-        "pivotHigh": 61.305
+        "close": 59.422,
+        "high": 59.559,
+        "low": 59.158,
+        "priorHigh": 63.021,
+        "priorLow": 59.007,
+        "pivotHigh": 63.021,
+        "pivotLow": 59.007
       },
       "oiBingx": {
-        "usdt": 79018596.533,
-        "time": 1798710610114
+        "usdt": 64418804.252,
+        "time": 1798738564621
       },
       "fundingBingx": {
         "rate": 0.0001,
-        "time": 1798704000000
+        "time": 1798732800000
       }
     }
   },
   "news": [
+    {
+      "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+      "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": 1798738321000,
+      "source": "Cointelegraph",
+      "coins": [
+        "BTC"
+      ]
+    },
+    {
+      "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+      "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": 1798736369000,
+      "source": "Cointelegraph",
+      "coins": [
+        "ETH"
+      ]
+    },
+    {
+      "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
+      "url": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes",
+      "time": 1798732966000,
+      "source": "CoinDesk",
+      "coins": [
+        "BTC"
+      ]
+    },
+    {
+      "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+      "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": 1798712750000,
+      "source": "Cointelegraph",
+      "coins": [
+        "BTC"
+      ]
+    },
     {
       "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
       "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -235,64 +272,10 @@
       ]
     },
     {
-      "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
+      "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays in play",
       "url": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "time": 1798626356000,
       "source": "Cointelegraph",
-      "coins": [
-        "BTC"
-      ]
-    },
-    {
-      "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
-      "url": "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse",
-      "time": 1798609636000,
-      "source": "CoinDesk",
-      "coins": [
-        "BTC"
-      ]
-    },
-    {
-      "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
-      "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
-      "time": 1798607077000,
-      "source": "CoinDesk",
-      "coins": [
-        "SOL"
-      ]
-    },
-    {
-      "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-      "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "time": 1798582363000,
-      "source": "Cointelegraph",
-      "coins": [
-        "BTC"
-      ]
-    },
-    {
-      "title": "Solana lender Save to shut down after exploit, citing AI security risks",
-      "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "time": 1798581585000,
-      "source": "Cointelegraph",
-      "coins": [
-        "SOL"
-      ]
-    },
-    {
-      "title": "Ethereum to pause attester slashing amid AI security concerns",
-      "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "time": 1798576554000,
-      "source": "Cointelegraph",
-      "coins": [
-        "ETH"
-      ]
-    },
-    {
-      "title": "BTC \u00b7 bitcoin/bitcoin v30.6",
-      "url": "https://github.com/bitcoin/bitcoin/releases/tag/v30.6",
-      "time": 1798557553000,
-      "source": "GitHub",
       "coins": [
         "BTC"
       ]
