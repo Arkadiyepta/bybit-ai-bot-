@@ -1,120 +1,116 @@
 {
   "version": 1,
-  "closeTime": 1798773300000,
+  "closeTime": 1798803900000,
   "symbols": {
     "BTC": {
       "coinglass": {
-        "time": 1798773780000,
-        "openInterestUsd": 34890000000.0,
-        "change24h": -0.0254,
-        "volume24hUsd": 55130000000.0,
-        "weightedFunding": -3.1e-05,
-        "liquidatedLongUsd": 91450000.0,
-        "liquidatedShortUsd": 18160000.0,
-        "liquidated24hUsd": 109610000.0
+        "time": 1798803900000,
+        "openInterestUsd": 35170000000.0,
+        "change24h": -0.0373,
+        "volume24hUsd": 46670000000.0,
+        "weightedFunding": -2.6e-05,
+        "liquidatedLongUsd": 85080000.0,
+        "liquidatedShortUsd": 12710000.0,
+        "liquidated24hUsd": 97790000.0
       },
       "bingx": {
-        "close": 49307.5,
-        "high": 49393.2,
-        "low": 49277.0,
-        "priorHigh": 49580.7,
-        "priorLow": 49078.7,
-        "pivotHigh": 49325.9,
-        "pivotLow": 49078.7
+        "close": 49498.3,
+        "high": 49553.1,
+        "low": 49478.7,
+        "priorHigh": 49635.6,
+        "priorLow": 49292.1,
+        "pivotLow": 49421.9
       },
       "oiBingx": {
-        "usdt": 499102393.8,
-        "time": 1798773955668
+        "usdt": 507792086.7,
+        "time": 1798804106011
       },
       "fundingBingx": {
-        "rate": 4.3e-05,
-        "time": 1798761600000
+        "rate": 3.7e-05,
+        "time": 1798790400000
       }
     },
     "ETH": {
       "coinglass": {
-        "time": 1798773720000,
-        "openInterestUsd": 19360000000.0,
-        "change24h": -0.057699999999999994,
-        "volume24hUsd": 27260000000.0,
-        "weightedFunding": 4.6e-05,
-        "liquidatedLongUsd": 23870000.0,
-        "liquidatedShortUsd": 12420000.0,
-        "liquidated24hUsd": 36290000.0
+        "time": 1798803780000,
+        "openInterestUsd": 19820000000.0,
+        "change24h": -0.0406,
+        "volume24hUsd": 24460000000.0,
+        "weightedFunding": -8e-06,
+        "liquidatedLongUsd": 22380000.0,
+        "liquidatedShortUsd": 12480000.0,
+        "liquidated24hUsd": 34860000.0
       },
       "bingx": {
-        "close": 1593.43,
-        "high": 1596.29,
-        "low": 1593.14,
-        "priorHigh": 1606.86,
-        "priorLow": 1585.35,
-        "pivotHigh": 1603.61,
-        "pivotLow": 1585.35
+        "close": 1615.44,
+        "high": 1618.11,
+        "low": 1613.41,
+        "priorHigh": 1621.58,
+        "priorLow": 1595.81
       },
       "oiBingx": {
-        "usdt": 152112406.08,
-        "time": 1798773955985
+        "usdt": 135563290.69,
+        "time": 1798804106329
       },
       "fundingBingx": {
-        "rate": 3.8e-05,
-        "time": 1798761600000
+        "rate": 4.2e-05,
+        "time": 1798790400000
       }
     },
     "ZEC": {
       "coinglass": {
-        "time": 1798773720000,
-        "openInterestUsd": 2330000000.0,
-        "change24h": -0.019299999999999998,
-        "volume24hUsd": 9450000000.0,
-        "weightedFunding": 4.9e-05,
-        "liquidatedLongUsd": 8990000.0,
-        "liquidatedShortUsd": 31410000.0,
-        "liquidated24hUsd": 40400000.0
+        "time": 1798803900000,
+        "openInterestUsd": 2420000000.0,
+        "change24h": -0.0672,
+        "volume24hUsd": 7330000000.0,
+        "weightedFunding": 7.6e-05,
+        "liquidatedLongUsd": 8270000.0,
+        "liquidatedShortUsd": 4850000.0,
+        "liquidated24hUsd": 13120000.0
       },
       "bingx": {
-        "close": 1006.83,
-        "high": 1011.88,
-        "low": 1003.49,
-        "priorHigh": 1022.52,
-        "priorLow": 979.77,
-        "pivotHigh": 1022.52,
-        "pivotLow": 982.23
+        "close": 1022.94,
+        "high": 1025.69,
+        "low": 1021.06,
+        "priorHigh": 1033.34,
+        "priorLow": 1015.34,
+        "pivotLow": 1024.39
       },
       "oiBingx": {
-        "usdt": 41999851.52,
-        "time": 1798773956289
+        "usdt": 49531712.65,
+        "time": 1798804106693
       },
       "fundingBingx": {
         "rate": 8e-05,
-        "time": 1798761600000
+        "time": 1798790400000
       }
     },
     "SOL": {
       "coinglass": {
-        "time": 1798773780000,
-        "openInterestUsd": 3620000000.0,
-        "change24h": 0.0225,
-        "volume24hUsd": 6200000000.0,
-        "weightedFunding": -2.8999999999999997e-05,
-        "liquidatedLongUsd": 8260000.0,
-        "liquidatedShortUsd": 2800000.0,
-        "liquidated24hUsd": 11070000.0
+        "time": 1798804020000,
+        "openInterestUsd": 3640000000.0,
+        "change24h": -0.013300000000000001,
+        "volume24hUsd": 5620000000.0,
+        "weightedFunding": 3.9e-05,
+        "liquidatedLongUsd": 7230000.0,
+        "liquidatedShortUsd": 3130000.0,
+        "liquidated24hUsd": 10360000.0
       },
       "bingx": {
-        "close": 60.07,
-        "high": 60.199,
-        "low": 60.057,
-        "priorHigh": 60.135,
-        "priorLow": 59.44,
-        "pivotLow": 59.44
+        "close": 60.745,
+        "high": 60.788,
+        "low": 60.669,
+        "priorHigh": 61.046,
+        "priorLow": 60.022,
+        "pivotLow": 60.083
       },
       "oiBingx": {
-        "usdt": 65943005.149,
-        "time": 1798773956576
+        "usdt": 60235562.148,
+        "time": 1798804106998
       },
       "fundingBingx": {
-        "rate": 1.8e-05,
-        "time": 1798761600000
+        "rate": 7.4e-05,
+        "time": 1798790400000
       }
     }
   },
@@ -259,24 +255,6 @@
       "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
       "url": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "time": 1798635780000,
-      "source": "Cointelegraph",
-      "coins": [
-        "BTC"
-      ]
-    },
-    {
-      "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
-      "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "time": 1798631063000,
-      "source": "Cointelegraph",
-      "coins": [
-        "BTC"
-      ]
-    },
-    {
-      "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays in play",
-      "url": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "time": 1798626356000,
       "source": "Cointelegraph",
       "coins": [
         "BTC"
