@@ -1,120 +1,151 @@
 {
   "version": 1,
-  "closeTime": 1798803900000,
+  "closeTime": 1798830000000,
   "symbols": {
     "BTC": {
       "coinglass": {
-        "time": 1798803900000,
-        "openInterestUsd": 35170000000.0,
-        "change24h": -0.0373,
-        "volume24hUsd": 46670000000.0,
-        "weightedFunding": -2.6e-05,
-        "liquidatedLongUsd": 85080000.0,
-        "liquidatedShortUsd": 12710000.0,
-        "liquidated24hUsd": 97790000.0
+        "time": 1798829940000,
+        "openInterestUsd": 34690000000.0,
+        "change24h": -0.0105,
+        "volume24hUsd": 35850000000.0,
+        "weightedFunding": 2.2000000000000003e-05,
+        "liquidatedLongUsd": 31080000.0,
+        "liquidatedShortUsd": 11260000.0,
+        "liquidated24hUsd": 42330000.0
       },
       "bingx": {
-        "close": 49498.3,
-        "high": 49553.1,
-        "low": 49478.7,
-        "priorHigh": 49635.6,
-        "priorLow": 49292.1,
-        "pivotLow": 49421.9
+        "close": 48988.6,
+        "high": 49088.3,
+        "low": 48986.0,
+        "priorHigh": 49375.7,
+        "priorLow": 48833.9,
+        "pivotHigh": 49375.7,
+        "pivotLow": 49008.1
       },
       "oiBingx": {
-        "usdt": 507792086.7,
-        "time": 1798804106011
+        "usdt": 351433728.9,
+        "time": 1798830364147
       },
       "fundingBingx": {
-        "rate": 3.7e-05,
-        "time": 1798790400000
+        "rate": 3.4e-05,
+        "time": 1798819200000
       }
     },
     "ETH": {
       "coinglass": {
-        "time": 1798803780000,
-        "openInterestUsd": 19820000000.0,
-        "change24h": -0.0406,
-        "volume24hUsd": 24460000000.0,
-        "weightedFunding": -8e-06,
-        "liquidatedLongUsd": 22380000.0,
-        "liquidatedShortUsd": 12480000.0,
-        "liquidated24hUsd": 34860000.0
+        "time": 1798830060000,
+        "openInterestUsd": 19950000000.0,
+        "change24h": 0.0311,
+        "volume24hUsd": 19960000000.0,
+        "weightedFunding": 3.2e-05,
+        "liquidatedLongUsd": 6750000.0,
+        "liquidatedShortUsd": 12590000.0,
+        "liquidated24hUsd": 19330000.0
       },
       "bingx": {
-        "close": 1615.44,
-        "high": 1618.11,
-        "low": 1613.41,
-        "priorHigh": 1621.58,
-        "priorLow": 1595.81
+        "close": 1612.58,
+        "high": 1617.35,
+        "low": 1612.53,
+        "priorHigh": 1627.45,
+        "priorLow": 1604.75,
+        "pivotHigh": 1627.45,
+        "pivotLow": 1611.15
       },
       "oiBingx": {
-        "usdt": 135563290.69,
-        "time": 1798804106329
+        "usdt": 112054965.72,
+        "time": 1798830364400
       },
       "fundingBingx": {
-        "rate": 4.2e-05,
-        "time": 1798790400000
+        "rate": 7.6e-05,
+        "time": 1798819200000
       }
     },
     "ZEC": {
       "coinglass": {
-        "time": 1798803900000,
-        "openInterestUsd": 2420000000.0,
-        "change24h": -0.0672,
-        "volume24hUsd": 7330000000.0,
-        "weightedFunding": 7.6e-05,
-        "liquidatedLongUsd": 8270000.0,
-        "liquidatedShortUsd": 4850000.0,
-        "liquidated24hUsd": 13120000.0
+        "time": 1798830240000,
+        "openInterestUsd": 2470000000.0,
+        "change24h": 0.0104,
+        "volume24hUsd": 6290000000.0,
+        "weightedFunding": 3.8e-05,
+        "liquidatedLongUsd": 4070000.0000000005,
+        "liquidatedShortUsd": 3990000.0,
+        "liquidated24hUsd": 8060000.000000001
       },
       "bingx": {
-        "close": 1022.94,
-        "high": 1025.69,
-        "low": 1021.06,
-        "priorHigh": 1033.34,
-        "priorLow": 1015.34,
-        "pivotLow": 1024.39
+        "close": 1029.87,
+        "high": 1038.11,
+        "low": 1029.58,
+        "priorHigh": 1052.96,
+        "priorLow": 1011.73,
+        "pivotHigh": 1049.99,
+        "pivotLow": 1015.9
       },
       "oiBingx": {
-        "usdt": 49531712.65,
-        "time": 1798804106693
+        "usdt": 51454929.53,
+        "time": 1798830364682
       },
       "fundingBingx": {
         "rate": 8e-05,
-        "time": 1798790400000
+        "time": 1798819200000
       }
     },
     "SOL": {
       "coinglass": {
-        "time": 1798804020000,
-        "openInterestUsd": 3640000000.0,
-        "change24h": -0.013300000000000001,
-        "volume24hUsd": 5620000000.0,
-        "weightedFunding": 3.9e-05,
-        "liquidatedLongUsd": 7230000.0,
-        "liquidatedShortUsd": 3130000.0,
-        "liquidated24hUsd": 10360000.0
+        "time": 1798830300000,
+        "openInterestUsd": 3680000000.0,
+        "change24h": 0.0233,
+        "volume24hUsd": 3780000000.0,
+        "weightedFunding": 7.2e-05,
+        "liquidatedLongUsd": 954480.0,
+        "liquidatedShortUsd": 1440000.0,
+        "liquidated24hUsd": 2390000.0
       },
       "bingx": {
-        "close": 60.745,
-        "high": 60.788,
-        "low": 60.669,
-        "priorHigh": 61.046,
-        "priorLow": 60.022,
-        "pivotLow": 60.083
+        "close": 60.638,
+        "high": 60.782,
+        "low": 60.633,
+        "priorHigh": 61.28,
+        "priorLow": 60.336,
+        "pivotLow": 60.4
       },
       "oiBingx": {
-        "usdt": 60235562.148,
-        "time": 1798804106998
+        "usdt": 74977363.304,
+        "time": 1798830364914
       },
       "fundingBingx": {
-        "rate": 7.4e-05,
-        "time": 1798790400000
+        "rate": 0.0001,
+        "time": 1798819200000
       }
     }
   },
   "news": [
+    {
+      "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+      "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": 1798820053000,
+      "source": "Cointelegraph",
+      "coins": [
+        "BTC"
+      ]
+    },
+    {
+      "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": 1798810383000,
+      "source": "Cointelegraph",
+      "coins": [
+        "BTC"
+      ]
+    },
+    {
+      "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+      "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": 1798806041000,
+      "source": "Cointelegraph",
+      "coins": [
+        "BTC"
+      ]
+    },
     {
       "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
       "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -213,51 +244,6 @@
       "source": "Cointelegraph",
       "coins": [
         "ETH"
-      ]
-    },
-    {
-      "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
-      "url": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "time": 1798647692000,
-      "source": "Cointelegraph",
-      "coins": [
-        "BTC"
-      ]
-    },
-    {
-      "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
-      "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "time": 1798646341000,
-      "source": "Cointelegraph",
-      "coins": [
-        "BTC"
-      ]
-    },
-    {
-      "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
-      "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
-      "time": 1798643500000,
-      "source": "CoinDesk",
-      "coins": [
-        "SOL"
-      ]
-    },
-    {
-      "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
-      "url": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "time": 1798638537000,
-      "source": "Cointelegraph",
-      "coins": [
-        "ZEC"
-      ]
-    },
-    {
-      "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
-      "url": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "time": 1798635780000,
-      "source": "Cointelegraph",
-      "coins": [
-        "BTC"
       ]
     }
   ]
