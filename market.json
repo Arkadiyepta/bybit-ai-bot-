@@ -1,120 +1,118 @@
 {
   "version": 1,
-  "closeTime": 1798830000000,
+  "closeTime": 1798849800000,
   "symbols": {
     "BTC": {
       "coinglass": {
-        "time": 1798829940000,
-        "openInterestUsd": 34690000000.0,
-        "change24h": -0.0105,
-        "volume24hUsd": 35850000000.0,
-        "weightedFunding": 2.2000000000000003e-05,
-        "liquidatedLongUsd": 31080000.0,
-        "liquidatedShortUsd": 11260000.0,
-        "liquidated24hUsd": 42330000.0
+        "time": 1798850220000,
+        "openInterestUsd": 32790000000.0,
+        "change24h": -0.0652,
+        "volume24hUsd": 49890000000.0,
+        "weightedFunding": -6.3e-05,
+        "liquidatedLongUsd": 225480000.0,
+        "liquidatedShortUsd": 18370000.0,
+        "liquidated24hUsd": 243840000.0
       },
       "bingx": {
-        "close": 48988.6,
-        "high": 49088.3,
-        "low": 48986.0,
-        "priorHigh": 49375.7,
-        "priorLow": 48833.9,
-        "pivotHigh": 49375.7,
-        "pivotLow": 49008.1
+        "close": 46660.3,
+        "high": 46955.2,
+        "low": 46380.2,
+        "priorHigh": 49049.9,
+        "priorLow": 46680.0,
+        "pivotHigh": 47952.6
       },
       "oiBingx": {
-        "usdt": 351433728.9,
-        "time": 1798830364147
+        "usdt": 513267700.5,
+        "time": 1798850438413
       },
       "fundingBingx": {
-        "rate": 3.4e-05,
-        "time": 1798819200000
+        "rate": -1e-05,
+        "time": 1798848000000
       }
     },
     "ETH": {
       "coinglass": {
-        "time": 1798830060000,
-        "openInterestUsd": 19950000000.0,
-        "change24h": 0.0311,
-        "volume24hUsd": 19960000000.0,
-        "weightedFunding": 3.2e-05,
-        "liquidatedLongUsd": 6750000.0,
-        "liquidatedShortUsd": 12590000.0,
-        "liquidated24hUsd": 19330000.0
+        "time": 1798850280000,
+        "openInterestUsd": 18830000000.0,
+        "change24h": -0.030699999999999998,
+        "volume24hUsd": 26610000000.0,
+        "weightedFunding": -3.1e-05,
+        "liquidatedLongUsd": 62800000.0,
+        "liquidatedShortUsd": 15170000.0,
+        "liquidated24hUsd": 77980000.0
       },
       "bingx": {
-        "close": 1612.58,
-        "high": 1617.35,
-        "low": 1612.53,
-        "priorHigh": 1627.45,
-        "priorLow": 1604.75,
-        "pivotHigh": 1627.45,
-        "pivotLow": 1611.15
+        "close": 1533.07,
+        "high": 1540.25,
+        "low": 1525.0,
+        "priorHigh": 1610.53,
+        "priorLow": 1527.9,
+        "pivotHigh": 1577.77
       },
       "oiBingx": {
-        "usdt": 112054965.72,
-        "time": 1798830364400
+        "usdt": 158436259.72,
+        "time": 1798850438635
       },
       "fundingBingx": {
-        "rate": 7.6e-05,
-        "time": 1798819200000
+        "rate": 9e-06,
+        "time": 1798848000000
       }
     },
     "ZEC": {
       "coinglass": {
-        "time": 1798830240000,
-        "openInterestUsd": 2470000000.0,
-        "change24h": 0.0104,
-        "volume24hUsd": 6290000000.0,
-        "weightedFunding": 3.8e-05,
-        "liquidatedLongUsd": 4070000.0000000005,
-        "liquidatedShortUsd": 3990000.0,
-        "liquidated24hUsd": 8060000.000000001
+        "time": 1798850340000,
+        "openInterestUsd": 2340000000.0,
+        "change24h": -0.0012,
+        "volume24hUsd": 6710000000.0,
+        "weightedFunding": 1.9e-05,
+        "liquidatedLongUsd": 7790000.0,
+        "liquidatedShortUsd": 3320000.0,
+        "liquidated24hUsd": 11110000.0
       },
       "bingx": {
-        "close": 1029.87,
-        "high": 1038.11,
-        "low": 1029.58,
-        "priorHigh": 1052.96,
-        "priorLow": 1011.73,
-        "pivotHigh": 1049.99,
-        "pivotLow": 1015.9
+        "close": 991.73,
+        "high": 995.67,
+        "low": 982.53,
+        "priorHigh": 1030.99,
+        "priorLow": 981.45,
+        "pivotHigh": 1006.34,
+        "pivotLow": 988.22
       },
       "oiBingx": {
-        "usdt": 51454929.53,
-        "time": 1798830364682
+        "usdt": 41428232.68,
+        "time": 1798850438793
       },
       "fundingBingx": {
-        "rate": 8e-05,
-        "time": 1798819200000
+        "rate": 5.9e-05,
+        "time": 1798848000000
       }
     },
     "SOL": {
       "coinglass": {
-        "time": 1798830300000,
-        "openInterestUsd": 3680000000.0,
-        "change24h": 0.0233,
-        "volume24hUsd": 3780000000.0,
-        "weightedFunding": 7.2e-05,
-        "liquidatedLongUsd": 954480.0,
-        "liquidatedShortUsd": 1440000.0,
-        "liquidated24hUsd": 2390000.0
+        "time": 1798850220000,
+        "openInterestUsd": 3400000000.0,
+        "change24h": -0.058899999999999994,
+        "volume24hUsd": 4980000000.0,
+        "weightedFunding": -5.9e-05,
+        "liquidatedLongUsd": 15620000.0,
+        "liquidatedShortUsd": 1380000.0,
+        "liquidated24hUsd": 17000000.0
       },
       "bingx": {
-        "close": 60.638,
-        "high": 60.782,
-        "low": 60.633,
-        "priorHigh": 61.28,
-        "priorLow": 60.336,
-        "pivotLow": 60.4
+        "close": 57.564,
+        "high": 57.993,
+        "low": 57.173,
+        "priorHigh": 60.679,
+        "priorLow": 57.576,
+        "pivotHigh": 59.581
       },
       "oiBingx": {
-        "usdt": 74977363.304,
-        "time": 1798830364914
+        "usdt": 79423729.427,
+        "time": 1798850439008
       },
       "fundingBingx": {
-        "rate": 0.0001,
-        "time": 1798819200000
+        "rate": -2.8e-05,
+        "time": 1798848000000
       }
     }
   },
@@ -217,33 +215,6 @@
       "source": "Cointelegraph",
       "coins": [
         "BTC"
-      ]
-    },
-    {
-      "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
-      "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
-      "time": 1798666983000,
-      "source": "CoinDesk",
-      "coins": [
-        "BTC"
-      ]
-    },
-    {
-      "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
-      "url": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "time": 1798661065000,
-      "source": "Cointelegraph",
-      "coins": [
-        "ZEC"
-      ]
-    },
-    {
-      "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
-      "url": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "time": 1798657785000,
-      "source": "Cointelegraph",
-      "coins": [
-        "ETH"
       ]
     }
   ]
